@@ -6,8 +6,40 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:15:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:24:53 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Lewis Acid Sites and Pd0 Cooperatively Govern Furfural Reductive Amination over Pd/ZrO2−TiO2 Catalysts</title>
+      <link>https://doi.org/10.1021/acssuschemeng.6c10840</link>
+      <guid isPermaLink="false">molecola-0a4243b1df5128c7</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>ACS Sustainable Chemistry &amp; Engineering — OpenAlex</description>
+    </item>
+    <item>
+      <title>Power Plant Valves and Operators: Critical Components That Have to Work When Needed</title>
+      <link>https://www.powermag.com/power-plant-valves-and-operators-critical-components-that-have-to-work-when-needed/</link>
+      <guid isPermaLink="false">molecola-ba166eff688c87d1</guid>
+      <pubDate>Sat, 28 Nov 2026 13:29:07 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">POWER</source>
+      <description>Valves and the actuators that move them are routine, well-maintained plant equipment. What is changing is how much they can report about their own condition, and how closely owners weigh their energy use and — POWER</description>
+    </item>
+    <item>
+      <title>Storengy Expands Hydrogen Storage Strategies with New Cavern Projects in France and Germany</title>
+      <link>http://www.hydrogenfuelnews.com/storengy-expands-hydrogen-storage-strategies-with-new-cavern-projects-in-france-/8577184/</link>
+      <guid isPermaLink="false">molecola-fa6f4bc861a78d9a</guid>
+      <pubDate>Fri, 27 Nov 2026 17:08:47 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Storengy is broadening its hydrogen storage strategy with new caverns in France and ongoing projects in Germany, marking a significant move in Europe’s hydrogen infrastructure. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>INPEX, BASF, and JGC's Integrated Blue Hydrogen and Ammonia Project Begins Operations in Japan</title>
+      <link>http://www.hydrogenfuelnews.com/inpex-basf-and-jgc-s-integrated-blue-hydrogen-and-ammonia-project-begins-operati/8577181/</link>
+      <guid isPermaLink="false">molecola-7e0bf5c75b44b5b7</guid>
+      <pubDate>Fri, 27 Nov 2026 17:06:21 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>The INPEX Corporation's Kashiwazaki Hydrogen Park has launched a groundbreaking project integrating hydrogen and ammonia production with carbon capture, showcasing new technologies and strategic advancements in Japan's… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>Mercedes-Benz Trucks to Launch 100 NextGenH2 Hydrogen Trucks in 2027</title>
       <link>https://fuelcellsworks.com/2026/11/25/fuel-cells/mercedes-benz-trucks-to-launch-100-nextgenh2-hydrogen-trucks-in-2027</link>
@@ -167,6 +199,70 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>ACS Sustainable Chemistry &amp; Engineering — OpenAlex</description>
+    </item>
+    <item>
+      <title>Iron as Energy Carrier: Cycling Behavior Probed via In Situ Mössbauer and X‐Ray Absorption Spectroscopy Combined With X‐Ray Diffraction</title>
+      <link>https://doi.org/10.1002/cssc.71227</link>
+      <guid isPermaLink="false">molecola-edc2a545aa9aaeb4</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>ChemSusChem — OpenAlex</description>
+    </item>
+    <item>
+      <title>A Two-Degree-of-Freedom Criterion for the Supervisory Scheduling and Design Verification of Power-to-Hydrogen Plants</title>
+      <link>https://doi.org/10.1016/j.ijhydene.2026.158764</link>
+      <guid isPermaLink="false">molecola-23e8595fd22bc1be</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>International Journal of Hydrogen Energy — OpenAlex</description>
+    </item>
+    <item>
+      <title>Surface-reconstructed phosphorus-doped CuFe oxide nanostructures for energy-efficient methanol-assisted water electrolysis</title>
+      <link>https://doi.org/10.1016/j.fuel.2026.142347</link>
+      <guid isPermaLink="false">molecola-ac9ef1cbd3949e21</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Fuel — OpenAlex</description>
+    </item>
+    <item>
+      <title>RuO 2 -anchored, NiCo-embedded nitrogen-doped carbon nanofibers as a free-standing electrode for efficient alkaline hydrogen evolution</title>
+      <link>https://doi.org/10.1088/2631-6331/aeb52a</link>
+      <guid isPermaLink="false">molecola-c2109bac7092ef49</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Functional Composites and Structures — OpenAlex</description>
+    </item>
+    <item>
+      <title>Dual-modified iron oxide-graphene nanocomposites for high-performance lithium-ion storage</title>
+      <link>https://doi.org/10.1016/j.est.2026.125797</link>
+      <guid isPermaLink="false">molecola-068ac8fb97ee70b8</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Energy Storage — OpenAlex</description>
+    </item>
+    <item>
+      <title>Integrated Physiological, Metabolomic, and Transcriptomic Analysis to Reveal the Mechanism of NaHS-Derived Hydrogen Sulfide Reducing Browning in Fresh-Cut Potatoes</title>
+      <link>https://doi.org/10.3390/foods15234275</link>
+      <guid isPermaLink="false">molecola-115cbf333297ec5a</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Foods — OpenAlex</description>
+    </item>
+    <item>
+      <title>Environmental and Economic Assessments of Compressed and Liquid Hydrogen Road Transportation: Effects of Storage Pressure, Transport Distance, and Truck Powertrain</title>
+      <link>https://doi.org/10.1016/j.ijhydene.2026.158714</link>
+      <guid isPermaLink="false">molecola-b533cdb741f7c621</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>International Journal of Hydrogen Energy — OpenAlex</description>
+    </item>
+    <item>
+      <title>An Ionic Hydrogen-Bonded Organic Framework Exhibiting Dual Emission and Photochromism Mediated by Photoinduced Electron Transfer</title>
+      <link>https://doi.org/10.1021/acs.cgd.6c01053</link>
+      <guid isPermaLink="false">molecola-542acae8778eba5f</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Crystal Growth &amp; Design — OpenAlex</description>
     </item>
     <item>
       <title>Fincantieri Delivers Viking Libra Cruise Ship With Liquefied Hydrogen and Fuel-Cell Propulsion</title>
@@ -351,102 +447,6 @@
       <pubDate>Thu, 26 Nov 2026 02:06:12 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>OMV is leading a major renewable hydrogen project in Austria with a 140 MW plant aimed at replacing fossil-based hydrogen in refining processes. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Next Hydrogen and H2 Manufacturing Collaborate to Advance Modular Hydrogen Production Systems in North America</title>
-      <link>http://www.hydrogenfuelnews.com/next-hydrogen-and-h2-manufacturing-collaborate-to-advance-modular-hydrogen-produ/8577170/</link>
-      <guid isPermaLink="false">molecola-eb4599cccc2b5d2e</guid>
-      <pubDate>Thu, 26 Nov 2026 02:05:50 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Next Hydrogen Solutions and H2 Manufacturing are collaborating to streamline hydrogen production and infrastructure across North America, combining advanced electrolyzers with essential compression and storage… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>CF Industries to Acquire Mosaic's Faustina Ammonia Production Facility</title>
-      <link>http://www.hydrogenfuelnews.com/cf-industries-to-acquire-mosaic-s-faustina-ammonia-production-facility/8577168/</link>
-      <guid isPermaLink="false">molecola-0971c606066f5b52</guid>
-      <pubDate>Thu, 26 Nov 2026 02:05:23 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>CF Industries to Acquire Mosaic's Faustina Ammonia Production Facility — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Conditions for power-to-hydrogen as electricity storage in the Swiss electricity sector</title>
-      <link>https://doi.org/10.1088/2753-3751/aec2ee</link>
-      <guid isPermaLink="false">molecola-0511a06655b7428d</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Environmental Research Energy — OpenAlex</description>
-    </item>
-    <item>
-      <title>Power-ammonia coproduction by biogas-fed HSOFC, heat recovery, and P2X: application of LS-boosting machine learning and grey wolf optimizer with thermodynamic, exergoeconomic, and life cycle assessment</title>
-      <link>https://doi.org/10.1016/j.enconman.2026.122435</link>
-      <guid isPermaLink="false">molecola-6000bcd904d7e47f</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Energy Conversion and Management — OpenAlex</description>
-    </item>
-    <item>
-      <title>Beyond Installed Capacity: Stress-Testing Lithuania’s 2030 Renewable Energy Targets over 35 Weather Years</title>
-      <link>https://doi.org/10.3390/su182312062</link>
-      <guid isPermaLink="false">molecola-cd76f970fd24e768</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Sustainability — OpenAlex</description>
-    </item>
-    <item>
-      <title>Rock Permeability Effects on Hydrogen Flow in Subsurface Water Aquifers</title>
-      <link>https://doi.org/10.1002/ghg.70056</link>
-      <guid isPermaLink="false">molecola-cd258a82ffdceb4e</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Greenhouse Gases Science and Technology — OpenAlex</description>
-    </item>
-    <item>
-      <title>Transformation of regional energy systems – An integrative approach to optimised site planning for regional hydrogen production</title>
-      <link>https://doi.org/10.14512/rur.3570</link>
-      <guid isPermaLink="false">molecola-1831834df9593e8f</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Raumforschung und Raumordnung / Spatial Research and Planning — OpenAlex</description>
-    </item>
-    <item>
-      <title>Co/Fe Bimetallic Coordination-Induced Interfacial Catalysis of Ball-Milled CoFe-MOF-74 for Boosting Hydrogen Storage Performance of MgH2</title>
-      <link>https://doi.org/10.1016/j.ijhydene.2026.158803</link>
-      <guid isPermaLink="false">molecola-61b37ff6c8acc166</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>International Journal of Hydrogen Energy — OpenAlex</description>
-    </item>
-    <item>
-      <title>Dynamic Flexibility Assessment of Green Ammonia Systems: A Comparative Study of Three Reactor Configurations Under Renewable Fluctuation and Typical Disturbances</title>
-      <link>https://doi.org/10.1016/j.ijhydene.2026.158890</link>
-      <guid isPermaLink="false">molecola-c82777e0dd72ae61</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>International Journal of Hydrogen Energy — OpenAlex</description>
-    </item>
-    <item>
-      <title>Robust short-term generation scheduling considering the interaction between hydropower and hydrogen storage under photovoltaic integration</title>
-      <link>https://doi.org/10.1016/j.est.2026.125416</link>
-      <guid isPermaLink="false">molecola-9f4125a7d160491c</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Journal of Energy Storage — OpenAlex</description>
-    </item>
-    <item>
-      <title>Diamond Quantum Sensors Improve Deuterium NMR Spin-Number Sensitivity by Up to Eight Orders of Magnitude</title>
-      <link>https://doi.org/10.5281/zenodo.24551334</link>
-      <guid isPermaLink="false">molecola-074019fc5caf786a</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — OpenAlex</description>
-    </item>
-    <item>
-      <title>Smoltek Receives SEK 1.1 Million in Funding for Battery Technology Projects</title>
-      <link>https://fuelcellsworks.com/2026/11/25/battery/smoltek-receives-sek-1-1-million-in-funding-for-battery-technology-projects</link>
-      <guid isPermaLink="false">molecola-8ffc657946b75928</guid>
-      <pubDate>Wed, 25 Nov 2026 17:27:45 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Smoltek Receives SEK 1.1 Million in Funding for Battery Technology Projects — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>

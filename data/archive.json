@@ -1,6 +1,73 @@
 {
- "count": 3621,
+ "count": 3639,
  "items": [
+  {
+   "authors": [
+    "Alex Ariel Fernández-Andrade",
+    "Katherine A. Arriagada-Fuentes",
+    "Romel Jiménez",
+    "Marcelo Eduardo Domine",
+    "Cristian H. Campos",
+    "Yannay Casas-Ledón"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "ACS Sustainable Chemistry & Engineering",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "0a4243b1df5128c7",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acssuschemeng.6c10840",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Lewis Acid Sites and Pd0 Cooperatively Govern Furfural Reductive Amination over Pd/ZrO2−TiO2 Catalysts"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-28T13:29:07+00:00",
+   "excerpt": "Valves and the actuators that move them are routine, well-maintained plant equipment. What is changing is how much they can report about their own condition, and how closely owners weigh their energy use and",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "ba166eff688c87d1",
+   "lang": "en",
+   "link": "https://www.powermag.com/power-plant-valves-and-operators-critical-components-that-have-to-work-when-needed/",
+   "manual": null,
+   "paywall": false,
+   "source": "POWER",
+   "source_slug": "power",
+   "title": "Power Plant Valves and Operators: Critical Components That Have to Work When Needed"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-27T17:08:47+00:00",
+   "excerpt": "Storengy is broadening its hydrogen storage strategy with new caverns in France and ongoing projects in Germany, marking a significant move in Europe’s hydrogen infrastructure.",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "fa6f4bc861a78d9a",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/storengy-expands-hydrogen-storage-strategies-with-new-cavern-projects-in-france-/8577184/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Storengy Expands Hydrogen Storage Strategies with New Cavern Projects in France and Germany"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-27T17:06:21+00:00",
+   "excerpt": "The INPEX Corporation's Kashiwazaki Hydrogen Park has launched a groundbreaking project integrating hydrogen and ammonia production with carbon capture, showcasing new technologies and strategic advancements in Japan's…",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "7e0bf5c75b44b5b7",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/inpex-basf-and-jgc-s-integrated-blue-hydrogen-and-ammonia-project-begins-operati/8577181/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "INPEX, BASF, and JGC's Integrated Blue Hydrogen and Ammonia Project Begins Operations in Japan"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -307,6 +374,288 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Techno-Economic and Environmental Assessment of Seasonal Operating Strategies for Wind−Thermal Coupled Hydrogen and Methanol Coproduction"
+  },
+  {
+   "authors": [
+    "Jonas Spielmann",
+    "Lukas Braun",
+    "Sergey Yaroslavtsev",
+    "Dmitry E. Doronkin",
+    "Jianing Bao",
+    "Nils Thönissen"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "ChemSusChem",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "edc2a545aa9aaeb4",
+   "lang": "en",
+   "link": "https://doi.org/10.1002/cssc.71227",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Iron as Energy Carrier: Cycling Behavior Probed via In Situ Mössbauer and X‐Ray Absorption Spectroscopy Combined With X‐Ray Diffraction"
+  },
+  {
+   "authors": [
+    "Andrea Isella",
+    "Davide Manca"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "23e8595fd22bc1be",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.158764",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A Two-Degree-of-Freedom Criterion for the Supervisory Scheduling and Design Verification of Power-to-Hydrogen Plants"
+  },
+  {
+   "authors": [
+    "Raman Kumar",
+    "Shanmugam Manivannan"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Fuel",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "ac9ef1cbd3949e21",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.fuel.2026.142347",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Surface-reconstructed phosphorus-doped CuFe oxide nanostructures for energy-efficient methanol-assisted water electrolysis"
+  },
+  {
+   "authors": [
+    "Jii Song",
+    "Myung-In Kim",
+    "Ji Won Suk"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Functional Composites and Structures",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "c2109bac7092ef49",
+   "lang": "en",
+   "link": "https://doi.org/10.1088/2631-6331/aeb52a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "RuO 2 -anchored, NiCo-embedded nitrogen-doped carbon nanofibers as a free-standing electrode for efficient alkaline hydrogen evolution"
+  },
+  {
+   "authors": [
+    "Yuan Qiao",
+    "Haiyang Fu",
+    "Bo Gao",
+    "Zhuang Liu",
+    "Ali Reza Kamali"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Journal of Energy Storage",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "068ac8fb97ee70b8",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.est.2026.125797",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dual-modified iron oxide-graphene nanocomposites for high-performance lithium-ion storage"
+  },
+  {
+   "authors": [
+    "Guoqin Li",
+    "Fei Li",
+    "Xinxin Wang",
+    "Zhonghua Cao",
+    "Xiaosa Yang",
+    "Kedan Chen"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Foods",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "115cbf333297ec5a",
+   "lang": "en",
+   "link": "https://doi.org/10.3390/foods15234275",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Integrated Physiological, Metabolomic, and Transcriptomic Analysis to Reveal the Mechanism of NaHS-Derived Hydrogen Sulfide Reducing Browning in Fresh-Cut Potatoes"
+  },
+  {
+   "authors": [
+    "Merve Altuntas",
+    "Doğan Erdemir"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "b533cdb741f7c621",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.158714",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Environmental and Economic Assessments of Compressed and Liquid Hydrogen Road Transportation: Effects of Storage Pressure, Transport Distance, and Truck Powertrain"
+  },
+  {
+   "authors": [
+    "Bin Zhou",
+    "Jia-Yu Wang",
+    "Si-si ZHANG",
+    "Wenmin Zhang",
+    "Li‐Hui Cao"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Crystal Growth & Design",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "542acae8778eba5f",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acs.cgd.6c01053",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "An Ionic Hydrogen-Bonded Organic Framework Exhibiting Dual Emission and Photochromism Mediated by Photoinduced Electron Transfer"
+  },
+  {
+   "authors": [
+    "Nasrin Jabbarvand Behrooz",
+    "Jaber Jahanbin Sardroodi",
+    "Gholamreza Pazuki",
+    "Naghmeh Hadidi"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Scientific Reports",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "ef3d736b75ffd00a",
+   "lang": "en",
+   "link": "https://doi.org/10.1038/s41598-026-77139-8",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Novel glycerol–sugar natural deep eutectic solvents: a combined computational and experimental study of physicochemical properties"
+  },
+  {
+   "authors": [
+    "Lina Chen",
+    "Qixing Jia",
+    "Zeyuan Li",
+    "Chenglong Yu",
+    "Junjun Wang",
+    "Fangzhu Qing"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Journal of Energy Storage",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "2dd0a97273712ea5",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.est.2026.125990",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Challenges and modification strategies of zinc anodes in aqueous zinc-ion batteries: a mini review"
+  },
+  {
+   "authors": [
+    "Yuhe Song",
+    "Lei Zhang",
+    "Juan Song",
+    "Jing Liu",
+    "Wenfei Zhu",
+    "Nianqing Zhu"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Molecules",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "db78352b7464b60f",
+   "lang": "en",
+   "link": "https://doi.org/10.3390/molecules31234353",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Sulfurization of Core–Shell Co-MOF@CoMo-LDH Heterostructure for High-Efficiency Alkaline Oxygen Evolution Reaction"
+  },
+  {
+   "authors": [
+    "Tu Anh Ngo",
+    "Ashwin Thapa Magar",
+    "Yiping Zhao",
+    "Tho Duc Nguyen"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "ACS Sensors",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "ba891f056f852310",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acssensors.6c04363",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Interfacial Control of Hydrogen Exchange Kinetics in Ultrathin Nanostructured PdCo Chemiresistive Sensors"
+  },
+  {
+   "authors": [
+    "GRANT Garant s.r.o."
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "Zenodo (CERN European Organization for Nuclear Research)",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "5fb695ca416b88c5",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24605892",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "D6.2 - Report on the Visual Identity and Online Profile of The Project"
+  },
+  {
+   "authors": [
+    "Aitor Beloki-Arrondo",
+    "P. Pérez",
+    "Iñaki Madinabeitia",
+    "E. Andrés",
+    "E. Gesalaga",
+    "Iñigo Ortega‐Fernández"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-27T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-11-28T15:25:10+00:00",
+   "id": "e60585155047e876",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.158815",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Toward Cost-Efficient Hydrogen: Techno-Economic and Safety Insights into Refueling Stations"
   },
   {
    "authors": [],
@@ -64329,6 +64678,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-11-28T03:15:43+00:00",
+ "updated": "2026-11-28T15:25:10+00:00",
  "version": 2
 }
