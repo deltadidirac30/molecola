@@ -1,5 +1,5 @@
 {
- "count": 3647,
+ "count": 3662,
  "items": [
   {
    "authors": [
@@ -135,6 +135,23 @@
   },
   {
    "authors": [
+    "Khaled Alnssara"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Zenodo (CERN European Organization for Nuclear Research)",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "4e04cf3c12fad178",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24624285",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "STUDY OF NANOSTRUCTURED METAL HYDRIDES FOR HYDROGEN STORAGE APPLICATIONS"
+  },
+  {
+   "authors": [
     "Alex Ariel Fernández-Andrade",
     "Katherine A. Arriagada-Fuentes",
     "Romel Jiménez",
@@ -154,6 +171,23 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Lewis Acid Sites and Pd0 Cooperatively Govern Furfural Reductive Amination over Pd/ZrO2−TiO2 Catalysts"
+  },
+  {
+   "authors": [
+    "Umesh Kumar Rathod"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Indian Journal of Petroleum Engineering",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "97e09f2468f7c903",
+   "lang": "en",
+   "link": "https://doi.org/10.54105/ijpe.b1925.06021126",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hydrogen: Advanced Engineering and Safety Controls in High-Purity Green Hydrogen Electrolysis Plants"
   },
   {
    "authors": [],
@@ -199,6 +233,274 @@
    "source": "Hydrogen Fuel News",
    "source_slug": "hydrogen-fuel-news",
    "title": "Hydrogen Council Reports Over 570 Projects Committed to Clean Hydrogen"
+  },
+  {
+   "authors": [
+    "Pengfei Su",
+    "Yue Zhou",
+    "Hongyi Li",
+    "Héctor D. Pérez",
+    "Jianzhong Wu"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Energy Conversion and Management",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "72a6ec6ba41db8fb",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.enconman.2026.122384",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Decarbonisation pathways for a steel plant within an evolving hydrogen-driven regional energy system"
+  },
+  {
+   "authors": [
+    "Danieli Braun Vargas",
+    "Witold-Roger Poganietz",
+    "Maryegli Fuss"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Energy Sustainability and Society",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "16068a9bcd45a6be",
+   "lang": "en",
+   "link": "https://doi.org/10.1186/s13705-026-00623-6",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Governance building under uncertainty: the case of Brazilian offshore wind power regulation"
+  },
+  {
+   "authors": [
+    "Anej Blažič",
+    "Anja Sedminek",
+    "Stanislav S. Yakushkin",
+    "Aleksandra Zamljen",
+    "Andraž Teržan",
+    "Blaž Likozar"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Fuel",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "987d260510f9aa97",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.fuel.2026.142305",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dynamic electrified CO2 hydrogenation to methanol over magnetically heated Cu/ZnO catalysts"
+  },
+  {
+   "authors": [
+    "Arslan Khurram",
+    "Habib Ullah",
+    "Zill E Huma",
+    "Sadaf Mutahir",
+    "Shehriyar",
+    "Congyi Wang"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Biomass and Bioenergy",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "fff731d62019db39",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.biombioe.2026.110343",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Sustainable biochar/g-C3N4 composite derived from milk tea waste for enhanced methyl green adsorption: A combined experimental and machine learning study"
+  },
+  {
+   "authors": [
+    "Hanamanthappa B. Sedamkar"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "ಅಕ್ಷರಸೂರ್ಯ (AKSHARASURYA)",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "1b24516b5e00104a",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24124092",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Green Technology and Green Industries: A Study"
+  },
+  {
+   "authors": [
+    "Laura Raquel Ochoa-Rodríguez",
+    "Reina Araceli Mauricio-Sánchez",
+    "Diego A. Bravo‐Alfaro",
+    "Gabriel Luna‐Bárcenas",
+    "Arturo Mendoza-Galván"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "ACS Omega",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "e84cfc2e3a5655e8",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acsomega.6c09172",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Unveiling Interfacial Water Dynamics and Destabilization in SNEDDS via Kramers–Kronig ATR-FTIR Spectroscopy"
+  },
+  {
+   "authors": [
+    "Jamal Shah",
+    "Javid Ullah",
+    "Zia Ur Rehman",
+    "Asma Kamal",
+    "Ibrar Ahmad",
+    "Farhat Bibi"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Journal of Materials Science Materials in Electronics",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "9e028d0e73ab1120",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s10854-026-19043-5",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Enhancing supercapacitor and electrocatalytic performance by utilizing the zinc–nickel synergistic effect on bimetallic Prussian blue analogues"
+  },
+  {
+   "authors": [
+    "Yuetong Liu",
+    "蒋启华",
+    "Yang Wang",
+    "Pengcheng Lin"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Industrial & Engineering Chemistry Research",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "9c9fe280c6999aac",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acs.iecr.6c04161",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Simultaneously Enhancing the Thermoelectric Performance and Stretchability of Ionic Hydrogels by Supramolecular Engineering for Self-Powered Human–Computer Interaction"
+  },
+  {
+   "authors": [
+    "Haotian Yu",
+    "Zeming Yuan",
+    "Xia Li",
+    "Jiaxin Li",
+    "Junhao Lin",
+    "中罡 韩"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Journal of Magnesium and Alloys",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "9b126576ce336787",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.jma.2026.102416",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Optimization of Ti₃C₂Tx MXene content for enhanced hydrogen storage performance of MgH₂ through interfacial catalysis"
+  },
+  {
+   "authors": [
+    "Tasawar Abbas",
+    "Sohail Mumtaz",
+    "Lamia Abu El Maati",
+    "Mohammed T. Alotaibi",
+    "Sahar G. Tawfik",
+    "Abduvali Sottarov"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Ionics",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "17974241a8f47916",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s11581-026-07661-2",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A next-generation GQDs-Doped UiO-66/ZrS2 composite electrode for energy storage and hydrogen evolution applications"
+  },
+  {
+   "authors": [
+    "Pei-Yun Zhou",
+    "Li-Gang Feng"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Journal of Electrochemistry",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "9f4b5852301df934",
+   "lang": "en",
+   "link": "https://doi.org/10.61558/2993-074x.3626",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Toward Efficient Small Organic Molecule Electrooxidation: Catalyst Interface Engineering"
+  },
+  {
+   "authors": [
+    "Yuting Deng",
+    "Yongjie Wang",
+    "Zhong‐Jie Jiang",
+    "Zhong‐Jie Jiang"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Small",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "724c50a5ce2e0fc9",
+   "lang": "en",
+   "link": "https://doi.org/10.1002/smll.76870",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dual Synergy of Pr Single Atoms and In Situ Oxygen Vacancies Enables Interfacial Water Reorganization and Pathway Switching Toward Efficient Nitrate‐to‐Ammonia Electrosynthesis"
+  },
+  {
+   "authors": [
+    "Xinyu Liu",
+    "Weizhong Chen",
+    "Peng Li",
+    "Xianjun Tan",
+    "Xiang Ci",
+    "Jianping Yang"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-28T00:00:00+00:00",
+   "excerpt": "Journal of Energy Storage",
+   "first_seen": "2026-11-29T17:42:52+00:00",
+   "id": "409f65ec36ab0f11",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.est.2026.125903",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Leakage risk assessment of underground hydrogen storage caverns: Insights from China's first hard-rock pilot project"
   },
   {
    "authors": [],
@@ -64821,6 +65123,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-11-29T07:10:36+00:00",
+ "updated": "2026-11-29T17:42:52+00:00",
  "version": 2
 }

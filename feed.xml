@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:42:36 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Mass–energy relationships in multirotor unmanned aerial vehicles powered by proton exchange membrane fuel cells: An indicator-based approach</title>
@@ -65,12 +65,28 @@
       <description>CSUSB ScholarWorks (California State University, San Bernardino) — OpenAlex</description>
     </item>
     <item>
+      <title>STUDY OF NANOSTRUCTURED METAL HYDRIDES FOR HYDROGEN STORAGE APPLICATIONS</title>
+      <link>https://doi.org/10.5281/zenodo.24624285</link>
+      <guid isPermaLink="false">molecola-4e04cf3c12fad178</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — OpenAlex</description>
+    </item>
+    <item>
       <title>Lewis Acid Sites and Pd0 Cooperatively Govern Furfural Reductive Amination over Pd/ZrO2−TiO2 Catalysts</title>
       <link>https://doi.org/10.1021/acssuschemeng.6c10840</link>
       <guid isPermaLink="false">molecola-0a4243b1df5128c7</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>ACS Sustainable Chemistry &amp; Engineering — OpenAlex</description>
+    </item>
+    <item>
+      <title>Hydrogen: Advanced Engineering and Safety Controls in High-Purity Green Hydrogen Electrolysis Plants</title>
+      <link>https://doi.org/10.54105/ijpe.b1925.06021126</link>
+      <guid isPermaLink="false">molecola-97e09f2468f7c903</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Indian Journal of Petroleum Engineering — OpenAlex</description>
     </item>
     <item>
       <title>Power Plant Valves and Operators: Critical Components That Have to Work When Needed</title>
@@ -263,22 +279,6 @@
       <pubDate>Fri, 27 Nov 2026 04:08:46 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>South Africa is advancing its green hydrogen economy by leveraging its platinum resources through strategic partnerships, highlighted at the recent MISTRA PGM Roundtable. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Techno-Economic and Environmental Assessment of Seasonal Operating Strategies for Wind−Thermal Coupled Hydrogen and Methanol Coproduction</title>
-      <link>https://doi.org/10.1021/acssuschemeng.6c10112</link>
-      <guid isPermaLink="false">molecola-5008eb97e1884d93</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>ACS Sustainable Chemistry &amp; Engineering — OpenAlex</description>
-    </item>
-    <item>
-      <title>Iron as Energy Carrier: Cycling Behavior Probed via In Situ Mössbauer and X‐Ray Absorption Spectroscopy Combined With X‐Ray Diffraction</title>
-      <link>https://doi.org/10.1002/cssc.71227</link>
-      <guid isPermaLink="false">molecola-edc2a545aa9aaeb4</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>ChemSusChem — OpenAlex</description>
     </item>
     <item>
       <title>Fincantieri Delivers Viking Libra Cruise Ship With Liquefied Hydrogen and Fuel-Cell Propulsion</title>
