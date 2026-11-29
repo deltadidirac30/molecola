@@ -1,6 +1,138 @@
 {
- "count": 3639,
+ "count": 3647,
  "items": [
+  {
+   "authors": [
+    "Maciej Mrozowski",
+    "Jarosław Sęp",
+    "Piotr Antoni Wygonik"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Advances in Science and Technology – Research Journal",
+   "first_seen": "2026-10-31T19:14:22+00:00",
+   "id": "e38c95f4753be6d0",
+   "lang": "en",
+   "link": "https://doi.org/10.12913/22998624/230955",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Mass–energy relationships in multirotor unmanned aerial vehicles powered by proton exchange membrane fuel cells: An indicator-based approach"
+  },
+  {
+   "authors": [
+    "Rami Al Najada",
+    "Mohamed Mahmoud",
+    "Mian Mobeen Shaukat"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Journal of Sustainable Development of Energy Water and Environment Systems",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "476261918dcf15d7",
+   "lang": "en",
+   "link": "https://doi.org/10.13044/j.sdewes.d14.0743",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "AI-Driven Forecasting of Hydrogen and Aluminium Hydroxide Production from Aluminium Slag in Saudi Arabia"
+  },
+  {
+   "authors": [
+    "Refaa Samir Ahmed Abdelal",
+    "Esraa Reda Farahat"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Journal of Association of Arab Universities for Tourism and Hospitality",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "4be5df386eb15200",
+   "lang": "en",
+   "link": "https://doi.org/10.21608/jaauth.2026.510622.1795",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "The Relationship between Green Hydrogen Technology Adoption and Carbon Neutrality Achievement in the Egyptian Tourism and Hotel Sectors: An Analysis of the Mediating Role of Carbon Footprint"
+  },
+  {
+   "authors": [
+    "Trần Đức Chuyển",
+    "Nguyen Thanh Tinh"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Bulletin of Electrical Engineering and Informatics",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "831d4d5766c9b386",
+   "lang": "en",
+   "link": "https://doi.org/10.11591/eei.v15i6.14248",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Control of PMSG for a hydroelectric power factory using adaptive sliding mode control with disturbances"
+  },
+  {
+   "authors": [
+    "Ahmad Rosyid Idris",
+    "Faizal Arya Samman",
+    "Alamsyah Achmad",
+    "Musfirah Putri Lukman",
+    "Syamsumarlin Taha"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Bulletin of Electrical Engineering and Informatics",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "f1efdbe56bfd01a5",
+   "lang": "en",
+   "link": "https://doi.org/10.11591/eei.v15i6.12094",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Investigation of maximum molar point on green hydrogen production using power electronic converter"
+  },
+  {
+   "authors": [
+    "Farhang Razavi",
+    "Negar Mohammadi Pour",
+    "Azizollah Kheiry",
+    "Zeinab Asle-Mohammadi"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Journal of Horticulture and Postharvest Research",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "842bc04b8fc25762",
+   "lang": "en",
+   "link": "https://doi.org/10.22077/jhpr.2026.9777.1550",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Enhancing postharvest quality and antioxidant enzyme activities in Camarosa strawberries by chlorogenic acid treatment during cold storage"
+  },
+  {
+   "authors": [
+    "Gustavo Martinez"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "CSUSB ScholarWorks (California State University, San Bernardino)",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "ae3c9805a89435f1",
+   "lang": "en",
+   "link": "https://openalex.org/W7237378495",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "DESIGN AND CONSTRUCTION OF A CRYOGENIC SIEVERTS-TYPE SETUP FOR TESTING POROUS HYDROGEN STORAGE MATERIALS"
+  },
   {
    "authors": [
     "Alex Ariel Fernández-Andrade",
@@ -37,6 +169,36 @@
    "source": "POWER",
    "source_slug": "power",
    "title": "Power Plant Valves and Operators: Critical Components That Have to Work When Needed"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-28T06:06:22+00:00",
+   "excerpt": "Brockhaus Group advances green hydrogen production with BlueCube in Plettenberg, aiming to replace grey hydrogen in steel processing with sustainable options powered by renewable electricity.",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "327a31091ecb448a",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/brockhaus-develops-bluecube-modular-green-hydrogen-production-for-steel-processi/8577187/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Brockhaus Develops BlueCube: Modular Green Hydrogen Production for Steel Processing"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-28T06:06:02+00:00",
+   "excerpt": "The Hydrogen Council recently reported that over 570 clean hydrogen projects have secured more than USD 130 billion in investment, underscoring a critical shift in the sector focused on energy security…",
+   "first_seen": "2026-11-29T07:10:36+00:00",
+   "id": "7fabc0cfe0873fb8",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/hydrogen-council-reports-over-570-projects-committed-to-clean-hydrogen/8577186/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen Council Reports Over 570 Projects Committed to Clean Hydrogen"
   },
   {
    "authors": [],
@@ -20466,25 +20628,6 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Integrating Ru nanoparticles and single-atom sites in Ni-YSZ fuel electrodes for enhanced steam electrolysis in solid oxide electrolysis cells"
-  },
-  {
-   "authors": [
-    "Maciej Mrozowski",
-    "Jarosław Sęp",
-    "P. Wygonik"
-   ],
-   "category": "ricerca",
-   "date": "2026-10-29T00:00:00+00:00",
-   "excerpt": "Advances in Science and Technology – Research Journal",
-   "first_seen": "2026-10-31T19:14:22+00:00",
-   "id": "e38c95f4753be6d0",
-   "lang": "en",
-   "link": "https://doi.org/10.12913/22998624/230955",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Mass–energy relationships in multirotor unmanned aerial vehicles powered by proton exchange membrane fuel cells: An indicator-based approach"
   },
   {
    "authors": [
@@ -64678,6 +64821,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-11-28T23:37:24+00:00",
+ "updated": "2026-11-29T07:10:36+00:00",
  "version": 2
 }

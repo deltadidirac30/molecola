@@ -6,8 +6,64 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:37:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:10:14 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Mass–energy relationships in multirotor unmanned aerial vehicles powered by proton exchange membrane fuel cells: An indicator-based approach</title>
+      <link>https://doi.org/10.12913/22998624/230955</link>
+      <guid isPermaLink="false">molecola-e38c95f4753be6d0</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Advances in Science and Technology – Research Journal — OpenAlex</description>
+    </item>
+    <item>
+      <title>AI-Driven Forecasting of Hydrogen and Aluminium Hydroxide Production from Aluminium Slag in Saudi Arabia</title>
+      <link>https://doi.org/10.13044/j.sdewes.d14.0743</link>
+      <guid isPermaLink="false">molecola-476261918dcf15d7</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Sustainable Development of Energy Water and Environment Systems — OpenAlex</description>
+    </item>
+    <item>
+      <title>The Relationship between Green Hydrogen Technology Adoption and Carbon Neutrality Achievement in the Egyptian Tourism and Hotel Sectors: An Analysis of the Mediating Role of Carbon Footprint</title>
+      <link>https://doi.org/10.21608/jaauth.2026.510622.1795</link>
+      <guid isPermaLink="false">molecola-4be5df386eb15200</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Association of Arab Universities for Tourism and Hospitality — OpenAlex</description>
+    </item>
+    <item>
+      <title>Control of PMSG for a hydroelectric power factory using adaptive sliding mode control with disturbances</title>
+      <link>https://doi.org/10.11591/eei.v15i6.14248</link>
+      <guid isPermaLink="false">molecola-831d4d5766c9b386</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Bulletin of Electrical Engineering and Informatics — OpenAlex</description>
+    </item>
+    <item>
+      <title>Investigation of maximum molar point on green hydrogen production using power electronic converter</title>
+      <link>https://doi.org/10.11591/eei.v15i6.12094</link>
+      <guid isPermaLink="false">molecola-f1efdbe56bfd01a5</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Bulletin of Electrical Engineering and Informatics — OpenAlex</description>
+    </item>
+    <item>
+      <title>Enhancing postharvest quality and antioxidant enzyme activities in Camarosa strawberries by chlorogenic acid treatment during cold storage</title>
+      <link>https://doi.org/10.22077/jhpr.2026.9777.1550</link>
+      <guid isPermaLink="false">molecola-842bc04b8fc25762</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Horticulture and Postharvest Research — OpenAlex</description>
+    </item>
+    <item>
+      <title>DESIGN AND CONSTRUCTION OF A CRYOGENIC SIEVERTS-TYPE SETUP FOR TESTING POROUS HYDROGEN STORAGE MATERIALS</title>
+      <link>https://openalex.org/W7237378495</link>
+      <guid isPermaLink="false">molecola-ae3c9805a89435f1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>CSUSB ScholarWorks (California State University, San Bernardino) — OpenAlex</description>
+    </item>
     <item>
       <title>Lewis Acid Sites and Pd0 Cooperatively Govern Furfural Reductive Amination over Pd/ZrO2−TiO2 Catalysts</title>
       <link>https://doi.org/10.1021/acssuschemeng.6c10840</link>
@@ -23,6 +79,22 @@
       <pubDate>Sat, 28 Nov 2026 13:29:07 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">POWER</source>
       <description>Valves and the actuators that move them are routine, well-maintained plant equipment. What is changing is how much they can report about their own condition, and how closely owners weigh their energy use and — POWER</description>
+    </item>
+    <item>
+      <title>Brockhaus Develops BlueCube: Modular Green Hydrogen Production for Steel Processing</title>
+      <link>http://www.hydrogenfuelnews.com/brockhaus-develops-bluecube-modular-green-hydrogen-production-for-steel-processi/8577187/</link>
+      <guid isPermaLink="false">molecola-327a31091ecb448a</guid>
+      <pubDate>Sat, 28 Nov 2026 06:06:22 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Brockhaus Group advances green hydrogen production with BlueCube in Plettenberg, aiming to replace grey hydrogen in steel processing with sustainable options powered by renewable electricity. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen Council Reports Over 570 Projects Committed to Clean Hydrogen</title>
+      <link>http://www.hydrogenfuelnews.com/hydrogen-council-reports-over-570-projects-committed-to-clean-hydrogen/8577186/</link>
+      <guid isPermaLink="false">molecola-7fabc0cfe0873fb8</guid>
+      <pubDate>Sat, 28 Nov 2026 06:06:02 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>The Hydrogen Council recently reported that over 570 clean hydrogen projects have secured more than USD 130 billion in investment, underscoring a critical shift in the sector focused on energy security… — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>Storengy Expands Hydrogen Storage Strategies with New Cavern Projects in France and Germany</title>
@@ -209,62 +281,6 @@
       <description>ChemSusChem — OpenAlex</description>
     </item>
     <item>
-      <title>A Two-Degree-of-Freedom Criterion for the Supervisory Scheduling and Design Verification of Power-to-Hydrogen Plants</title>
-      <link>https://doi.org/10.1016/j.ijhydene.2026.158764</link>
-      <guid isPermaLink="false">molecola-23e8595fd22bc1be</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>International Journal of Hydrogen Energy — OpenAlex</description>
-    </item>
-    <item>
-      <title>Surface-reconstructed phosphorus-doped CuFe oxide nanostructures for energy-efficient methanol-assisted water electrolysis</title>
-      <link>https://doi.org/10.1016/j.fuel.2026.142347</link>
-      <guid isPermaLink="false">molecola-ac9ef1cbd3949e21</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Fuel — OpenAlex</description>
-    </item>
-    <item>
-      <title>RuO 2 -anchored, NiCo-embedded nitrogen-doped carbon nanofibers as a free-standing electrode for efficient alkaline hydrogen evolution</title>
-      <link>https://doi.org/10.1088/2631-6331/aeb52a</link>
-      <guid isPermaLink="false">molecola-c2109bac7092ef49</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Functional Composites and Structures — OpenAlex</description>
-    </item>
-    <item>
-      <title>Dual-modified iron oxide-graphene nanocomposites for high-performance lithium-ion storage</title>
-      <link>https://doi.org/10.1016/j.est.2026.125797</link>
-      <guid isPermaLink="false">molecola-068ac8fb97ee70b8</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Journal of Energy Storage — OpenAlex</description>
-    </item>
-    <item>
-      <title>Integrated Physiological, Metabolomic, and Transcriptomic Analysis to Reveal the Mechanism of NaHS-Derived Hydrogen Sulfide Reducing Browning in Fresh-Cut Potatoes</title>
-      <link>https://doi.org/10.3390/foods15234275</link>
-      <guid isPermaLink="false">molecola-115cbf333297ec5a</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Foods — OpenAlex</description>
-    </item>
-    <item>
-      <title>Environmental and Economic Assessments of Compressed and Liquid Hydrogen Road Transportation: Effects of Storage Pressure, Transport Distance, and Truck Powertrain</title>
-      <link>https://doi.org/10.1016/j.ijhydene.2026.158714</link>
-      <guid isPermaLink="false">molecola-b533cdb741f7c621</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>International Journal of Hydrogen Energy — OpenAlex</description>
-    </item>
-    <item>
-      <title>An Ionic Hydrogen-Bonded Organic Framework Exhibiting Dual Emission and Photochromism Mediated by Photoinduced Electron Transfer</title>
-      <link>https://doi.org/10.1021/acs.cgd.6c01053</link>
-      <guid isPermaLink="false">molecola-542acae8778eba5f</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Crystal Growth &amp; Design — OpenAlex</description>
-    </item>
-    <item>
       <title>Fincantieri Delivers Viking Libra Cruise Ship With Liquefied Hydrogen and Fuel-Cell Propulsion</title>
       <link>https://fuelcellsworks.com/2026/11/26/electrolyzer/fincantieri-delivers-viking-libra-cruise-ship-with-liquefied-hydrogen-and-fuel-cell-propulsion</link>
       <guid isPermaLink="false">molecola-4eb116939c0c0f9f</guid>
@@ -431,22 +447,6 @@
       <pubDate>Thu, 26 Nov 2026 02:07:10 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>China's newly published national standard GB/T 48426-2026 for hydrogen-based direct-reduction iron-making could change the steel industry forever. Supported by key players like HBIS Group, this standard aims to… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Wood Secures FEED Contract for BarMar Subsea Hydrogen Pipeline Connecting Spain and France</title>
-      <link>http://www.hydrogenfuelnews.com/wood-secures-feed-contract-for-barmar-subsea-hydrogen-pipeline-connecting-spain-/8577172/</link>
-      <guid isPermaLink="false">molecola-9a8889625a8e39fb</guid>
-      <pubDate>Thu, 26 Nov 2026 02:06:18 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Wood has been awarded a FEED contract for the BarMar hydrogen pipeline, linking Barcelona, Spain, to Fos-sur-Mer, France, part of the H2med initiative to enhance Europe's hydrogen infrastructure. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Austria's 140 MW Hydrogen Plant: Green Hydrogen Production</title>
-      <link>http://www.hydrogenfuelnews.com/austria-s-140-mw-hydrogen-plant-a-game-changer-for-green-hydrogen-production/8577171/</link>
-      <guid isPermaLink="false">molecola-a91a3e7bb33fb942</guid>
-      <pubDate>Thu, 26 Nov 2026 02:06:12 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>OMV is leading a major renewable hydrogen project in Austria with a 140 MW plant aimed at replacing fossil-based hydrogen in refining processes. — Hydrogen Fuel News</description>
     </item>
   </channel>
 </rss>
