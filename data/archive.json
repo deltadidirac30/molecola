@@ -1,5 +1,5 @@
 {
- "count": 3663,
+ "count": 3684,
  "items": [
   {
    "authors": [
@@ -151,6 +151,216 @@
    "title": "STUDY OF NANOSTRUCTURED METAL HYDRIDES FOR HYDROGEN STORAGE APPLICATIONS"
   },
   {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T17:39:14+00:00",
+   "excerpt": "Kit Carson Electric Cooperative (KCEC) reached its goal of 100% daytime solar in 2022, well ahead of most utilities. Now the New Mexico co-op is working on the harder half of the challenge: keeping the lights on after…",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "156fe4d80aad6bc8",
+   "lang": "en",
+   "link": "https://www.powermag.com/kit-carson-electric-cooperative-turns-to-hydrogen-to-extend-its-solar-success/",
+   "manual": null,
+   "paywall": false,
+   "source": "POWER",
+   "source_slug": "power",
+   "title": "Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T17:02:10+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "9f211bd2b0314176",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/battery/the-first-deployment-of-enervenue-s-fourth-generation-battery-delivers-87-percent-efficiency-over-more-than-540-full-cycles-in-its-first-year",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "The First Deployment of EnerVenue’s Fourth-Generation Battery Delivers 87% Efficiency over More than 540 Full Cycles in Its First Year."
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T16:34:03+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "e2a91c7a8461508e",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/h2/german-consortium-plans-offshore-green-hydrogen-facility-at-global-tech-i-wind-farm",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "German Consortium Plans Offshore Green Hydrogen Facility at Global Tech I Wind Farm"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T15:56:24+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "f42d6b77deb88e53",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/29/h2/bavaria-s-new-economy-minister-takes-on-aiwanger-s-hydrogen-agenda-at-bierwang-gas-storage-site",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Bavaria’s New Economy Minister Takes On Aiwanger’s Hydrogen Agenda at Bierwang Gas Storage Site"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T15:42:32+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "9353e1d3a870e6f8",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/fuel-cells/hydrogen-trucks-in-a-twin-test-hycet-and-h2haul-are-together-on-the-road-for-the-first-time",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Hydrogen Trucks in a Twin Test: HyCET and H2Haul Are Together on the Road for the First Time"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T15:34:56+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "43e832d7ceb33ffc",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/h2/germany-state-backing-needed-to-start-building-large-scale-hydrogen-storage-against-dunkelflaute-researchers",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Germany: State Backing Needed to Start Building Large-Scale Hydrogen Storage Against 'Dunkelflaute' – Researchers"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T15:30:13+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "37ab703ec6250462",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/electric/hyke-introduces-business-and-lounge-versions-of-f-15-luxury-electric-ferries",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Hyke Unveils New Urban Luxury Electric Ferries with Revolutionary Energy Efficiency"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T14:58:39+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "120e346f7a733d15",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/h2/analysis-could-a-right-wing-government-put-spain-s-green-hydrogen-plans-at-risk",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "ANALYSIS | Could a Right-Wing Government Put Spain’s Green Hydrogen Plans at Risk?"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T14:40:01+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "11aafce0ee50379f",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/26/fuel-cells/hollow-embossing-rollers-could-cut-bipolar-plate-manufacturing-costs-by-up-to-30-percent",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Hollow Embossing Rollers Could Cut Bipolar Plate Manufacturing Costs by up to 30%"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T14:23:08+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "83dcb2334d796b03",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/h2/imo-shipping-climate-deal-faces-critical-test-as-countries-clash-over-carbon-pricing-and-green-fuel-rules",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "IMO Shipping Climate Deal Faces Critical Test as Countries Clash Over Carbon Pricing and Green Fuel Rules"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T14:07:56+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "09d863c89504e02c",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/26/h2/monash-to-support-australia-korea-hydrogen-certification-compatibility-study",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Monash to Support Australia–Korea Hydrogen Certification Compatibility Study"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T13:50:25+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "8bfa9bf8dd538210",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/h2/beijing-proposes-30-percent-construction-subsidies-for-hydrogen-plants-pipelines-and-refuelling-stations",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Beijing Proposes 30% Construction Subsidies for Hydrogen Plants, Pipelines and Refuelling Stations"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T13:44:14+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "e849f97133496501",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/electrolyzer/hd-hydrogen-secures-400bn-us-301m-in-state-backed-investment",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "HD Hydrogen Secures ₩400Bn [US$301m] in State-Backed Investment"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T10:08:04+00:00",
+   "excerpt": "Saudi Arabia's Supreme Authority for Industrial Security and ACWA Power have partnered to enhance safety in green hydrogen and ammonia production, aligning with the country's Vision 2030 goals.",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "02a59e9efe821428",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/saudi-arabia-s-industrial-security-takes-a-major-step-towards-green-hydrogen-and/8577194/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Saudi Arabia’s Industrial Security Takes a Major Step Towards Green Hydrogen and Ammonia Safety"
+  },
+  {
    "authors": [
     "Alex Ariel Fernández-Andrade",
     "Katherine A. Arriagada-Fuentes",
@@ -188,6 +398,117 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Hydrogen: Advanced Engineering and Safety Controls in High-Purity Green Hydrogen Electrolysis Plants"
+  },
+  {
+   "authors": [
+    "Wei Yu",
+    "Yang He",
+    "Ming Li",
+    "Kabeh  Addi Nyahn",
+    "Yanyu Chen",
+    "Huanan Guan"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Microchimica Acta",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "a9c050e4ff813657",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s00604-026-08551-0",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Bimodal optical nanosensor based on upconversion fluorescence resonance energy transfer and gold nanoparticle interactions for sensitive colorimetric and fluorometric detection of ractopamine in pork"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-29T08:05:53+00:00",
+   "excerpt": "ULEMCo's conversion of a Fendt tractor to hydrogen-diesel dual fuel represents a significant step in integrating hydrogen technology into agriculture, aiming for reduced emissions and improved fuel efficiency.",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "228be86132b2846f",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/ulemco-s-first-hydrogen-diesel-tractor-conversion-marks-a-milestone-in-sustainab/8577193/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "ULEMCo's First Hydrogen-Diesel Tractor Conversion Marks a Milestone in Sustainable Agriculture"
+  },
+  {
+   "authors": [
+    "Milon Selvam Dennison",
+    "Obinna Onyebuchi Barah",
+    "Faith Natukunda",
+    "Ige Bori",
+    "Mustapha Muhammad Lawan",
+    "M. Abisha Meji"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-29T00:00:00+00:00",
+   "excerpt": "Discover Sustainability",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "6c0d7e90463f88e9",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s43621-026-05534-2",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A critical review of green steel pathways linking life cycle assessment, resource requirements, and standards"
+  },
+  {
+   "authors": [
+    "Seok Joon Kwon"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-29T00:00:00+00:00",
+   "excerpt": "EcoEnergy",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "0c7ef3cf60d4b14b",
+   "lang": "en",
+   "link": "https://doi.org/10.1002/ece2.70199",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Digital Twin of a Tandem‐PV–Hybrid‐Storage Microgrid for Scalable AI Data Centers"
+  },
+  {
+   "authors": [
+    "Bhavik Bhatia",
+    "Waqas Ahmad"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-29T00:00:00+00:00",
+   "excerpt": "Journal of Chemistry and Environment",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "230f57bc4bf44d78",
+   "lang": "en",
+   "link": "https://doi.org/10.56946/jce.v5i2.1023",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hydrogen and Biochar Coproduction from Waste: A Critical Review of Process Routes, Pilot Plant Integration, and Scaling Up"
+  },
+  {
+   "authors": [
+    "Rashid Xakimov"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-29T00:00:00+00:00",
+   "excerpt": "Innovatsion iqtisodiyot",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "946aca7c44bd124b",
+   "lang": "en",
+   "link": "https://doi.org/10.70769/3030-315x.ii.11.11.2026.34",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "OʻZBEKISTONDA QAYTA TIKLANUVCHI ENERGIYA MANBALARI VA YASHIL VODOROD ISHLAB CHIQARISHNI RIVOJLANTIRISHNING IQTISODIY ISTIQBOLLARI"
   },
   {
    "authors": [],
@@ -258,7 +579,7 @@
   {
    "authors": [
     "Danieli Braun Vargas",
-    "Witold-Roger Poganietz",
+    "Witold‐Roger Poganietz",
     "Maryegli Fuss"
    ],
    "category": "ricerca",
@@ -337,7 +658,7 @@
   },
   {
    "authors": [
-    "Laura Raquel Ochoa-Rodríguez",
+    "Laura Raquel Ochoa-Rodríguez",
     "Reina Araceli Mauricio-Sánchez",
     "Diego A. Bravo‐Alfaro",
     "Gabriel Luna‐Bárcenas",
@@ -576,6 +897,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "German MPs Visit Hydrogen-Powered Liebherr L 566 H Wheel Loader Trial in Bremerhaven"
+  },
+  {
+   "authors": [],
+   "category": "politica",
+   "date": "2026-11-27T16:32:00+00:00",
+   "excerpt": "",
+   "first_seen": "2026-11-30T22:23:41+00:00",
+   "id": "dff3c5e3f515d68b",
+   "lang": "en",
+   "link": "https://hydrogeneurope.eu/bp-brings-25mw-refinery-green-hydrogen-plant-online-in-spain/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Europe",
+   "source_slug": "hydrogen-europe",
+   "title": "BP brings 25MW refinery green hydrogen plant online in Spain"
   },
   {
    "authors": [],
@@ -65142,6 +65478,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-11-30T07:59:26+00:00",
+ "updated": "2026-11-30T22:23:41+00:00",
  "version": 2
 }
