@@ -1,6 +1,21 @@
 {
- "count": 3684,
+ "count": 3700,
  "items": [
+  {
+   "authors": [],
+   "category": "politica",
+   "date": "2026-12-01T15:42:07+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "879c6714f0521c4b",
+   "lang": "en",
+   "link": "https://hydrogeneurope.eu/eu-approves-e5-5-billion-finnish-tax-credit-scheme-to-support-hydrogen-use-and-industrial-decarbonisation/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Europe",
+   "source_slug": "hydrogen-europe",
+   "title": "EU Approves €5.5 Billion Finnish Tax Credit Scheme to Support Hydrogen Use and Industrial Decarbonisation"
+  },
   {
    "authors": [
     "Maciej Mrozowski",
@@ -151,6 +166,43 @@
    "title": "STUDY OF NANOSTRUCTURED METAL HYDRIDES FOR HYDROGEN STORAGE APPLICATIONS"
   },
   {
+   "authors": [
+    "Zhongguan Wang",
+    "Lele Zhang",
+    "Xialin Li",
+    "Shibo Wang",
+    "Liqun Sun",
+    "Li Guo"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-01T00:00:00+00:00",
+   "excerpt": "Applied Energy",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "12b014e6b8b342a4",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.apenergy.2026.129343",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Frequency-constrained optimal scheduling method for long-term off-grid green hydrogen-chemical coupling systems based on electromechanical dynamics model transformation"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T23:07:02+00:00",
+   "excerpt": "SAvHAus is revolutionizing sustainable aviation by integrating advanced technologies from Germany and Australia, aiming for lower carbon emissions in the industry.",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "2744059d2a4817f3",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/savhaus-pioneering-sustainable-aviation-technologies-between-germany-and-austral/8577195/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "SAvHAus: Pioneering Sustainable Aviation Technologies Between Germany and Australia"
+  },
+  {
    "authors": [],
    "category": "industria",
    "date": "2026-11-30T17:39:14+00:00",
@@ -194,6 +246,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "German Consortium Plans Offshore Green Hydrogen Facility at Global Tech I Wind Farm"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T16:06:07+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "454fa3e6fac3df0b",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/electric/delhi-launches-628-million-ev-charging-tender-as-city-targets-32-000-charging-points-by-2030",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Delhi Puts Out Tender for 540 Public EV Chargers Across 180 Sites"
   },
   {
    "authors": [],
@@ -254,6 +321,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Hyke Unveils New Urban Luxury Electric Ferries with Revolutionary Energy Efficiency"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-30T15:08:47+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "926658dbc1b4a745",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/11/30/electric/sdlg-unveils-diesel-battery-electric-and-hybrid-k-series-wheel-loaders",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "SDLG Unveils Diesel, Battery-Electric and Hybrid K-Series Wheel Loaders"
   },
   {
    "authors": [],
@@ -422,6 +504,228 @@
    "title": "Bimodal optical nanosensor based on upconversion fluorescence resonance energy transfer and gold nanoparticle interactions for sensitive colorimetric and fluorometric detection of ractopamine in pork"
   },
   {
+   "authors": [
+    "Shashi Sharma"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "International Journal of Nanoscience",
+   "first_seen": "2026-11-06T16:43:06+00:00",
+   "id": "3f206fb65a40cae5",
+   "lang": "en",
+   "link": "https://doi.org/10.1142/s0219581x2640051x",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Nanostructured Catalysts for Enhanced Hydrogen Sorption in Metal Hydrides: Recent Advances and Future Perspectives"
+  },
+  {
+   "authors": [
+    "Dylan Jurski",
+    "Stephen Hancock",
+    "Thomas A. Ulrich",
+    "Justin K. Watson",
+    "Temitayo O. Olowu",
+    "Roger Lew"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Progress in Nuclear Energy",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "11a832970325b4d1",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.pnucene.2026.106716",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Thermal power dispatch from a generic pressurized water reactor: Full-scope simulator design and results achieving >10% extraction — Part I"
+  },
+  {
+   "authors": [
+    "Jutta Diessl",
+    "Joseph V. Roman",
+    "Roshan Kumar",
+    "David A. Hanna",
+    "Aaron C. Sue",
+    "Andrew M. Crawford"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Proceedings of the National Academy of Sciences",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "4d1b7fb798f54238",
+   "lang": "en",
+   "link": "https://doi.org/10.1073/pnas.2627760123",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hydrogen sulfide dynamically up-regulates copper uptake and localization"
+  },
+  {
+   "authors": [
+    "Peirou Ren",
+    "Yanqiu Guo",
+    "Fangqi Ren",
+    "Qingbo Wang",
+    "Tong Liu",
+    "Sheng Li"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Journal of Stored Products Research",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "3b373803499cd361",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.jspr.2026.103327",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Preparation and characterization of multifunctional chitosan-based aerogel freshness pads and application in chilled beef preservation"
+  },
+  {
+   "authors": [
+    "Yuefei Ji",
+    "Yimeng Cao",
+    "Jufeng Huang",
+    "Yuxuan Lin",
+    "Guiyang Wu",
+    "Li Zhou"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Metals",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "80a4882d10fa283f",
+   "lang": "en",
+   "link": "https://doi.org/10.3390/met16121334",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Multi-Medium-Coupled Corrosion, Service Boundary Evolution, and Integrity Management of Downhole Tubulars in High-Sour Gas Fields: A Review"
+  },
+  {
+   "authors": [
+    "Phi Minh Nguyen",
+    "Vladimir Bubanja",
+    "Tran Thi Thu Hanh"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Physica Scripta",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "08426b537c0d2b26",
+   "lang": "en",
+   "link": "https://doi.org/10.1088/1402-4896/aec51a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Tetra-germanene as a high-density platform for hydrogen adsorption and storage: a first-principles study"
+  },
+  {
+   "authors": [
+    "Xuexue Pan",
+    "Yi Zhao",
+    "Dinmukhambet Baimbetov",
+    "Samal Syrlybekkyzy",
+    "Берик Бахытжанович Ахметов",
+    "Qamar Abbas"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Frontiers in Chemistry",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "8834f428f01e945d",
+   "lang": "en",
+   "link": "https://doi.org/10.3389/fchem.2026.1930519",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A panoramic perspective on green hydrogen systems, economics, and policies: technology selection, cost drivers, and global strategic synergy"
+  },
+  {
+   "authors": [
+    "Debasish Mandal",
+    "Mangalampalli Ravikanth"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Dalton Transactions",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "42f5424ff1e9df76",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6dt02310j",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Coordination-induced configurational inversion of a diformyl-5,6-ditolyl dipyrroethene ligand"
+  },
+  {
+   "authors": [
+    "Jiun Yun",
+    "Kyung Hwan Ryu",
+    "Boram Gu"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Energy Conversion and Management",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "a46d8103a1b326ba",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.enconman.2026.122426",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Rigorous dynamic modelling of an integrated PSA-membrane train for blue hydrogen production: Effect of CO2 capture location on recovery, cost and carbon intensity"
+  },
+  {
+   "authors": [
+    "Ediga P. O; A. D. Oklo",
+    "A. U. Itodo"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "International Journal of Modern Science and Research Technology",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "f406b2208ca20f60",
+   "lang": "en",
+   "link": "https://doi.org/10.67317/ijmsrt26nov040",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Post-Harvest Physiological Deterioration (PPD) of White (TME 419) and Yellow (TMS 01/1368) Cassava Varieties: Comparative Analysis of Physicochemical and Nutritional Degradation"
+  },
+  {
+   "authors": [
+    "Yuxing Zhang",
+    "Su Zhan",
+    "Kai Tang",
+    "Yicong Chen",
+    "Feng Zhou"
+   ],
+   "category": "ricerca",
+   "date": "2026-11-30T00:00:00+00:00",
+   "excerpt": "Ionics",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "c321fff206c60784",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s11581-026-07669-8",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Construction of Cu-CoOx composite electrodes for synergistic electrocatalytic nitrate reduction to ammonia"
+  },
+  {
    "authors": [],
    "category": "industria",
    "date": "2026-11-29T08:05:53+00:00",
@@ -509,6 +813,21 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "OʻZBEKISTONDA QAYTA TIKLANUVCHI ENERGIYA MANBALARI VA YASHIL VODOROD ISHLAB CHIQARISHNI RIVOJLANTIRISHNING IQTISODIY ISTIQBOLLARI"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-11-28T19:07:29+00:00",
+   "excerpt": "Next Geosolutions has announced a significant €11.6 million contract for an integrated offshore survey campaign aimed at developing the BarMar hydrogen pipeline, essential for connecting Spain and France's energy…",
+   "first_seen": "2026-12-01T15:54:28+00:00",
+   "id": "a4c74350d6259936",
+   "lang": "en",
+   "link": "http://www.hydrogenfuelnews.com/barmar-advancing-hydrogen-infrastructure-with-strategic-collaborations/8577191/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "BarMar: Advancing Hydrogen Infrastructure with Strategic Collaborations"
   },
   {
    "authors": [],
@@ -15920,23 +16239,6 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Coordination Bridges in Confined‐Water Domains Enable Partially Desolvated Zn 2 + Transport in Aqueous Zinc‐Ion Batteries"
-  },
-  {
-   "authors": [
-    "Shashi Sharma"
-   ],
-   "category": "ricerca",
-   "date": "2026-11-05T00:00:00+00:00",
-   "excerpt": "International Journal of Nanoscience",
-   "first_seen": "2026-11-06T16:43:06+00:00",
-   "id": "3f206fb65a40cae5",
-   "lang": "en",
-   "link": "https://doi.org/10.1142/s0219581x2640051x",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Nanostructured Catalysts for Enhanced Hydrogen Sorption in Metal Hydrides: Recent Advances and Future Perspectives"
   },
   {
    "authors": [
@@ -65478,6 +65780,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-11-30T22:23:41+00:00",
+ "updated": "2026-12-01T15:54:28+00:00",
  "version": 2
 }
