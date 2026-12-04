@@ -1,8 +1,16 @@
 {
- "checked": "2026-12-04T09:37:00+00:00",
- "productive": 10,
+ "checked": "2026-12-04T20:42:09+00:00",
+ "productive": 9,
  "total": 16,
  "sources": [
+  {
+   "slug": "canale-energia",
+   "name": "Canale Energia",
+   "ok": true,
+   "error": null,
+   "count": 0,
+   "newest": null
+  },
   {
    "slug": "ec-presscorner",
    "name": "Commissione europea",
@@ -60,14 +68,6 @@
    "newest": "2026-11-30T14:22:12+00:00"
   },
   {
-   "slug": "canale-energia",
-   "name": "Canale Energia",
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "newest": "2026-12-03T13:00:45+00:00"
-  },
-  {
    "slug": "fchea",
    "name": "FCHEA",
    "ok": true,
@@ -81,7 +81,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-03T16:57:13+00:00"
+   "newest": "2026-12-04T17:28:34+00:00"
   },
   {
    "slug": "h2it",
@@ -113,7 +113,7 @@
    "ok": true,
    "error": null,
    "count": 21,
-   "newest": "2026-12-03T00:00:00+00:00"
+   "newest": "2026-12-04T00:00:00+00:00"
   },
   {
    "slug": "power",
@@ -121,7 +121,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-02T15:00:00+00:00"
+   "newest": "2026-12-04T16:55:43+00:00"
   },
   {
    "slug": "pv-magazine",
@@ -129,7 +129,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-04T09:15:00+00:00"
+   "newest": "2026-12-04T12:06:40+00:00"
   }
  ]
 }
