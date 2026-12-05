@@ -6,8 +6,24 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:51:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:45:51 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Chile to supply Japan with synthetic gasoline produced from green hydrogen</title>
+      <link>https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/</link>
+      <guid isPermaLink="false">molecola-73e32adabcbba491</guid>
+      <pubDate>Sat, 05 Dec 2026 08:30:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
+      <description>HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW… — PV Magazine</description>
+    </item>
+    <item>
+      <title>Hydrogen fuel cell news: Irizar shows second-generation coach in Lyon</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-irizar-shows-second-generation-coach-in-lyon/8577231/</link>
+      <guid isPermaLink="false">molecola-abb71617674aab8e</guid>
+      <pubDate>Fri, 04 Dec 2026 18:04:39 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Irizar presented its second-generation hydrogen coach at Autocar Expo 2026 in Lyon, saying the i6S Efficient H2 FCEV is an electric coach with hydrogen as an onboard range extender. The company claims more than 1,200… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>A Suitcase-Sized Solution to Hydrogen Production</title>
       <link>https://fuelcellsworks.com/2026/12/04/green-hydrogen/a-suitcase-sized-solution-to-hydrogen-production-e41069012</link>
@@ -185,9 +201,25 @@
       <description>Northern Germany is positioned to transform its renewable energy landscape, emphasizing hydrogen production and storage, a game-changer for energy resilience. — Hydrogen Fuel News</description>
     </item>
     <item>
+      <title>Northern Germany’s Salt Formations: The Future of Hydrogen Storage</title>
+      <link>https://www.hydrogenfuelnews.com/northern-germany-s-salt-formations-the-future-of-hydrogen-storage/8577226/</link>
+      <guid isPermaLink="false">molecola-d0307a2f83a64d01</guid>
+      <pubDate>Fri, 04 Dec 2026 05:09:28 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Northern Germany is positioned to transform its renewable energy landscape, emphasizing hydrogen production and storage, a game-changer for energy resilience. — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>Plug Power Faces Critical Milestones and Market Dynamics Amid Recent Developments</title>
       <link>http://www.hydrogenfuelnews.com/plug-power-faces-critical-milestones-and-market-dynamics-amid-recent-development/8577225/</link>
       <guid isPermaLink="false">molecola-f14ed93d0d33b91e</guid>
+      <pubDate>Fri, 04 Dec 2026 05:07:44 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Plug Power is at a pivotal moment as CFO Paul Middleton sells shares and UBS lowers its price target, all while it targets a positive EBITDAS outcome and progresses on a significant hydrogen project at Galp's Sines… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Plug Power Faces Critical Milestones and Market Dynamics Amid Recent Developments</title>
+      <link>https://www.hydrogenfuelnews.com/plug-power-faces-critical-milestones-and-market-dynamics-amid-recent-development/8577225/</link>
+      <guid isPermaLink="false">molecola-e815cabf5471cc52</guid>
       <pubDate>Fri, 04 Dec 2026 05:07:44 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>Plug Power is at a pivotal moment as CFO Paul Middleton sells shares and UBS lowers its price target, all while it targets a positive EBITDAS outcome and progresses on a significant hydrogen project at Galp's Sines… — Hydrogen Fuel News</description>
@@ -201,9 +233,25 @@
       <description>INNIO is set to enhance its capabilities in hydrogen production at its Jenbach site in Austria through a 2 MW electrolyzer facility, primarily intended for hydrogen engine testing. The collaborative project with H-TEC… — Hydrogen Fuel News</description>
     </item>
     <item>
+      <title>INNIO Advances Hydrogen Capacities at Jenbach with New Electrolyzer Facility</title>
+      <link>https://www.hydrogenfuelnews.com/innio-advances-hydrogen-capacities-at-jenbach-with-new-electrolyzer-facility/8577223/</link>
+      <guid isPermaLink="false">molecola-803212666a945cdb</guid>
+      <pubDate>Fri, 04 Dec 2026 05:07:03 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>INNIO is set to enhance its capabilities in hydrogen production at its Jenbach site in Austria through a 2 MW electrolyzer facility, primarily intended for hydrogen engine testing. The collaborative project with H-TEC… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>Cranfield Aerospace Solutions Steers Toward Hydrogen-Driven Unmanned Aircraft</title>
       <link>http://www.hydrogenfuelnews.com/cranfield-aerospace-solutions-steers-toward-hydrogen-driven-unmanned-aircraft/8577222/</link>
       <guid isPermaLink="false">molecola-90a95dd499143295</guid>
+      <pubDate>Fri, 04 Dec 2026 05:06:34 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Cranfield Aerospace Solutions has pivoted from its hydrogen-electric passenger aircraft vision to focus on hydrogen-electric unmanned aerial vehicles, a strategic shift promising new opportunities in sustainable… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Cranfield Aerospace Solutions Steers Toward Hydrogen-Driven Unmanned Aircraft</title>
+      <link>https://www.hydrogenfuelnews.com/cranfield-aerospace-solutions-steers-toward-hydrogen-driven-unmanned-aircraft/8577222/</link>
+      <guid isPermaLink="false">molecola-5caceab3e3027926</guid>
       <pubDate>Fri, 04 Dec 2026 05:06:34 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>Cranfield Aerospace Solutions has pivoted from its hydrogen-electric passenger aircraft vision to focus on hydrogen-electric unmanned aerial vehicles, a strategic shift promising new opportunities in sustainable… — Hydrogen Fuel News</description>
@@ -289,9 +337,25 @@
       <description>Discover how the Junta de Andalucía, Enagás, and AGI are vitalizing hydrogen connectivity in Algeciras, paving the way for a sustainable energy future. — Hydrogen Fuel News</description>
     </item>
     <item>
+      <title>Hydrogen Connection: Powering a Green Future in Andalusia</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-connection-powering-a-green-future-in-andalusia/8577217/</link>
+      <guid isPermaLink="false">molecola-e8c05c675df7af12</guid>
+      <pubDate>Thu, 03 Dec 2026 16:06:33 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Discover how the Junta de Andalucía, Enagás, and AGI are vitalizing hydrogen connectivity in Algeciras, paving the way for a sustainable energy future. — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>PowerCell Sweden Secures Follow-On Contract for Hydrogen-Powered Cargo Vessels with LH2 Shipping</title>
       <link>http://www.hydrogenfuelnews.com/powercell-sweden-secures-follow-on-contract-for-hydrogen-powered-cargo-vessels-w/8577216/</link>
       <guid isPermaLink="false">molecola-8113a3ff03afe5e0</guid>
+      <pubDate>Thu, 03 Dec 2026 16:06:32 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>PowerCell Sweden AB has secured a SEK 73 million contract with LH2 Shipping to supply fuel-cell systems for two hydrogen-powered cargo vessels, enhancing its role in sustainable maritime transport. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>PowerCell Sweden Secures Follow-On Contract for Hydrogen-Powered Cargo Vessels with LH2 Shipping</title>
+      <link>https://www.hydrogenfuelnews.com/powercell-sweden-secures-follow-on-contract-for-hydrogen-powered-cargo-vessels-w/8577216/</link>
+      <guid isPermaLink="false">molecola-e6fd837ccfb9323f</guid>
       <pubDate>Thu, 03 Dec 2026 16:06:32 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>PowerCell Sweden AB has secured a SEK 73 million contract with LH2 Shipping to supply fuel-cell systems for two hydrogen-powered cargo vessels, enhancing its role in sustainable maritime transport. — Hydrogen Fuel News</description>
@@ -311,70 +375,6 @@
       <pubDate>Thu, 03 Dec 2026 16:06:22 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>India's MNRE is pushing for oil companies to source 10% of their hydrogen needs from green sources, marking a significant move towards sustainable energy. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>China’s Fuel-Cell Vehicle Sales Collapse 65% as Hydrogen Truck Market Enters Policy Reset</title>
-      <link>https://fuelcellsworks.com/2026/12/01/fuel-cells/china-s-fuel-cell-vehicle-sales-collapse-65-percent-as-hydrogen-truck-market-enters-policy-reset</link>
-      <guid isPermaLink="false">molecola-cfb14ed03b79d139</guid>
-      <pubDate>Thu, 03 Dec 2026 16:04:44 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>China’s Fuel-Cell Vehicle Sales Collapse 65% as Hydrogen Truck Market Enters Policy Reset — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Fuel Cell and Hydrogen Energy Association Appoints Andy Marsh as Board Chair</title>
-      <link>https://fuelcellsworks.com/2026/12/02/h2/fuel-cell-and-hydrogen-energy-association-appoints-andy-marsh-as-board-chair</link>
-      <guid isPermaLink="false">molecola-e9b2d38e81e35d6d</guid>
-      <pubDate>Thu, 03 Dec 2026 15:57:04 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Fuel Cell and Hydrogen Energy Association Appoints Andy Marsh as Board Chair — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Freiburg Starts Green Hydrogen Production at €10.5 Million Hub to Fuel 22 Waste Collection Trucks</title>
-      <link>https://fuelcellsworks.com/2026/12/01/news/badenova-starts-hydrogen-production-at-eichelbuck-hub-for-freiburg-s-waste-collection-service</link>
-      <guid isPermaLink="false">molecola-dad3f2c7ad802908</guid>
-      <pubDate>Thu, 03 Dec 2026 15:37:42 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Freiburg Starts Green Hydrogen Production at €10.5 Million Hub to Fuel 22 Waste Collection Trucks — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Impact Coatings Explores Collaboration with Major Coating Services Provider for SOFC</title>
-      <link>https://fuelcellsworks.com/2026/12/03/fuel-cells/impact-coatings-explores-collaboration-with-major-coating-services-provider-for-sofc</link>
-      <guid isPermaLink="false">molecola-b6c063e4c51f43c3</guid>
-      <pubDate>Thu, 03 Dec 2026 15:24:45 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Impact Coatings Explores Collaboration with Major Coating Services Provider for SOFC — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Hyundai's Hydrogen Trucks Cover 110,000Km in South Korea's First Heavy-Duty Freight Trial</title>
-      <link>https://fuelcellsworks.com/2026/12/02/clean-energy/hyundai-s-hydrogen-trucks-cover-110-000km-in-south-korea-s-first-heavy-duty-freight-trial</link>
-      <guid isPermaLink="false">molecola-b8cef5f38b9d2171</guid>
-      <pubDate>Thu, 03 Dec 2026 15:12:51 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Hyundai's Hydrogen Trucks Cover 110,000Km in South Korea's First Heavy-Duty Freight Trial — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>GTI Energy and Hte Partner to Accelerate Catalyst and Process Development</title>
-      <link>https://fuelcellsworks.com/2026/12/03/fuel-cells/gti-energy-and-hte-partner-to-accelerate-catalyst-and-process-development</link>
-      <guid isPermaLink="false">molecola-07ecd76042e5161c</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:54 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>GTI Energy and Hte Partner to Accelerate Catalyst and Process Development — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>EU signs grant agreements with five hydrogen projects</title>
-      <link>https://www.pv-magazine.com/2026/12/03/eu-signs-grant-agreements-with-five-hydrogen-projects/</link>
-      <guid isPermaLink="false">molecola-c9a4cc88ddb699c2</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
-      <description>The projects will receive a combined €271 million ($293 million) in EU funding and install over 138 MW of electrolyzer capacity. — PV Magazine</description>
-    </item>
-    <item>
-      <title>Trelleborg Safety Link Technology Supports World-First Commercial Green Ammonia Bunkering</title>
-      <link>https://fuelcellsworks.com/2026/12/03/clean-energy/trelleborg-safety-link-technology-supports-world-first-commercial-green-ammonia-bunkering</link>
-      <guid isPermaLink="false">molecola-714183efaa88d257</guid>
-      <pubDate>Thu, 03 Dec 2026 14:35:31 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Trelleborg Safety Link Technology Supports World-First Commercial Green Ammonia Bunkering — Fuel Cells Works</description>
     </item>
     <item>
       <title>Dairy wastewater grease supports in situ mesophilic biomethanation for H2-to-CH4 conversion</title>
