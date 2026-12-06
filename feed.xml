@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:15:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:43:05 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Chile to supply Japan with synthetic gasoline produced from green hydrogen</title>
@@ -71,6 +71,14 @@
       <pubDate>Fri, 04 Dec 2026 16:55:43 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">POWER</source>
       <description>German-based power generator RWE is expanding its growing global fleet of gas-fired capacity by building closer to home this time, breaking ground on a new combined-cycle gas turbine plant in Weisweiler, the company… — POWER</description>
+    </item>
+    <item>
+      <title>Milence Expands Its French Charging Network with New Hub in Sorigny, Connecting Key European Electric Freight Corridors</title>
+      <link>https://fuelcellsworks.com/2026/12/03/battery/milence-expands-its-french-charging-network-with-new-hub-in-sorigny-connecting-key-european-electric-freight-corridors</link>
+      <guid isPermaLink="false">molecola-465f21c4d4140c65</guid>
+      <pubDate>Fri, 04 Dec 2026 16:54:48 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Milence Expands Its French Charging Network with New Hub in Sorigny, Connecting Key European Electric Freight Corridors — Fuel Cells Works</description>
     </item>
     <item>
       <title>Iljin Hysolus Secures KRW3.56 Billion (US$2.69 Million) Order for 420-Bar Hydrogen Tube Trailers</title>
@@ -436,14 +444,6 @@
       <title>PowerCell Sweden Secures Follow-On Contract for Hydrogen-Powered Cargo Vessels with LH2 Shipping</title>
       <link>http://www.hydrogenfuelnews.com/powercell-sweden-secures-follow-on-contract-for-hydrogen-powered-cargo-vessels-w/8577216/</link>
       <guid isPermaLink="false">molecola-8113a3ff03afe5e0</guid>
-      <pubDate>Thu, 03 Dec 2026 16:06:32 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>PowerCell Sweden AB has secured a SEK 73 million contract with LH2 Shipping to supply fuel-cell systems for two hydrogen-powered cargo vessels, enhancing its role in sustainable maritime transport. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>PowerCell Sweden Secures Follow-On Contract for Hydrogen-Powered Cargo Vessels with LH2 Shipping</title>
-      <link>https://www.hydrogenfuelnews.com/powercell-sweden-secures-follow-on-contract-for-hydrogen-powered-cargo-vessels-w/8577216/</link>
-      <guid isPermaLink="false">molecola-e6fd837ccfb9323f</guid>
       <pubDate>Thu, 03 Dec 2026 16:06:32 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>PowerCell Sweden AB has secured a SEK 73 million contract with LH2 Shipping to supply fuel-cell systems for two hydrogen-powered cargo vessels, enhancing its role in sustainable maritime transport. — Hydrogen Fuel News</description>

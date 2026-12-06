@@ -1,5 +1,5 @@
 {
- "count": 3859,
+ "count": 3860,
  "items": [
   {
    "authors": [],
@@ -124,6 +124,21 @@
    "source": "POWER",
    "source_slug": "power",
    "title": "RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-04T16:54:48+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-06T11:43:21+00:00",
+   "id": "465f21c4d4140c65",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/03/battery/milence-expands-its-french-charging-network-with-new-hub-in-sorigny-connecting-key-european-electric-freight-corridors",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Milence Expands Its French Charging Network with New Hub in Sorigny, Connecting Key European Electric Freight Corridors"
   },
   {
    "authors": [],
@@ -68505,6 +68520,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-06T02:15:41+00:00",
+ "updated": "2026-12-06T11:43:21+00:00",
  "version": 2
 }
