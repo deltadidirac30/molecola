@@ -1,6 +1,81 @@
 {
- "count": 3880,
+ "count": 3887,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-06T22:03:11+00:00",
+   "excerpt": "Koleje Dolnośląskie has chosen PESA Bydgoszcz to develop two prototype Type 55WE Elf 3.0 hybrid passenger trains for Lower Silesia. The planned trains will combine overhead catenary electricity, batteries and hydrogen…",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "6d55a1eb29197e23",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-from-lower-silesia-pesa-to-develop-hybrid-passenger-trains-for-mix/8577243/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "News from Lower Silesia: PESA to develop hybrid passenger trains for mixed rail routes"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-06T22:03:04+00:00",
+   "excerpt": "Santa Cruz is organizing a provincial green hydrogen strategy, but the projects linked to it remain in planning and evaluation. The government has set up a Mesa Provincial de Hidrógeno to coordinate officials…",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "6c7e7d7f620b75e6",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/santa-cruz-pushes-green-hydrogen-planning-but-projects-remain-at-development-sta/8577242/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Santa Cruz in Argentina pushes green hydrogen planning, but projects remain at development stage"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-06T22:02:41+00:00",
+   "excerpt": "VINSSEN says its liquid-hydrogen hybrid marine propulsion concept, developed with Samsung Heavy Industries and Hylium Industries, has received Approval in Principle from Korean Register.",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "5cefadbe6d3d1e93",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-from-south-korea-vinssen-samsung-heavy-industries-and-hylium-win-k/8577241/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news from South Korea: VINSSEN, Samsung Heavy Industries, and Hylium win KR approval for liquid-hydrogen hybrid propulsion"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-06T09:08:48+00:00",
+   "excerpt": "Plug Power says its 5 MW GenEco PEM electrolyzer is now operational at Avina Clean Hydrogen’s Vernon facility in California, where the project is designed to produce about 2.1 metric tons of hydrogen per day and fuel…",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "d45dc09ca45622fc",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-from-vernon-plug-power-s-5-mw-geneco-electrolyzer-goes-operational/8577240/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news from Vernon: Plug Power’s 5 MW GenEco electrolyzer goes operational at Avina"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-06T09:05:38+00:00",
+   "excerpt": "University of Sydney researchers reported experimental evidence that hydrogen can occupy interstitial spaces in selected metal lattices, using deuterium-labelled cryogenic atom probe tomography and supporting…",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "f5d1c8dbcb265413",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-university-of-sydney-study-maps-interstitial-hydrogen-in-metal-lat/8577239/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "University of Sydney study maps interstitial hydrogen in metal lattices"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -432,6 +507,21 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-04T20:23:00+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "854595b5128d8b48",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/03/electric/welsh-government-to-accelerate-investment-in-electric-vehicle-charging",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Welsh Government to Accelerate Investment in Electric Vehicle Charging"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-04T20:03:01+00:00",
    "excerpt": "",
    "first_seen": "2026-12-05T20:20:35+00:00",
@@ -593,6 +683,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Emmerich Companies Sign Agreements for Hydrogen Core Network Connections"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-04T16:41:22+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-07T02:27:20+00:00",
+   "id": "d7e4dd6f7af44d54",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/03/electric/uber-s-south-african-ev-partner-valternative-raises-r737-million-to-expand-electric-fleet-and-charging-network",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Uber's South African EV Partner Valternative Raises R737 Million to Expand Electric Fleet and Charging Network"
   },
   {
    "authors": [],
@@ -68929,6 +69034,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-06T20:21:47+00:00",
+ "updated": "2026-12-07T02:27:20+00:00",
  "version": 2
 }

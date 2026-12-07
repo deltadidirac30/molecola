@@ -6,8 +6,48 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:21:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:27:03 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>News from Lower Silesia: PESA to develop hybrid passenger trains for mixed rail routes</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-lower-silesia-pesa-to-develop-hybrid-passenger-trains-for-mix/8577243/</link>
+      <guid isPermaLink="false">molecola-6d55a1eb29197e23</guid>
+      <pubDate>Sun, 06 Dec 2026 22:03:11 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Koleje Dolnośląskie has chosen PESA Bydgoszcz to develop two prototype Type 55WE Elf 3.0 hybrid passenger trains for Lower Silesia. The planned trains will combine overhead catenary electricity, batteries and hydrogen… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Santa Cruz in Argentina pushes green hydrogen planning, but projects remain at development stage</title>
+      <link>https://www.hydrogenfuelnews.com/santa-cruz-pushes-green-hydrogen-planning-but-projects-remain-at-development-sta/8577242/</link>
+      <guid isPermaLink="false">molecola-6c7e7d7f620b75e6</guid>
+      <pubDate>Sun, 06 Dec 2026 22:03:04 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Santa Cruz is organizing a provincial green hydrogen strategy, but the projects linked to it remain in planning and evaluation. The government has set up a Mesa Provincial de Hidrógeno to coordinate officials… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news from South Korea: VINSSEN, Samsung Heavy Industries, and Hylium win KR approval for liquid-hydrogen hybrid propulsion</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-south-korea-vinssen-samsung-heavy-industries-and-hylium-win-k/8577241/</link>
+      <guid isPermaLink="false">molecola-5cefadbe6d3d1e93</guid>
+      <pubDate>Sun, 06 Dec 2026 22:02:41 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>VINSSEN says its liquid-hydrogen hybrid marine propulsion concept, developed with Samsung Heavy Industries and Hylium Industries, has received Approval in Principle from Korean Register. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news from Vernon: Plug Power’s 5 MW GenEco electrolyzer goes operational at Avina</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-vernon-plug-power-s-5-mw-geneco-electrolyzer-goes-operational/8577240/</link>
+      <guid isPermaLink="false">molecola-d45dc09ca45622fc</guid>
+      <pubDate>Sun, 06 Dec 2026 09:08:48 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Plug Power says its 5 MW GenEco PEM electrolyzer is now operational at Avina Clean Hydrogen’s Vernon facility in California, where the project is designed to produce about 2.1 metric tons of hydrogen per day and fuel… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>University of Sydney study maps interstitial hydrogen in metal lattices</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-university-of-sydney-study-maps-interstitial-hydrogen-in-metal-lat/8577239/</link>
+      <guid isPermaLink="false">molecola-f5d1c8dbcb265413</guid>
+      <pubDate>Sun, 06 Dec 2026 09:05:38 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>University of Sydney researchers reported experimental evidence that hydrogen can occupy interstitial spaces in selected metal lattices, using deuterium-labelled cryogenic atom probe tomography and supporting… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>Chile to supply Japan with synthetic gasoline produced from green hydrogen</title>
       <link>https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/</link>
@@ -97,6 +137,14 @@
       <description>Advanced Functional Materials — OpenAlex</description>
     </item>
     <item>
+      <title>Welsh Government to Accelerate Investment in Electric Vehicle Charging</title>
+      <link>https://fuelcellsworks.com/2026/12/03/electric/welsh-government-to-accelerate-investment-in-electric-vehicle-charging</link>
+      <guid isPermaLink="false">molecola-854595b5128d8b48</guid>
+      <pubDate>Fri, 04 Dec 2026 20:23:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Welsh Government to Accelerate Investment in Electric Vehicle Charging — Fuel Cells Works</description>
+    </item>
+    <item>
       <title>India's JSW Launches ₹41 Lakh Plug-In Hybrid SUV Using Chinese Technology as It Targets One Million Cars by 2030</title>
       <link>https://fuelcellsworks.com/2026/12/03/battery/india-s-jsw-launches-41-lakh-plug-in-hybrid-suv-using-chinese-technology-as-it-targets-one-million-cars-by-2030</link>
       <guid isPermaLink="false">molecola-58463576bc9eae91</guid>
@@ -183,6 +231,14 @@
       <pubDate>Fri, 04 Dec 2026 16:42:24 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Emmerich Companies Sign Agreements for Hydrogen Core Network Connections — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Uber's South African EV Partner Valternative Raises R737 Million to Expand Electric Fleet and Charging Network</title>
+      <link>https://fuelcellsworks.com/2026/12/03/electric/uber-s-south-african-ev-partner-valternative-raises-r737-million-to-expand-electric-fleet-and-charging-network</link>
+      <guid isPermaLink="false">molecola-d7e4dd6f7af44d54</guid>
+      <pubDate>Fri, 04 Dec 2026 16:41:22 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Uber's South African EV Partner Valternative Raises R737 Million to Expand Electric Fleet and Charging Network — Fuel Cells Works</description>
     </item>
     <item>
       <title>Italy Begins Construction of Hydrogen Refuelling Station for Mountain Bus Routes in Abruzzo</title>
@@ -391,62 +447,6 @@
       <pubDate>Thu, 03 Dec 2026 16:40:35 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>VIVIFY Technology Names DNV and Airborne Labs International to Independently Validate Pulsar™ Hydrogen Technology — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Hyundai Steel Signs MOU with KHNP for CCUS and Clean Hydrogen Technology Cooperation</title>
-      <link>https://fuelcellsworks.com/2026/12/02/h2/hyundai-steel-signs-mou-with-khnp-for-ccus-and-clean-hydrogen-technology-cooperation</link>
-      <guid isPermaLink="false">molecola-bdf8ec30d19e0857</guid>
-      <pubDate>Thu, 03 Dec 2026 16:34:11 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Hyundai Steel Signs MOU with KHNP for CCUS and Clean Hydrogen Technology Cooperation — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Germany to Open Two Hydrogen Refuelling Stations on December 9 to Support 35 Fuel-Cell Buses</title>
-      <link>https://fuelcellsworks.com/2026/12/01/electrolyzer/germany-to-open-two-hydrogen-refuelling-stations-on-december-9-to-support-35-fuel-cell-buses</link>
-      <guid isPermaLink="false">molecola-11f26631ca8aae66</guid>
-      <pubDate>Thu, 03 Dec 2026 16:26:51 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Germany to Open Two Hydrogen Refuelling Stations on December 9 to Support 35 Fuel-Cell Buses — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>ABB Highlights Swiss Battery Technology Centre as Rail Freight Looks Beyond Diesel</title>
-      <link>https://fuelcellsworks.com/2026/12/02/battery/abb-highlights-swiss-battery-technology-centre-as-rail-freight-looks-beyond-diesel</link>
-      <guid isPermaLink="false">molecola-2a0bdefbdbddec3a</guid>
-      <pubDate>Thu, 03 Dec 2026 16:24:49 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>ABB Highlights Swiss Battery Technology Centre as Rail Freight Looks Beyond Diesel — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Dutch €300m state aid scheme for renewable H2 gets EU approval</title>
-      <link>https://hydrogeneurope.eu/dutch-e300m-state-aid-scheme-for-renewable-h2-gets-eu-approval/</link>
-      <guid isPermaLink="false">molecola-2ecdb9ef4a291b6f</guid>
-      <pubDate>Thu, 03 Dec 2026 16:20:52 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Europe</source>
-      <description>Dutch €300m state aid scheme for renewable H2 gets EU approval — Hydrogen Europe</description>
-    </item>
-    <item>
-      <title>Hydrogen Producer Hycamite Wins European EIT Venture Award</title>
-      <link>https://fuelcellsworks.com/2026/12/03/h2/hydrogen-producer-hycamite-wins-european-eit-venture-award</link>
-      <guid isPermaLink="false">molecola-a6e6857277a0af9f</guid>
-      <pubDate>Thu, 03 Dec 2026 16:12:36 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Hydrogen Producer Hycamite Wins European EIT Venture Award — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Hydrogen Connection: Powering a Green Future in Andalusia</title>
-      <link>http://www.hydrogenfuelnews.com/hydrogen-connection-powering-a-green-future-in-andalusia/8577217/</link>
-      <guid isPermaLink="false">molecola-01cb6725dfe9104c</guid>
-      <pubDate>Thu, 03 Dec 2026 16:06:33 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Discover how the Junta de Andalucía, Enagás, and AGI are vitalizing hydrogen connectivity in Algeciras, paving the way for a sustainable energy future. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Hydrogen Connection: Powering a Green Future in Andalusia</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-connection-powering-a-green-future-in-andalusia/8577217/</link>
-      <guid isPermaLink="false">molecola-e8c05c675df7af12</guid>
-      <pubDate>Thu, 03 Dec 2026 16:06:33 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Discover how the Junta de Andalucía, Enagás, and AGI are vitalizing hydrogen connectivity in Algeciras, paving the way for a sustainable energy future. — Hydrogen Fuel News</description>
     </item>
   </channel>
 </rss>
