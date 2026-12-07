@@ -1,16 +1,8 @@
 {
- "checked": "2026-12-07T13:06:15+00:00",
- "productive": 8,
+ "checked": "2026-12-07T19:56:32+00:00",
+ "productive": 9,
  "total": 16,
  "sources": [
-  {
-   "slug": "arxiv",
-   "name": "arXiv",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out",
-   "count": 0,
-   "newest": null
-  },
   {
    "slug": "canale-energia",
    "name": "Canale Energia",
@@ -68,12 +60,20 @@
    "newest": null
   },
   {
+   "slug": "arxiv",
+   "name": "arXiv",
+   "ok": true,
+   "error": null,
+   "count": 40,
+   "newest": "2026-12-04"
+  },
+  {
    "slug": "fchea",
    "name": "FCHEA",
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-11-23T16:29:40+00:00"
+   "newest": "2026-12-07"
   },
   {
    "slug": "fuel-cells-works",
@@ -81,7 +81,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-04T18:54:32+00:00"
+   "newest": "2026-12-07"
   },
   {
    "slug": "h2it",
@@ -89,7 +89,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-11-03T15:44:50+00:00"
+   "newest": "2026-11-03"
   },
   {
    "slug": "hydrogen-europe",
@@ -97,7 +97,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-03T16:20:52+00:00"
+   "newest": "2026-12-07"
   },
   {
    "slug": "hydrogen-fuel-news",
@@ -105,7 +105,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07T11:06:57+00:00"
+   "newest": "2026-12-07"
   },
   {
    "slug": "openalex",
@@ -113,7 +113,7 @@
    "ok": true,
    "error": null,
    "count": 20,
-   "newest": "2026-12-07T00:00:00+00:00"
+   "newest": "2026-12-07"
   },
   {
    "slug": "power",
@@ -121,7 +121,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-04T16:55:43+00:00"
+   "newest": "2026-12-04"
   },
   {
    "slug": "pv-magazine",
@@ -129,7 +129,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-05T08:30:00+00:00"
+   "newest": "2026-12-05"
   }
  ]
 }
