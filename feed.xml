@@ -6,8 +6,32 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:27:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:05:36 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Hydrogen fuel cell news: University of Bonn tests an EOX 175 tractor in a real farm setting</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-university-of-bonn-tests-an-eox-175-tractor-in-a-real-fa/8577245/</link>
+      <guid isPermaLink="false">molecola-741550c497066bcb</guid>
+      <pubDate>Mon, 07 Dec 2026 11:06:57 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>The University of Bonn is testing an EOX 175 hydrogen fuel-cell tractor at its Klein-Altendorf Sustainability Campus in a project called H2tofielddrive. The trial compares the tractor with a diesel Fendt 720 Vario and… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>EU RFNBO rules and RED IV uncertainty slow some green hydrogen investment</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-eu-rfnbo-rules-and-red-iv-uncertainty-slow-some-green-hydrogen-inv/8577244/</link>
+      <guid isPermaLink="false">molecola-8514c026cc958238</guid>
+      <pubDate>Mon, 07 Dec 2026 11:02:33 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>EDP has reportedly paused some renewable-hydrogen projects as EU uncertainty grows around future RFNBO demand rules and the post-2030 RED IV framework. The current EU hydrogen rules remain in force, but developers are… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Data-Driven Bio-Inspired Charge Regulation of Catalyst/Ionomer Interfaces for Efficient Acidic Water Electrolysis</title>
+      <link>https://doi.org/10.1007/s40820-026-02361-y</link>
+      <guid isPermaLink="false">molecola-afbccc88bc0afc72</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Nano-Micro Letters — OpenAlex</description>
+    </item>
     <item>
       <title>News from Lower Silesia: PESA to develop hybrid passenger trains for mixed rail routes</title>
       <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-lower-silesia-pesa-to-develop-hybrid-passenger-trains-for-mix/8577243/</link>
@@ -49,92 +73,84 @@
       <description>University of Sydney researchers reported experimental evidence that hydrogen can occupy interstitial spaces in selected metal lattices, using deuterium-labelled cryogenic atom probe tomography and supporting… — Hydrogen Fuel News</description>
     </item>
     <item>
+      <title>Synergistic solvation modulation and hydrogen-bond reconstruction via symmetric diamide for alkaline zinc-iron flow batteries</title>
+      <link>https://doi.org/10.1016/j.est.2026.126037</link>
+      <guid isPermaLink="false">molecola-2d8d8091722fad3c</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Energy Storage — OpenAlex</description>
+    </item>
+    <item>
+      <title>GREEN TECHNOLOGY OF BIOHYDROGEN: A REVIEW OF WASTE MATERIALS FOR HYDROGEN PRODUCTION</title>
+      <link>https://doi.org/10.13140/rg.2.2.16517.59363</link>
+      <guid isPermaLink="false">molecola-7d334e41c7746d01</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>GREEN TECHNOLOGY OF BIOHYDROGEN: A REVIEW OF WASTE MATERIALS FOR HYDROGEN PRODUCTION — OpenAlex</description>
+    </item>
+    <item>
+      <title>Management strategies for integrated offshore wind with green hydrogen production</title>
+      <link>https://doi.org/10.1177/09576509261514550</link>
+      <guid isPermaLink="false">molecola-416ded746e27d808</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Proceedings of the Institution of Mechanical Engineers Part A Journal of Power and Energy — OpenAlex</description>
+    </item>
+    <item>
+      <title>Bounded nonlinear variable-gain PID controller for load frequency control of Islanded airport microgrids with hardware-in-the-loop validation</title>
+      <link>https://doi.org/10.1038/s41598-026-82942-4</link>
+      <guid isPermaLink="false">molecola-0c935bf57c155eb6</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Scientific Reports — OpenAlex</description>
+    </item>
+    <item>
+      <title>Photocatalytic Hydrogen Evolution from Atmospheric Water Condensate: Unexpected Benefits from Trace Organics as Natural Hole Scavengers on RhCrCoO x /SrTiO3:Al</title>
+      <link>https://doi.org/10.1021/acsestwater.6c01344</link>
+      <guid isPermaLink="false">molecola-94556a134903a6ec</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>ACS ES&amp;T Water — OpenAlex</description>
+    </item>
+    <item>
+      <title>Case study of hydrogen leakage through a cemented annulus under underground hydrogen storage conditions: experimental testing and simulation</title>
+      <link>https://doi.org/10.1007/s13202-026-02275-w</link>
+      <guid isPermaLink="false">molecola-77c89737420421ea</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Petroleum Exploration and Production Technology — OpenAlex</description>
+    </item>
+    <item>
+      <title>Hubble's "Cloud-9" Starless Relic Cloud (RELHIC): Hydrostatic Hydrogen Equilibrium, the 5,000-to-1 Dark-Matter Crisis &amp; Star-Ignition Thresholds via Swan's Equation</title>
+      <link>https://doi.org/10.5281/zenodo.24890977</link>
+      <guid isPermaLink="false">molecola-c5bca25f1ab641db</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Zenodo (CERN European Organization for Nuclear Research) — OpenAlex</description>
+    </item>
+    <item>
+      <title>Optimizing the design of grid-interactive hydrogen hubs in renewable-dominated energy futures</title>
+      <link>https://doi.org/10.1016/j.ijhydene.2026.158979</link>
+      <guid isPermaLink="false">molecola-f727be60a40994df</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>International Journal of Hydrogen Energy — OpenAlex</description>
+    </item>
+    <item>
+      <title>Explainable machine learning for green hydrogen production prediction under arid climate conditions</title>
+      <link>https://doi.org/10.1038/s41598-026-82558-8</link>
+      <guid isPermaLink="false">molecola-ac45c10278495cb8</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Scientific Reports — OpenAlex</description>
+    </item>
+    <item>
       <title>Chile to supply Japan with synthetic gasoline produced from green hydrogen</title>
       <link>https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/</link>
       <guid isPermaLink="false">molecola-73e32adabcbba491</guid>
       <pubDate>Sat, 05 Dec 2026 08:30:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
       <description>HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW… — PV Magazine</description>
-    </item>
-    <item>
-      <title>Сорбционное извлечение кобальта из сернокислых растворов электрохимической переработки отходов твердых сплавов</title>
-      <link>https://doi.org/10.65322/j.srd.06202026.59</link>
-      <guid isPermaLink="false">molecola-7c15a266feac07fd</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Science Research and Development — OpenAlex</description>
-    </item>
-    <item>
-      <title>Porous heterostructured CuNi-S/NF anode and Bi2S3/NF cathode: A non-noble electrode pair for efficient hydrogen production via ammonia electrolysis</title>
-      <link>https://doi.org/10.1016/j.apmt.2026.103524</link>
-      <guid isPermaLink="false">molecola-adbca869be8166c6</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Applied Materials Today — OpenAlex</description>
-    </item>
-    <item>
-      <title>Two-dimensional MXenes for magnesium-based hydrogen storage: A roadmap from synthesis to application</title>
-      <link>https://doi.org/10.1016/j.jma.2026.102400</link>
-      <guid isPermaLink="false">molecola-77b49070a9812a17</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Journal of Magnesium and Alloys — OpenAlex</description>
-    </item>
-    <item>
-      <title>Agricultural Waste to Neurotherapeutics: Bioactive Compounds, Antioxidant Mechanisms and Neuroprotective Potential of Corn Silk (Zea mays L.)</title>
-      <link>https://doi.org/10.5281/zenodo.24867187</link>
-      <guid isPermaLink="false">molecola-ded71d4aa9e95119</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Zenodo (CERN European Organization for Nuclear Research) — OpenAlex</description>
-    </item>
-    <item>
-      <title>Low-Temperature Synthesis of Carbon-Supported Cu–Fe Bimetallic Catalysts from Ion-Exchanged Resin for Efficient Electrocatalytic Nitrate Reduction to Ammonia</title>
-      <link>https://doi.org/10.1021/acs.iecr.6c03921</link>
-      <guid isPermaLink="false">molecola-729792f53e670d36</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Industrial &amp; Engineering Chemistry Research — OpenAlex</description>
-    </item>
-    <item>
-      <title>Toward carbon–neutral energy systems: a comprehensive review of AI-driven photovoltaics, advanced energy storage, smart grids, and microgrids</title>
-      <link>https://doi.org/10.1186/s40807-026-00296-x</link>
-      <guid isPermaLink="false">molecola-008b6b0a4c1f3248</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Sustainable Energy Research — OpenAlex</description>
-    </item>
-    <item>
-      <title>PVA-1788-mediated silica crosslinking regulation via hydrogen bonding for enthalpy regulation of methyl palmitate/silica phase change materials microcapsules (MP/SiO₂ PCMMs) at a fixed core/shell ratio</title>
-      <link>https://doi.org/10.1016/j.icheatmasstransfer.2026.113358</link>
-      <guid isPermaLink="false">molecola-76e9c69f96829537</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>International Communications in Heat and Mass Transfer — OpenAlex</description>
-    </item>
-    <item>
-      <title>Green synthesis of reusable Ru-CuO/GO nanohybrid catalyst assisted by hemp stalk bio-extract for rapid hydrogen generation from NaBH4 methanolysis</title>
-      <link>https://doi.org/10.1016/j.biombioe.2026.110468</link>
-      <guid isPermaLink="false">molecola-4cb8aae25be5baa0</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Biomass and Bioenergy — OpenAlex</description>
-    </item>
-    <item>
-      <title>Assessing battery hybridisation for enhanced durability of PEM electrolysers: A degradation-modelling approach</title>
-      <link>https://doi.org/10.1016/j.enconman.2026.122440</link>
-      <guid isPermaLink="false">molecola-0d97ab5fa4b2224b</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Energy Conversion and Management — OpenAlex</description>
-    </item>
-    <item>
-      <title>Dual Regulation of Excited‐State Dynamics Enables Reversible Photoactivated Room‐Temperature Phosphorescence in Carbon Dot Composite Films</title>
-      <link>https://doi.org/10.1002/adfm.79955</link>
-      <guid isPermaLink="false">molecola-20689d65d32cffcf</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Advanced Functional Materials — OpenAlex</description>
     </item>
     <item>
       <title>Welsh Government to Accelerate Investment in Electric Vehicle Charging</title>
@@ -431,22 +447,6 @@
       <pubDate>Thu, 03 Dec 2026 16:57:13 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Italy's Simplifhy Ships 120kW AEM Electrolyser Equipment to Asia — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Tokyo Lays Out Pipeline Plans as Japan’s Hydrogen Artery Concept Moves to Its Core</title>
-      <link>https://fuelcellsworks.com/2026/11/30/h2/tokyo-lays-out-pipeline-plans-as-japan-s-hydrogen-artery-concept-moves-to-its-core</link>
-      <guid isPermaLink="false">molecola-a23239a2ddcab959</guid>
-      <pubDate>Thu, 03 Dec 2026 16:45:27 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Tokyo Lays Out Pipeline Plans as Japan’s Hydrogen Artery Concept Moves to Its Core — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>VIVIFY Technology Names DNV and Airborne Labs International to Independently Validate Pulsar™ Hydrogen Technology</title>
-      <link>https://fuelcellsworks.com/2026/12/03/h2/vivify-technology-names-dnv-and-airborne-labs-international-to-independently-validate-pulsar-hydrogen-technology</link>
-      <guid isPermaLink="false">molecola-49a2f0d65cefa13d</guid>
-      <pubDate>Thu, 03 Dec 2026 16:40:35 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>VIVIFY Technology Names DNV and Airborne Labs International to Independently Validate Pulsar™ Hydrogen Technology — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>

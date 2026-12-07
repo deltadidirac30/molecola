@@ -1,6 +1,58 @@
 {
- "count": 3887,
+ "count": 3901,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-07T11:06:57+00:00",
+   "excerpt": "The University of Bonn is testing an EOX 175 hydrogen fuel-cell tractor at its Klein-Altendorf Sustainability Campus in a project called H2tofielddrive. The trial compares the tractor with a diesel Fendt 720 Vario and…",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "741550c497066bcb",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-university-of-bonn-tests-an-eox-175-tractor-in-a-real-fa/8577245/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen fuel cell news: University of Bonn tests an EOX 175 tractor in a real farm setting"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-07T11:02:33+00:00",
+   "excerpt": "EDP has reportedly paused some renewable-hydrogen projects as EU uncertainty grows around future RFNBO demand rules and the post-2030 RED IV framework. The current EU hydrogen rules remain in force, but developers are…",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "8514c026cc958238",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-eu-rfnbo-rules-and-red-iv-uncertainty-slow-some-green-hydrogen-inv/8577244/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "EU RFNBO rules and RED IV uncertainty slow some green hydrogen investment"
+  },
+  {
+   "authors": [
+    "Yuyang Wang",
+    "Zehua Li",
+    "Xianqing Zhu",
+    "Dingding Ye",
+    "Jian Huang",
+    "Yingtang Zhou"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Nano-Micro Letters",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "afbccc88bc0afc72",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s40820-026-02361-y",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Data-Driven Bio-Inspired Charge Regulation of Catalyst/Ionomer Interfaces for Efficient Acidic Water Electrolysis"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -75,6 +127,192 @@
    "source": "Hydrogen Fuel News",
    "source_slug": "hydrogen-fuel-news",
    "title": "University of Sydney study maps interstitial hydrogen in metal lattices"
+  },
+  {
+   "authors": [
+    "Xinru Wang",
+    "Huihuang Yu",
+    "Guifa Long",
+    "Zhaolin Ma",
+    "Zhen Cheng",
+    "Yu Song"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "Journal of Energy Storage",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "2d8d8091722fad3c",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.est.2026.126037",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Synergistic solvation modulation and hydrogen-bond reconstruction via symmetric diamide for alkaline zinc-iron flow batteries"
+  },
+  {
+   "authors": [
+    "Khushali Joshi",
+    "Anit Kaur",
+    "Ashutosh Tiwari",
+    "Kumar Singh"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "7d334e41c7746d01",
+   "lang": "en",
+   "link": "https://doi.org/10.13140/rg.2.2.16517.59363",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "GREEN TECHNOLOGY OF BIOHYDROGEN: A REVIEW OF WASTE MATERIALS FOR HYDROGEN PRODUCTION"
+  },
+  {
+   "authors": [
+    "Michela Conti",
+    "Isabella Pizzuti",
+    "Alessio Castorrini",
+    "Giovanni Delibra",
+    "Alessandro Corsini"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "Proceedings of the Institution of Mechanical Engineers Part A Journal of Power and Energy",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "416ded746e27d808",
+   "lang": "en",
+   "link": "https://doi.org/10.1177/09576509261514550",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Management strategies for integrated offshore wind with green hydrogen production"
+  },
+  {
+   "authors": [
+    "Abdelrahman Farghly",
+    "Fadi Alyoussef",
+    "Atif Mahmood",
+    "Mahmoud Hamouda",
+    "Mohamed A. Abido",
+    "Mohammad Irfan Alam"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "Scientific Reports",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "0c935bf57c155eb6",
+   "lang": "en",
+   "link": "https://doi.org/10.1038/s41598-026-82942-4",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Bounded nonlinear variable-gain PID controller for load frequency control of Islanded airport microgrids with hardware-in-the-loop validation"
+  },
+  {
+   "authors": [
+    "Chaweewan Sapcharoenkun",
+    "Han Fu",
+    "Joshua Quinn",
+    "Jirapat Ananpattarachai",
+    "Andrea N. Arias-Sanchez",
+    "Sergi Garcia‐Segura"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "ACS ES&T Water",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "94556a134903a6ec",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acsestwater.6c01344",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Photocatalytic Hydrogen Evolution from Atmospheric Water Condensate: Unexpected Benefits from Trace Organics as Natural Hole Scavengers on RhCrCoO x /SrTiO3:Al"
+  },
+  {
+   "authors": [
+    "Athar Hussain",
+    "Hossein Emadi",
+    "Sugan Raj Thiyagarajan",
+    "Diana Maury Fernandez",
+    "Faisal S. Altawati",
+    "Mohamed Amine Ifticene"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "Journal of Petroleum Exploration and Production Technology",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "77c89737420421ea",
+   "lang": "en",
+   "link": "https://doi.org/10.1007/s13202-026-02275-w",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Case study of hydrogen leakage through a cemented annulus under underground hydrogen storage conditions: experimental testing and simulation"
+  },
+  {
+   "authors": [
+    "Geoffrey William Swan"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "Zenodo (CERN European Organization for Nuclear Research)",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "c5bca25f1ab641db",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24890977",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hubble's \"Cloud-9\" Starless Relic Cloud (RELHIC): Hydrostatic Hydrogen Equilibrium, the 5,000-to-1 Dark-Matter Crisis & Star-Ignition Thresholds via Swan's Equation"
+  },
+  {
+   "authors": [
+    "Daniel Bull",
+    "Melanie Ruschke",
+    "Marco Braun",
+    "Anke Weidlich"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "f727be60a40994df",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.158979",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Optimizing the design of grid-interactive hydrogen hubs in renewable-dominated energy futures"
+  },
+  {
+   "authors": [
+    "Abdoul-aziz Ahmed Hassan",
+    "Fathi Farah Fadoul",
+    "Chaker Ibrahim Omar",
+    "Ramazan Çağlar"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-06T00:00:00+00:00",
+   "excerpt": "Scientific Reports",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "ac45c10278495cb8",
+   "lang": "en",
+   "link": "https://doi.org/10.1038/s41598-026-82558-8",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Explainable machine learning for green hydrogen production prediction under arid climate conditions"
   },
   {
    "authors": [],
@@ -503,6 +741,50 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Hydrogen-induced property engineering in K2LiAlF6 double perovskites: balancing structural stability and hydrogen storage performance"
+  },
+  {
+   "authors": [
+    "Mojtaba Gohari Bahabadi",
+    "Liam P. Turner",
+    "Marcus J. Giansiracusa",
+    "Colette Boskovic",
+    "Thomas J. Hughes",
+    "Liangguang Tang"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-05T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "78744093b8abab70",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.159018",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Effects of Activation Conditions on Hydrous Ferric Oxide Catalysts for Ortho-Para Hydrogen Conversion Related to Hydrogen Liquefaction"
+  },
+  {
+   "authors": [
+    "Pengfei Guo",
+    "Jiaxuan Hong",
+    "Zhi Ying",
+    "Xiaoyuan Zheng",
+    "豆斌林",
+    "Guomin Cui"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-05T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-12-07T13:06:15+00:00",
+   "id": "63d43f7f90ae010b",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.159075",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Astragalus Residue-Derived Char Anchoring Ni-Fe-Mo Trimetallic Sites as Bifunctional Electrocatalyst for Overall Anion Exchange Membrane Water Electrolysis"
   },
   {
    "authors": [],
@@ -69034,6 +69316,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-07T02:27:20+00:00",
+ "updated": "2026-12-07T13:06:15+00:00",
  "version": 2
 }
