@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-07T19:56:32+00:00",
- "productive": 9,
+ "checked": "2026-12-08T04:16:22+00:00",
+ "productive": 8,
  "total": 16,
  "sources": [
   {
@@ -36,6 +36,14 @@
    "newest": null
   },
   {
+   "slug": "h2it",
+   "name": "H2IT",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "count": 0,
+   "newest": null
+  },
+  {
    "slug": "offshore-energy",
    "name": "Offshore Energy",
    "ok": false,
@@ -65,7 +73,7 @@
    "ok": true,
    "error": null,
    "count": 40,
-   "newest": "2026-12-04"
+   "newest": "2026-12-05T05:59:54+00:00"
   },
   {
    "slug": "fchea",
@@ -73,7 +81,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07"
+   "newest": "2026-12-07T16:57:39+00:00"
   },
   {
    "slug": "fuel-cells-works",
@@ -81,15 +89,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-07"
-  },
-  {
-   "slug": "h2it",
-   "name": "H2IT",
-   "ok": true,
-   "error": null,
-   "count": 10,
-   "newest": "2026-11-03"
+   "newest": "2026-12-07T17:18:45+00:00"
   },
   {
    "slug": "hydrogen-europe",
@@ -97,7 +97,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07"
+   "newest": "2026-12-07T16:48:27+00:00"
   },
   {
    "slug": "hydrogen-fuel-news",
@@ -105,15 +105,15 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07"
+   "newest": "2026-12-07T11:06:57+00:00"
   },
   {
    "slug": "openalex",
    "name": "OpenAlex",
    "ok": true,
    "error": null,
-   "count": 20,
-   "newest": "2026-12-07"
+   "count": 21,
+   "newest": "2026-12-10T00:00:00+00:00"
   },
   {
    "slug": "power",
@@ -121,7 +121,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-04"
+   "newest": "2026-12-04T16:55:43+00:00"
   },
   {
    "slug": "pv-magazine",
@@ -129,7 +129,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-05"
+   "newest": "2026-12-05T08:30:00+00:00"
   }
  ]
 }
