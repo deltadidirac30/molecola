@@ -1,5 +1,5 @@
 {
- "count": 3920,
+ "count": 3939,
  "items": [
   {
    "authors": [
@@ -17,6 +17,79 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "From UAE Net-Zero Ambition to Verifiable Hydrogen Trade: A Screening Life-Cycle Assessment and European Union Legal Analysis"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-08T11:29:36+00:00",
+   "excerpt": "Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers.",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "1ea62966219bdf35",
+   "lang": "en",
+   "link": "https://www.pv-magazine.com/2026/12/08/fraunhofer-researchers-advance-pem-electrolyzers-towards-mass-production/",
+   "manual": null,
+   "paywall": false,
+   "source": "PV Magazine",
+   "source_slug": "pv-magazine",
+   "title": "Fraunhofer researchers advance PEM electrolyzers towards mass production"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-08T08:00:46+00:00",
+   "excerpt": "The auction is one of five funding opportunities recently opened by the European Commission aimed at developing net-zero and low-carbon technologies in Europe. Applications must be submitted by Feb. 18, 2027.",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "88d5c6478cf4c995",
+   "lang": "en",
+   "link": "https://www.pv-magazine.com/2026/12/08/european-commission-opens-e500-million-hydrogen-auction/",
+   "manual": null,
+   "paywall": false,
+   "source": "PV Magazine",
+   "source_slug": "pv-magazine",
+   "title": "European Commission opens €500 million hydrogen auction"
+  },
+  {
+   "authors": [
+    "志威 张",
+    "Dat-Nguyen Vo",
+    "Meng Qi",
+    "Chengtian Cui",
+    "Chang‐Ha Lee"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-08T00:00:00+00:00",
+   "excerpt": "ACS Sustainable Chemistry & Engineering",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "b02e91f366b70c06",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acssuschemeng.6c09261",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Industrial-Scale Green Methanol Production from CO2 via Reverse Water-Gas Shift Integration: Process Design and Sustainability Evaluation"
+  },
+  {
+   "authors": [
+    "Yuanyuan Dong",
+    "Xiangqian Li",
+    "Shi‐Cheng Wang",
+    "Wang Le-xia",
+    "Si-Yu Yang",
+    "Zheng Wang"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-08T00:00:00+00:00",
+   "excerpt": "Inorganic Chemistry",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "fc2aa566cee2dc17",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acs.inorgchem.6c05352",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "AB-Slipped Stacking within a 2D Metal−Organic Framework Enables Long-Lived Room-Temperature Phosphorescence"
   },
   {
    "authors": [],
@@ -47,6 +120,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Port Tarragona Warns Hydrogen Market Will Stall Without Clear Rules, Infrastructure and Firm Demand"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-07T17:06:09+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "c0501e6c27da7f6b",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/07/electric/electra-launches-voice-assistant-to-plan-ev-journeys-and-charging-stops",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Electra Launches Voice Assistant to Plan EV Journeys and Charging Stops"
   },
   {
    "authors": [],
@@ -309,6 +397,295 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Data-Driven Bio-Inspired Charge Regulation of Catalyst/Ionomer Interfaces for Efficient Acidic Water Electrolysis"
+  },
+  {
+   "authors": [
+    "Shun Li",
+    "Yali Wang",
+    "Weibo Shao",
+    "Xiaoxue Song",
+    "Xinyan Di",
+    "Qijun Li"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Nanoscale",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "9a1072ae347fb798",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6nr03794a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Oxygen vacancy engineering in Bi 2 O 2 Se nanosheets boosts piezocatalytic hydrogen peroxide production"
+  },
+  {
+   "authors": [
+    "Andrzej M. Kotas"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Zenodo (CERN European Organization for Nuclear Research)",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "2b51eadd2b8208e3",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24944120",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Stepwise Steel Decarbonisation | Avoid the Heroic Bet"
+  },
+  {
+   "authors": [
+    "Yuan Zhao",
+    "Runhua Chen",
+    "Juncheng Zhu",
+    "Jian Shen",
+    "Qiong Wu",
+    "Ming‐Hui Fan"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Angewandte Chemie",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "025a47b32cd7f27c",
+   "lang": "en",
+   "link": "https://doi.org/10.1002/ange.4408729",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dynamic Cu/CeO 2 Interface Reconstruction Enables Industrial‐Level CO 2 ‐to‐CH 4 Electrosynthesis"
+  },
+  {
+   "authors": [
+    "Ying Zhang",
+    "H Wang",
+    "Jiadi Xu",
+    "Shize Liu",
+    "Hexige Wuliji",
+    "Aruuhan Bayaguud"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Journal of Energy Storage",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "9c7e6aba205dd9e1",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.est.2026.126006",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Crystal plane regulation and interfacial water environment reconstruction using a trace additive for high-performance Zn anodes"
+  },
+  {
+   "authors": [
+    "Camilia Daoudi",
+    "Tijani Bounahmidi"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "a389bd82e7f01a20",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.158860",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Coupling Strategy Effects on Gas Purity and Performance in Photovoltaic-Powered Zero-Gap Alkaline Water Electrolysis"
+  },
+  {
+   "authors": [
+    "Zhenyuan Yin",
+    "Mengqi Xiao",
+    "Jiangzhi Chen",
+    "Daniel Broseta",
+    "Jibao Zhang",
+    "Jingbo Gao"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Fuel",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "a94b049d3cacbfaa",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.fuel.2026.142525",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "How subcooling tunes the micro kinetics of H2-DIOX hydrate for enhanced hydrogen storage? Insights from in situ microcapillary and Raman spectroscopy"
+  },
+  {
+   "authors": [
+    "Lei Chen",
+    "Haoyu Wang",
+    "Jintao Ren",
+    "Xiaoshuai Wang",
+    "Tianyi Ma",
+    "Zhong‐Yong Yuan"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Advanced Energy Materials",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "8161050dc7dde97e",
+   "lang": "en",
+   "link": "https://doi.org/10.1002/aenm.71926",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Pure Water‐Fed Anion Exchange Membrane Water Electrolyzers: Fundamental Bottlenecks, Multidimensional Optimization, and Industrialization Analysis"
+  },
+  {
+   "authors": [
+    "Daya Rani",
+    "E M Harini",
+    "Muhammed Ali",
+    "Rajashri R. Urkude",
+    "Md. Ehesan Ali",
+    "Kaushik Ghosh"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "ACS Applied Energy Materials",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "8e065a30f7bce875",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acsaem.6c02709",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Se-Vacancy-Regulated Mott−Schottky Heterostructure with Built-In Electric Field for Efficient Alkaline Water Splitting"
+  },
+  {
+   "authors": [
+    "Md Samiur Rahman Sifat",
+    "Shahriar Mahmud Sadi",
+    "Mehedi Hasan Tonmoy"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Zenodo (CERN European Organization for Nuclear Research)",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "b34f1f076a44897c",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24954980",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hydrogen-Fuelled Internal Combustion Engines: A Review of Performance, Emissions, and Technical Challenges, with Strategic Reference to Bangladesh"
+  },
+  {
+   "authors": [
+    "Xiaodan Zhang",
+    "Bowen Deng",
+    "Muya Cai",
+    "王红亚",
+    "Hao Zha",
+    "Xiaoyang Wang"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "ACS Catalysis",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "b5bd46ac55b93924",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acscatal.6c06250",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "High-Temperature Gas Diffusion Electrode Enables Energy-Efficient Electroreduction of Humid CO2 to Syngas at Ampere-Level Current Density"
+  },
+  {
+   "authors": [
+    "Yuan Zhao",
+    "Runhua Chen",
+    "Juncheng Zhu",
+    "Jian Shen",
+    "Qiong Wu",
+    "Ming‐Hui Fan"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Angewandte Chemie International Edition",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "3d98a39e715d9f42",
+   "lang": "en",
+   "link": "https://doi.org/10.1002/anie.4408729",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dynamic Cu/CeO 2 Interface Reconstruction Enables Industrial‐Level CO 2 ‐to‐CH 4 Electrosynthesis"
+  },
+  {
+   "authors": [
+    "Xiaoyu Jiang",
+    "Hao Wu",
+    "Juan Li",
+    "Yongfu Lian"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Catalysts",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "e5b7e3c3e754e59d",
+   "lang": "en",
+   "link": "https://doi.org/10.3390/catal16121103",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Local p-d Orbital Interactions Induce Dual Electronic States of Pt for Efficient Anion Exchange Membrane Water Electrolysis"
+  },
+  {
+   "authors": [
+    "Dahuan Li",
+    "Bohan Pang",
+    "Chen Lian",
+    "Hai‐Lou Li",
+    "Yuanjun Zhang",
+    "Wen Wang"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "ACS Applied Materials & Interfaces",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "541444816b72deca",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acsami.6c21092",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Pairing Cobalt Nanoclusters with Mn Single Atoms for Efficient and Durable Oxygen Evolution in Anion-Exchange Membrane Water Electrolysis"
+  },
+  {
+   "authors": [
+    "Diksha Rani"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-07T00:00:00+00:00",
+   "excerpt": "Zenodo (CERN European Organization for Nuclear Research)",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "b7724402b6f789b1",
+   "lang": "en",
+   "link": "https://doi.org/10.5281/zenodo.24938809",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Green Economy and Sustainable Development: Challenges and Opportunities in India"
   },
   {
    "authors": [],
@@ -69612,6 +69989,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-08T04:16:22+00:00",
+ "updated": "2026-12-08T18:07:23+00:00",
  "version": 2
 }
