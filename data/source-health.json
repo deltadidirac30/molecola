@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-08T18:07:23+00:00",
- "productive": 9,
+ "checked": "2026-12-09T03:42:09+00:00",
+ "productive": 8,
  "total": 16,
  "sources": [
   {
@@ -30,6 +30,14 @@
   {
    "slug": "energy-storage-news",
    "name": "Energy Storage News",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "count": 0,
+   "newest": null
+  },
+  {
+   "slug": "h2it",
+   "name": "H2IT",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "count": 0,
@@ -81,15 +89,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-07T17:18:45+00:00"
-  },
-  {
-   "slug": "h2it",
-   "name": "H2IT",
-   "ok": true,
-   "error": null,
-   "count": 10,
-   "newest": "2026-11-03T15:44:50+00:00"
+   "newest": "2026-12-08T17:09:59+00:00"
   },
   {
    "slug": "hydrogen-europe",
@@ -105,7 +105,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07T11:06:57+00:00"
+   "newest": "2026-12-09T02:03:17+00:00"
   },
   {
    "slug": "openalex",
