@@ -1,5 +1,5 @@
 {
- "count": 3992,
+ "count": 3997,
  "items": [
   {
    "authors": [
@@ -62,6 +62,39 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "EVARM's 44-Tonne Hydrogen Truck to Enter Real-World Freight Trials With Disfrimur in Catalonia"
+  },
+  {
+   "authors": [
+    "Federica Iannucci",
+    "Ruaridh Macdonald"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-09T17:28:34+00:00",
+   "excerpt": "Capacity expansion models (CEMs) typically use linear technology representations to remain computationally tractable, neglecting nonlinear operating characteristics. We quantify how this simplification affects planning…",
+   "first_seen": "2026-12-10T09:26:39+00:00",
+   "id": "f8c2a11e939c08aa",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.15343v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "The impact of technology nonlinearities on capacity expansion models and a tractable linear formulation"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-09T17:24:15+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-10T09:26:39+00:00",
+   "id": "df4b8365449d4158",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/08/electric/bosch-and-monta-partner-to-let-electric-truck-fleets-reserve-charging-and-secure-parking-in-one-booking",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Bosch and Monta Partner to Let Electric Truck Fleets Reserve Charging and Secure Parking in One Booking"
   },
   {
    "authors": [],
@@ -289,6 +322,48 @@
    "title": "Idrogeno rinnovabile, fissati i contingenti per la prima asta"
   },
   {
+   "authors": [
+    "Nikolai Weber",
+    "Felix Kleinheinz",
+    "Markus Auer",
+    "Maximilian Basler",
+    "Heike Vallery"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-09T09:58:37+00:00",
+   "excerpt": "In fuel cell electric trucks, energy and thermal management are strongly coupled through fuel cell power, their waste heat, and thermal auxiliary loads. Part II of this two-part contribution evaluates the…",
+   "first_seen": "2026-12-10T09:26:39+00:00",
+   "id": "d486abe502003c1e",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.14692v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Energy and Thermal Management for Fuel Cell Electric Trucks: Evaluation of Predictive Coupling (Part II)"
+  },
+  {
+   "authors": [
+    "Nikolai Weber",
+    "Felix Kleinheinz",
+    "Markus Auer",
+    "Maximilian Basler",
+    "Heike Vallery"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-09T09:36:56+00:00",
+   "excerpt": "In fuel cell electric trucks, energy and thermal management are strongly coupled through fuel cell power, their waste heat, and thermal auxiliary loads. Part I of this two-part contribution introduces the…",
+   "first_seen": "2026-12-10T09:26:39+00:00",
+   "id": "ba7e4b1beedd85a7",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.14650v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Energy and Thermal Management for Fuel Cell Electric Trucks: Modeling and Predictive Coupling (Part I)"
+  },
+  {
    "authors": [],
    "category": "industria",
    "date": "2026-12-09T02:03:17+00:00",
@@ -399,6 +474,27 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Solar-Powered Green Hydrogen Supply for Railways: Chronological Storage Sizing and Supply Robustness Assessment"
+  },
+  {
+   "authors": [
+    "Van-Phuong Do",
+    "Thai-Quyen Quach",
+    "Hai Xuan Le",
+    "Hai Xuan Le",
+    "Van-Tien Giap"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-09T00:00:00+00:00",
+   "excerpt": "International Journal of Hydrogen Energy",
+   "first_seen": "2026-12-10T09:26:39+00:00",
+   "id": "7d9302e6a94db9ff",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.ijhydene.2026.159135",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Integration of a Steam Cycle for Combined Power and Heat Supply in a PV–Battery–SOEC System: Dynamic Performance Analysis"
   },
   {
    "authors": [],
@@ -70852,6 +70948,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-09T20:39:55+00:00",
+ "updated": "2026-12-10T09:26:39+00:00",
  "version": 2
 }

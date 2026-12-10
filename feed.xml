@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:39:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:26:21 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>From UAE Net-Zero Ambition to Verifiable Hydrogen Trade: A Screening Life-Cycle Assessment and European Union Legal Analysis</title>
@@ -39,6 +39,22 @@
       <pubDate>Wed, 09 Dec 2026 17:33:15 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>EVARM's 44-Tonne Hydrogen Truck to Enter Real-World Freight Trials With Disfrimur in Catalonia — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>The impact of technology nonlinearities on capacity expansion models and a tractable linear formulation</title>
+      <link>https://arxiv.org/abs/2612.15343v1</link>
+      <guid isPermaLink="false">molecola-f8c2a11e939c08aa</guid>
+      <pubDate>Wed, 09 Dec 2026 17:28:34 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>Capacity expansion models (CEMs) typically use linear technology representations to remain computationally tractable, neglecting nonlinear operating characteristics. We quantify how this simplification affects planning… — arXiv</description>
+    </item>
+    <item>
+      <title>Bosch and Monta Partner to Let Electric Truck Fleets Reserve Charging and Secure Parking in One Booking</title>
+      <link>https://fuelcellsworks.com/2026/12/08/electric/bosch-and-monta-partner-to-let-electric-truck-fleets-reserve-charging-and-secure-parking-in-one-booking</link>
+      <guid isPermaLink="false">molecola-df4b8365449d4158</guid>
+      <pubDate>Wed, 09 Dec 2026 17:24:15 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Bosch and Monta Partner to Let Electric Truck Fleets Reserve Charging and Secure Parking in One Booking — Fuel Cells Works</description>
     </item>
     <item>
       <title>Nel ASA: Confirmed Start Date for CEO Morten Holum</title>
@@ -161,6 +177,22 @@
       <description>Il ministero dell’Ambiente e della Sicurezza energetica ha definito i contingenti di producibilità per la prima asta del meccanismo di sostegno alla produzione di idrogeno di origine rinnovabile destinato all’utilizzo… — QualEnergia</description>
     </item>
     <item>
+      <title>Energy and Thermal Management for Fuel Cell Electric Trucks: Evaluation of Predictive Coupling (Part II)</title>
+      <link>https://arxiv.org/abs/2612.14692v1</link>
+      <guid isPermaLink="false">molecola-d486abe502003c1e</guid>
+      <pubDate>Wed, 09 Dec 2026 09:58:37 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>In fuel cell electric trucks, energy and thermal management are strongly coupled through fuel cell power, their waste heat, and thermal auxiliary loads. Part II of this two-part contribution evaluates the… — arXiv</description>
+    </item>
+    <item>
+      <title>Energy and Thermal Management for Fuel Cell Electric Trucks: Modeling and Predictive Coupling (Part I)</title>
+      <link>https://arxiv.org/abs/2612.14650v1</link>
+      <guid isPermaLink="false">molecola-ba7e4b1beedd85a7</guid>
+      <pubDate>Wed, 09 Dec 2026 09:36:56 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>In fuel cell electric trucks, energy and thermal management are strongly coupled through fuel cell power, their waste heat, and thermal auxiliary loads. Part I of this two-part contribution introduces the… — arXiv</description>
+    </item>
+    <item>
       <title>Equinix and Bloom Energy expand hydrogen fuel cell deployment across U.S. data centers</title>
       <link>https://www.hydrogenfuelnews.com/equinix-and-bloom-energy-expand-hydrogen-fuel-cell-deployment-across-u-s-data-ce/8577249/</link>
       <guid isPermaLink="false">molecola-c2337d812c19854d</guid>
@@ -204,6 +236,14 @@
       <title>Solar-Powered Green Hydrogen Supply for Railways: Chronological Storage Sizing and Supply Robustness Assessment</title>
       <link>https://doi.org/10.1016/j.ijhydene.2026.159123</link>
       <guid isPermaLink="false">molecola-ead98104d45657a8</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>International Journal of Hydrogen Energy — OpenAlex</description>
+    </item>
+    <item>
+      <title>Integration of a Steam Cycle for Combined Power and Heat Supply in a PV–Battery–SOEC System: Dynamic Performance Analysis</title>
+      <link>https://doi.org/10.1016/j.ijhydene.2026.159135</link>
+      <guid isPermaLink="false">molecola-7d9302e6a94db9ff</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>International Journal of Hydrogen Energy — OpenAlex</description>
@@ -385,38 +425,6 @@
       <description>ACS Sustainable Chemistry &amp; Engineering — OpenAlex</description>
     </item>
     <item>
-      <title>AB-Slipped Stacking within a 2D Metal−Organic Framework Enables Long-Lived Room-Temperature Phosphorescence</title>
-      <link>https://doi.org/10.1021/acs.inorgchem.6c05352</link>
-      <guid isPermaLink="false">molecola-fc2aa566cee2dc17</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Inorganic Chemistry — OpenAlex</description>
-    </item>
-    <item>
-      <title>An embedding method with constant potential boundary conditions</title>
-      <link>https://doi.org/10.1063/5.0357962</link>
-      <guid isPermaLink="false">molecola-fc84134b23ad084a</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>The Journal of Chemical Physics — OpenAlex</description>
-    </item>
-    <item>
-      <title>Mode-resolved thermodynamic and techno-economic optimisation of distributed liquid-hydrogen boil-off management</title>
-      <link>https://doi.org/10.1016/j.applthermaleng.2026.134316</link>
-      <guid isPermaLink="false">molecola-7126cdac93bcb3a6</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Applied Thermal Engineering — OpenAlex</description>
-    </item>
-    <item>
-      <title>Co-Optimization of Renewable Energy Infrastructure and Fleet Composition for Battery Electric and Fuel Cell Buses</title>
-      <link>https://doi.org/10.3390/en19245988</link>
-      <guid isPermaLink="false">molecola-54711e1cfa98a3a0</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Energies — OpenAlex</description>
-    </item>
-    <item>
       <title>Solutions30 Accelerates Its Development in Electric Vehicle Charging in Spain and Poland</title>
       <link>https://fuelcellsworks.com/2026/12/07/battery/solutions30-accelerates-its-development-in-electric-vehicle-charging-in-spain-and-poland</link>
       <guid isPermaLink="false">molecola-52472cb2f6ac6e6b</guid>
@@ -439,14 +447,6 @@
       <pubDate>Mon, 07 Dec 2026 17:06:09 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Electra Launches Voice Assistant to Plan EV Journeys and Charging Stops — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Lights, Camera, and Action: Fuel Cells Powering Arts and Sports Entertainment</title>
-      <link>https://fchea.org/lights-camera-and-action-fuel-cells-powering-arts-and-sports-entertainment/</link>
-      <guid isPermaLink="false">molecola-64087294fc43088b</guid>
-      <pubDate>Mon, 07 Dec 2026 16:57:39 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">FCHEA</source>
-      <description>Event organizers are deploying mobile fuel cell systems to help power concerts, film productions, and sporting events, and FCHEA members are also partnering with major sports venues and franchises to expand the playing… — FCHEA</description>
     </item>
   </channel>
 </rss>
