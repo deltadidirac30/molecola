@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-10T09:26:39+00:00",
- "productive": 10,
+ "checked": "2026-12-11T05:46:19+00:00",
+ "productive": 9,
  "total": 16,
  "sources": [
   {
@@ -44,6 +44,14 @@
    "newest": null
   },
   {
+   "slug": "qualenergia",
+   "name": "QualEnergia",
+   "ok": true,
+   "error": null,
+   "count": 0,
+   "newest": null
+  },
+  {
    "slug": "us-doe",
    "name": "US DOE — Energy",
    "ok": true,
@@ -57,7 +65,7 @@
    "ok": true,
    "error": null,
    "count": 40,
-   "newest": "2026-12-09T17:28:34+00:00"
+   "newest": "2026-12-10T12:52:26+00:00"
   },
   {
    "slug": "fchea",
@@ -73,7 +81,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-09T18:15:38+00:00"
+   "newest": "2026-12-10T18:02:36+00:00"
   },
   {
    "slug": "h2it",
@@ -97,14 +105,14 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-09T15:02:50+00:00"
+   "newest": "2026-12-10T03:03:07+00:00"
   },
   {
    "slug": "openalex",
    "name": "OpenAlex",
    "ok": true,
    "error": null,
-   "count": 17,
+   "count": 14,
    "newest": "2026-12-10T00:00:00+00:00"
   },
   {
@@ -122,14 +130,6 @@
    "error": null,
    "count": 10,
    "newest": "2026-12-08T11:29:36+00:00"
-  },
-  {
-   "slug": "qualenergia",
-   "name": "QualEnergia",
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "newest": "2026-12-09T10:45:06+00:00"
   }
  ]
 }
