@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T23:16:50+00:00",
+ "checked": "2026-12-12T14:41:11+00:00",
  "productive": 10,
  "total": 16,
  "sources": [
@@ -104,8 +104,8 @@
    "name": "OpenAlex",
    "ok": true,
    "error": null,
-   "count": 12,
-   "newest": "2026-12-11T00:00:00+00:00"
+   "count": 4,
+   "newest": "2026-12-14T00:00:00+00:00"
   },
   {
    "slug": "power",
@@ -121,7 +121,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-08T11:29:36+00:00"
+   "newest": "2026-12-12T10:00:00+00:00"
   },
   {
    "slug": "qualenergia",

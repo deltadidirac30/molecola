@@ -1,6 +1,43 @@
 {
- "count": 4054,
+ "count": 4059,
  "items": [
+  {
+   "authors": [
+    "Adarsha Mandal",
+    "Manoj Pradhan",
+    "Soumen Giri",
+    "Bhaskar Biswas",
+    "Srabani Nandi",
+    "Manash Protim Borpuzari"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-14T00:00:00+00:00",
+   "excerpt": "The Journal of Organic Chemistry",
+   "first_seen": "2026-12-12T14:41:11+00:00",
+   "id": "77d4bd6e8e6bed53",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acs.joc.6c02222",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-12T10:00:00+00:00",
+   "excerpt": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security.",
+   "first_seen": "2026-12-12T14:41:11+00:00",
+   "id": "5493cd734fcccefe",
+   "lang": "en",
+   "link": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+   "manual": null,
+   "paywall": false,
+   "source": "PV Magazine",
+   "source_slug": "pv-magazine",
+   "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -19,6 +56,21 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-11T17:42:22+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-12T14:41:11+00:00",
+   "id": "5deb562d62701cb4",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/10/battery/byd-signs-norway-s-kople-to-roll-out-1-500kw-flash-chargers-as-100-site-network-targeted-for-2027byd-signs-norway-s-kople-to-roll-out-1-500kw-flash-chargers-as-100-site-network-targeted-for-2027",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "BYD Signs Norway's Kople to Roll Out 1,500kW Flash Chargers as 100-Site Network Targeted for 2027"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-11T17:36:54+00:00",
    "excerpt": "",
    "first_seen": "2026-12-11T23:16:50+00:00",
@@ -30,6 +82,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Abu Dhabi Partners with Singapore’s ST Engineering to Explore Green Hydrogen for Buses and Taxis"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-11T17:34:23+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-12T14:41:11+00:00",
+   "id": "168bbe4a808fb00a",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/10/electric/renault-launches-electric-renault-5-in-japan-with-200-car-limited-edition-priced-at-5-75-million",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Renault Launches Electric Renault 5 in Japan With 200-Car Limited Edition Priced at ¥5.75 Million"
   },
   {
    "authors": [],
@@ -332,6 +399,26 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Regulating S−H Binding in Ni3S2/Co9S8/CoO Multiphase Heterostructures for Efficient Alkaline Hydrogen Evolution"
+  },
+  {
+   "authors": [
+    "Siripond Mullanu",
+    "Caslon Chua",
+    "Andreea Molnar",
+    "Ali Yavari"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-11T00:00:00+00:00",
+   "excerpt": "Energy Informatics",
+   "first_seen": "2026-12-12T14:41:11+00:00",
+   "id": "d235925371c501fc",
+   "lang": "en",
+   "link": "https://doi.org/10.1186/s42162-026-00718-6",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Sustainable transportation via hydrogen-enabled integrated energy systems and artificial intelligence: a systematic review"
   },
   {
    "authors": [],
@@ -71919,6 +72006,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-11T23:16:50+00:00",
+ "updated": "2026-12-12T14:41:11+00:00",
  "version": 2
 }

@@ -6,8 +6,24 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:16:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:40:58 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks</title>
+      <link>https://doi.org/10.1021/acs.joc.6c02222</link>
+      <guid isPermaLink="false">molecola-77d4bd6e8e6bed53</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>The Journal of Organic Chemistry — OpenAlex</description>
+    </item>
+    <item>
+      <title>The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain</title>
+      <link>https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/</link>
+      <guid isPermaLink="false">molecola-5493cd734fcccefe</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
+      <description>According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. — PV Magazine</description>
+    </item>
     <item>
       <title>Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module</title>
       <link>https://fuelcellsworks.com/2026/12/11/clean-energy/amogy-earns-korea-gas-safety-corporation-certification-for-ammonia-cracking-module</link>
@@ -17,12 +33,28 @@
       <description>Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module — Fuel Cells Works</description>
     </item>
     <item>
+      <title>BYD Signs Norway's Kople to Roll Out 1,500kW Flash Chargers as 100-Site Network Targeted for 2027</title>
+      <link>https://fuelcellsworks.com/2026/12/10/battery/byd-signs-norway-s-kople-to-roll-out-1-500kw-flash-chargers-as-100-site-network-targeted-for-2027byd-signs-norway-s-kople-to-roll-out-1-500kw-flash-chargers-as-100-site-network-targeted-for-2027</link>
+      <guid isPermaLink="false">molecola-5deb562d62701cb4</guid>
+      <pubDate>Fri, 11 Dec 2026 17:42:22 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>BYD Signs Norway's Kople to Roll Out 1,500kW Flash Chargers as 100-Site Network Targeted for 2027 — Fuel Cells Works</description>
+    </item>
+    <item>
       <title>Abu Dhabi Partners with Singapore’s ST Engineering to Explore Green Hydrogen for Buses and Taxis</title>
       <link>https://fuelcellsworks.com/2026/12/11/fuel-cells/abu-dhabi-partners-with-singapore-s-st-engineering-to-explore-green-hydrogen-for-buses-and-taxis</link>
       <guid isPermaLink="false">molecola-415c93a53b82324b</guid>
       <pubDate>Fri, 11 Dec 2026 17:36:54 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Abu Dhabi Partners with Singapore’s ST Engineering to Explore Green Hydrogen for Buses and Taxis — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Renault Launches Electric Renault 5 in Japan With 200-Car Limited Edition Priced at ¥5.75 Million</title>
+      <link>https://fuelcellsworks.com/2026/12/10/electric/renault-launches-electric-renault-5-in-japan-with-200-car-limited-edition-priced-at-5-75-million</link>
+      <guid isPermaLink="false">molecola-168bbe4a808fb00a</guid>
+      <pubDate>Fri, 11 Dec 2026 17:34:23 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Renault Launches Electric Renault 5 in Japan With 200-Car Limited Edition Priced at ¥5.75 Million — Fuel Cells Works</description>
     </item>
     <item>
       <title>Hazer Eyes 2028 Investment Decision for Commercial-Scale Turquoise Hydrogen Plant in Australia</title>
@@ -175,6 +207,14 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>ACS Applied Materials &amp; Interfaces — OpenAlex</description>
+    </item>
+    <item>
+      <title>Sustainable transportation via hydrogen-enabled integrated energy systems and artificial intelligence: a systematic review</title>
+      <link>https://doi.org/10.1186/s42162-026-00718-6</link>
+      <guid isPermaLink="false">molecola-d235925371c501fc</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Energy Informatics — OpenAlex</description>
     </item>
     <item>
       <title>More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds</title>
@@ -369,22 +409,6 @@
       <description>Journal of Power Sources — OpenAlex</description>
     </item>
     <item>
-      <title>Biotemplated hierarchical MgCo 2 O 4 fibrous networks for non-enzymatic electrochemical detection of hydrogen peroxide</title>
-      <link>https://doi.org/10.1039/d6an00904b</link>
-      <guid isPermaLink="false">molecola-d2119547a42697fe</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>The Analyst — OpenAlex</description>
-    </item>
-    <item>
-      <title>A beeswax-coated cellulose paper disc device: a sustainable microextraction platform for the determination of PDE-5 inhibitors in biological matrices</title>
-      <link>https://doi.org/10.1039/d6ay02255c</link>
-      <guid isPermaLink="false">molecola-7ac7223b46b0d3fa</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Analytical Methods — OpenAlex</description>
-    </item>
-    <item>
       <title>H2Giga: Fraunhofer ISE Brings PEM Electrolyzers to Series Production Readiness</title>
       <link>https://fuelcellsworks.com/2026/12/09/electrolyzer/h2giga-fraunhofer-ise-brings-pem-electrolyzers-to-series-production-readiness</link>
       <guid isPermaLink="false">molecola-a41066d5eb7a6523</guid>
@@ -423,30 +447,6 @@
       <pubDate>Wed, 09 Dec 2026 17:24:15 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Bosch and Monta Partner to Let Electric Truck Fleets Reserve Charging and Secure Parking in One Booking — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Nel ASA: Confirmed Start Date for CEO Morten Holum</title>
-      <link>https://fuelcellsworks.com/2026/12/07/electrolyzer/nel-asa-confirmed-start-date-for-ceo-morten-holum</link>
-      <guid isPermaLink="false">molecola-a92fe211e6826d02</guid>
-      <pubDate>Wed, 09 Dec 2026 17:22:48 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Nel ASA: Confirmed Start Date for CEO Morten Holum — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Horizon Unveils 500Nm³/H AEM Electrolyser: Green Hydrogen’s Next Decade Belongs to AEM</title>
-      <link>https://fuelcellsworks.com/2026/12/07/electrolyzer/there-were-1-490-press-releases-posted-in-the-last-24-hours-and-506-295-in-the-last-365-days-horizon-unveils-500nm-h-aem-electrolyser-green-hydrogen-s-next-decade-belongs-to-aem</link>
-      <guid isPermaLink="false">molecola-8c8f7ccf3c17691c</guid>
-      <pubDate>Wed, 09 Dec 2026 17:13:17 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Horizon Unveils 500Nm³/H AEM Electrolyser: Green Hydrogen’s Next Decade Belongs to AEM — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>High Investment Costs Threaten Latin America’s Green Hydrogen Ambitions: OLACDE</title>
-      <link>https://fuelcellsworks.com/2026/12/09/green-hydrogen/high-investment-costs-threaten-latin-america-s-green-hydrogen-olacdeambitions</link>
-      <guid isPermaLink="false">molecola-912001f7910c3771</guid>
-      <pubDate>Wed, 09 Dec 2026 17:10:03 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>High Investment Costs Threaten Latin America’s Green Hydrogen Ambitions: OLACDE — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>
