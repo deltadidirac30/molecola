@@ -1,5 +1,5 @@
 {
- "count": 4060,
+ "count": 4071,
  "items": [
   {
    "authors": [
@@ -25,6 +25,25 @@
   },
   {
    "authors": [
+    "Prodia Nur Kemala",
+    "Deddy Priatmodjo Koesrindartoto",
+    "Dzikri Firmansyah Hakam"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-15T00:00:00+00:00",
+   "excerpt": "Management of Environmental Quality An International Journal",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "25ce897c8f36c82b",
+   "lang": "en",
+   "link": "https://doi.org/10.1108/meq-03-2026-0171",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Power sector decarbonization pathways for environmental sustainability in Indonesia: integrating renewable energy, green hydrogen and carbon pricing toward net-zero 2060"
+  },
+  {
+   "authors": [
     "Adarsha Mandal",
     "Manoj Pradhan",
     "Soumen Giri",
@@ -46,6 +65,43 @@
    "title": "Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks"
   },
   {
+   "authors": [
+    "Yanhui Chen",
+    "刘寿财",
+    "Lei Yang",
+    "Danyang Han",
+    "Wenjing Xia",
+    "Lei Kuang"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-14T00:00:00+00:00",
+   "excerpt": "ACS Applied Materials & Interfaces",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "a7039849ffbd00b2",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acsami.6c20831",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-12T18:03:27+00:00",
+   "excerpt": "H2Haul closed its EU-backed hydrogen truck demonstration with 16 trucks deployed, 14 in logistics work, and more than 422,549 km covered, but the public record still doesn’t prove commercial viability at fleet scale.",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "25e72163c5cbee4f",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/h2haul-hydrogen-fuel-cell-trucks-log-422-549-km-but-the-commercial-case-is-still/8577274/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "H2Haul hydrogen fuel cell trucks log 422,549 km, but the commercial case is still open"
+  },
+  {
    "authors": [],
    "category": "industria",
    "date": "2026-12-12T10:00:00+00:00",
@@ -59,6 +115,71 @@
    "source": "PV Magazine",
    "source_slug": "pv-magazine",
    "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-12T06:04:22+00:00",
+   "excerpt": "ABUAD’s second International Hydrogen Summit highlighted green hydrogen research, skills development, and university-industry cooperation in Nigeria, but did not announce a new commercial project or production target.",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "15743719b155f5b1",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/abuad-hydrogen-summit-puts-green-hydrogen-research-and-skills-training-in-focus/8577273/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "ABUAD Hydrogen Summit puts green hydrogen research and skills training in focus"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-12T06:02:55+00:00",
+   "excerpt": "South Africa and Japan reaffirmed hydrogen and ammonia cooperation in Pretoria, but the clearest milestone is still research: the SATREPS Green Ammonia Synthesis Project at North-West University.",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "eb23ccd5dfe66c12",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/south-africa-and-japan-deepen-hydrogen-news-ties-through-satreps-green-ammonia-r/8577272/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "South Africa and Japan deepen hydrogen news ties through SATREPS green ammonia research"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-12T06:02:31+00:00",
+   "excerpt": "Bloom Energy’s latest SEC filing shows strong quarterly growth, while GE Vernova’s backlog points to tight power-equipment demand. The result is more attention on Bloom’s solid-oxide fuel-cell systems, which can…",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "919af38e5e26cb48",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-q3-surge-highlights-on-site-power-opportu/8577270/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen Fuel Cell News: Bloom Energy’s Q3 Surge Highlights On-Site Power Opportunity"
+  },
+  {
+   "authors": [
+    "Ruoxuan Fan",
+    "Fan Bai",
+    "Si-Yuan Yang",
+    "Wen‐Quan Tao"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-12T00:00:00+00:00",
+   "excerpt": "Applied Energy",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "248909a95df555fc",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.apenergy.2026.129500",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A three-dimensional multiphase model of proton exchange membrane electrolysis cell based on self-developed simulation platform"
   },
   {
    "authors": [],
@@ -376,6 +497,36 @@
    "title": "Idrogeno rinnovabile, al via le prime aste per gli incentivi"
   },
   {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-11T04:03:00+00:00",
+   "excerpt": "ASCER hosted a Castellón event where CIRCE presented a study estimating €330,000 to €560,000 in principal hydrogen-adaptation costs per ceramic plant. The figure covers plant-side infrastructure changes such as…",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "255b1c809e1866d9",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-infrastructure-costs-for-spanish-ceramic-plants-put-at-330-000-to-560-0/8577264/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen infrastructure costs for Spanish ceramic plants put at €330,000 to €560,000 in ASCER-linked study"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-11T04:02:49+00:00",
+   "excerpt": "Atlantica reportedly withdrew two reserve-list green hydrogen projects, Cartagena H2Green and Villarnedo H2Green, from the European Commission’s IF25 auction. The company cited timing and regulatory uncertainty, while…",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "aa04aca8e57b8e40",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-atlantica-withdraws-two-if25-green-hydrogen-projects-as-eu-auction/8577263/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: Atlantica withdraws two IF25 green hydrogen projects as EU auction moves forward"
+  },
+  {
    "authors": [
     "Kailash Singh",
     "Kaliaperumal Selvaraj"
@@ -636,6 +787,36 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Ontario Invests More Than $11 Million to Advance Hydrogen Innovation Across the Province"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-10T16:03:44+00:00",
+   "excerpt": "Hycamite TCD Technologies Ltd. won the EIT Venture Award at the 2026 EIT Awards in Budapest, according to the European Institute of Innovation and Technology. The Finnish company is developing methane-splitting…",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "94a671a23afaa4af",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hycamite-wins-eit-venture-award-as-methane-splitting-hydrogen-production-gains-p/8577262/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hycamite wins EIT Venture Award as methane-splitting hydrogen production gains policy attention"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-10T16:03:04+00:00",
+   "excerpt": "VVTA has unveiled 13 hydrogen fuel cell-electric buses in California’s High Desert and later reported that the fleet is being phased into passenger service, including Route 15. The agency also introduced an interim…",
+   "first_seen": "2026-12-13T21:20:37+00:00",
+   "id": "232f627e33bd34fd",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/vvta-brings-hydrogen-fuel-cell-buses-into-service-in-the-high-desert/8577261/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "VVTA brings hydrogen fuel cell buses into service in the High Desert"
   },
   {
    "authors": [],
@@ -72021,6 +72202,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-13T05:55:15+00:00",
+ "updated": "2026-12-13T21:20:37+00:00",
  "version": 2
 }

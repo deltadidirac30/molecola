@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:54:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:20:06 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Influence of Sintered Parameters and Composition of Zrx-Er1-x (x=0.25;0.50;0.75) Alloy on Microstructural Evolution</title>
@@ -17,6 +17,14 @@
       <description>Romanian Journal of Physics — OpenAlex</description>
     </item>
     <item>
+      <title>Power sector decarbonization pathways for environmental sustainability in Indonesia: integrating renewable energy, green hydrogen and carbon pricing toward net-zero 2060</title>
+      <link>https://doi.org/10.1108/meq-03-2026-0171</link>
+      <guid isPermaLink="false">molecola-25ce897c8f36c82b</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Management of Environmental Quality An International Journal — OpenAlex</description>
+    </item>
+    <item>
       <title>Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks</title>
       <link>https://doi.org/10.1021/acs.joc.6c02222</link>
       <guid isPermaLink="false">molecola-77d4bd6e8e6bed53</guid>
@@ -25,12 +33,60 @@
       <description>The Journal of Organic Chemistry — OpenAlex</description>
     </item>
     <item>
+      <title>Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy</title>
+      <link>https://doi.org/10.1021/acsami.6c20831</link>
+      <guid isPermaLink="false">molecola-a7039849ffbd00b2</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>ACS Applied Materials &amp; Interfaces — OpenAlex</description>
+    </item>
+    <item>
+      <title>H2Haul hydrogen fuel cell trucks log 422,549 km, but the commercial case is still open</title>
+      <link>https://www.hydrogenfuelnews.com/h2haul-hydrogen-fuel-cell-trucks-log-422-549-km-but-the-commercial-case-is-still/8577274/</link>
+      <guid isPermaLink="false">molecola-25e72163c5cbee4f</guid>
+      <pubDate>Sat, 12 Dec 2026 18:03:27 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>H2Haul closed its EU-backed hydrogen truck demonstration with 16 trucks deployed, 14 in logistics work, and more than 422,549 km covered, but the public record still doesn’t prove commercial viability at fleet scale. — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain</title>
       <link>https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/</link>
       <guid isPermaLink="false">molecola-5493cd734fcccefe</guid>
       <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
       <description>According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. — PV Magazine</description>
+    </item>
+    <item>
+      <title>ABUAD Hydrogen Summit puts green hydrogen research and skills training in focus</title>
+      <link>https://www.hydrogenfuelnews.com/abuad-hydrogen-summit-puts-green-hydrogen-research-and-skills-training-in-focus/8577273/</link>
+      <guid isPermaLink="false">molecola-15743719b155f5b1</guid>
+      <pubDate>Sat, 12 Dec 2026 06:04:22 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>ABUAD’s second International Hydrogen Summit highlighted green hydrogen research, skills development, and university-industry cooperation in Nigeria, but did not announce a new commercial project or production target. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>South Africa and Japan deepen hydrogen news ties through SATREPS green ammonia research</title>
+      <link>https://www.hydrogenfuelnews.com/south-africa-and-japan-deepen-hydrogen-news-ties-through-satreps-green-ammonia-r/8577272/</link>
+      <guid isPermaLink="false">molecola-eb23ccd5dfe66c12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:02:55 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>South Africa and Japan reaffirmed hydrogen and ammonia cooperation in Pretoria, but the clearest milestone is still research: the SATREPS Green Ammonia Synthesis Project at North-West University. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen Fuel Cell News: Bloom Energy’s Q3 Surge Highlights On-Site Power Opportunity</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-q3-surge-highlights-on-site-power-opportu/8577270/</link>
+      <guid isPermaLink="false">molecola-919af38e5e26cb48</guid>
+      <pubDate>Sat, 12 Dec 2026 06:02:31 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Bloom Energy’s latest SEC filing shows strong quarterly growth, while GE Vernova’s backlog points to tight power-equipment demand. The result is more attention on Bloom’s solid-oxide fuel-cell systems, which can… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>A three-dimensional multiphase model of proton exchange membrane electrolysis cell based on self-developed simulation platform</title>
+      <link>https://doi.org/10.1016/j.apenergy.2026.129500</link>
+      <guid isPermaLink="false">molecola-248909a95df555fc</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Applied Energy — OpenAlex</description>
     </item>
     <item>
       <title>Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module</title>
@@ -201,6 +257,22 @@
       <description>Si aprono oggi, 11 dicembre, le prime aste per incentivare la produzione di idrogeno di origine rinnovabile, con un contingente obiettivo di 15.875 tonnellate annue, che in base agli esiti delle gare potrà salire a… — QualEnergia</description>
     </item>
     <item>
+      <title>Hydrogen infrastructure costs for Spanish ceramic plants put at €330,000 to €560,000 in ASCER-linked study</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-infrastructure-costs-for-spanish-ceramic-plants-put-at-330-000-to-560-0/8577264/</link>
+      <guid isPermaLink="false">molecola-255b1c809e1866d9</guid>
+      <pubDate>Fri, 11 Dec 2026 04:03:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>ASCER hosted a Castellón event where CIRCE presented a study estimating €330,000 to €560,000 in principal hydrogen-adaptation costs per ceramic plant. The figure covers plant-side infrastructure changes such as… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: Atlantica withdraws two IF25 green hydrogen projects as EU auction moves forward</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-atlantica-withdraws-two-if25-green-hydrogen-projects-as-eu-auction/8577263/</link>
+      <guid isPermaLink="false">molecola-aa04aca8e57b8e40</guid>
+      <pubDate>Fri, 11 Dec 2026 04:02:49 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Atlantica reportedly withdrew two reserve-list green hydrogen projects, Cartagena H2Green and Villarnedo H2Green, from the European Commission’s IF25 auction. The company cited timing and regulatory uncertainty, while… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>Advancing AEM Electrolysis with a Scalable 100 cm2 Non-PGM Bifunctional Electrocatalyst toward Cost-Efficient Hydrogen Generation</title>
       <link>https://doi.org/10.1021/acssuschemeng.6c05292</link>
       <guid isPermaLink="false">molecola-2f9a66699eaa515f</guid>
@@ -329,6 +401,22 @@
       <description>Ontario Invests More Than $11 Million to Advance Hydrogen Innovation Across the Province — Fuel Cells Works</description>
     </item>
     <item>
+      <title>Hycamite wins EIT Venture Award as methane-splitting hydrogen production gains policy attention</title>
+      <link>https://www.hydrogenfuelnews.com/hycamite-wins-eit-venture-award-as-methane-splitting-hydrogen-production-gains-p/8577262/</link>
+      <guid isPermaLink="false">molecola-94a671a23afaa4af</guid>
+      <pubDate>Thu, 10 Dec 2026 16:03:44 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Hycamite TCD Technologies Ltd. won the EIT Venture Award at the 2026 EIT Awards in Budapest, according to the European Institute of Innovation and Technology. The Finnish company is developing methane-splitting… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>VVTA brings hydrogen fuel cell buses into service in the High Desert</title>
+      <link>https://www.hydrogenfuelnews.com/vvta-brings-hydrogen-fuel-cell-buses-into-service-in-the-high-desert/8577261/</link>
+      <guid isPermaLink="false">molecola-232f627e33bd34fd</guid>
+      <pubDate>Thu, 10 Dec 2026 16:03:04 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>VVTA has unveiled 13 hydrogen fuel cell-electric buses in California’s High Desert and later reported that the fleet is being phased into passenger service, including Route 15. The agency also introduced an interim… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>HOPIUM Diversifies Its Revenue Streams with Two Engineering Projects</title>
       <link>https://fuelcellsworks.com/2026/12/10/fuel-cells/hopium-diversifies-its-revenue-streams-with-two-engineering-projects</link>
       <guid isPermaLink="false">molecola-a9eb525374229452</guid>
@@ -353,100 +441,12 @@
       <description>Técnicas Reunidas Begins Development of the Voerde Hydrogen-Ready Combined-Cycle Gas Power Station for RWE in Germany — Fuel Cells Works</description>
     </item>
     <item>
-      <title>FortifHy Secures Exclusive Element 1 Licence for Methanol-to-Hydrogen Power in North America</title>
-      <link>https://fuelcellsworks.com/2026/12/10/clean-energy/fortifhy-secures-exclusive-element-1-licence-for-methanol-to-hydrogen-power-in-north-america</link>
-      <guid isPermaLink="false">molecola-a2f36d9dba74e412</guid>
-      <pubDate>Thu, 10 Dec 2026 14:46:34 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>FortifHy Secures Exclusive Element 1 Licence for Methanol-to-Hydrogen Power in North America — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Austria's KWG and Powerlink Start 50kW Green Hydrogen Pilot</title>
-      <link>https://fuelcellsworks.com/2026/12/10/clean-energy/austria-s-kwg-and-powerlink-start-50kw-green-hydrogen-pilot</link>
-      <guid isPermaLink="false">molecola-db0c5aaf5381c55e</guid>
-      <pubDate>Thu, 10 Dec 2026 14:02:11 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Austria's KWG and Powerlink Start 50kW Green Hydrogen Pilot — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Rising Electricity Prices Push up Green Hydrogen’s Marginal Production Costs</title>
-      <link>https://fuelcellsworks.com/2026/12/09/green-hydrogen/ising-electricity-prices-push-up-green-hydrogen-s-marginal-production-costs</link>
-      <guid isPermaLink="false">molecola-218c498e3e95f748</guid>
-      <pubDate>Thu, 10 Dec 2026 13:44:03 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Rising Electricity Prices Push up Green Hydrogen’s Marginal Production Costs — Fuel Cells Works</description>
-    </item>
-    <item>
       <title>Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</title>
       <link>https://arxiv.org/abs/2612.16685v1</link>
       <guid isPermaLink="false">molecola-718b74d0db3b9828</guid>
       <pubDate>Thu, 10 Dec 2026 12:52:26 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
       <description>Green hydrogen (GH2) production through proton exchange membrane water electrolysis (PEMWE) is important for low-carbon energy systems, yet accurate hydrogen (H2) output prediction remains challenging across diverse… — arXiv</description>
-    </item>
-    <item>
-      <title>Hydrogen infrastructure under scrutiny after Rotterdam Maasvlakte pipeline fire</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-infrastructure-under-scrutiny-after-rotterdam-maasvlakte-pipeline-fire/8577258/</link>
-      <guid isPermaLink="false">molecola-e8ea67f141c9c199</guid>
-      <pubDate>Thu, 10 Dec 2026 03:03:07 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Gasunie reported a hydrogen pipeline fire on Rotterdam’s Maasvlakte, with Dutch police later considering whether the damage may have been deliberate. The incident disrupted transport and port operations in the… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>From UAE Net-Zero Ambition to Verifiable Hydrogen Trade: A Screening Life-Cycle Assessment and European Union Legal Analysis</title>
-      <link>https://doi.org/10.68957/ejees-2026-105</link>
-      <guid isPermaLink="false">molecola-827fd48dcd4b3663</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>From UAE Net-Zero Ambition to Verifiable Hydrogen Trade: A Screening Life-Cycle Assessment and European Union Legal Analysis — OpenAlex</description>
-    </item>
-    <item>
-      <title>Zwitterionic Anchoring, Electrostatic Shielding, and pH Buffering: A Triple-Synergy Additive for Ultrastable Zinc Anodes in Aqueous Batteries</title>
-      <link>https://doi.org/10.1021/acsami.6c20421</link>
-      <guid isPermaLink="false">molecola-43d590429576ec7d</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>ACS Applied Materials &amp; Interfaces — OpenAlex</description>
-    </item>
-    <item>
-      <title>UV-Assisted Synthesis of Monolithic Ti-MWW Zeolites and Their Catalytic Activity in Styrene Epoxidation</title>
-      <link>https://doi.org/10.3390/catal16121118</link>
-      <guid isPermaLink="false">molecola-9bcd68955fb50d3a</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Catalysts — OpenAlex</description>
-    </item>
-    <item>
-      <title>H2Giga: Fraunhofer ISE Brings PEM Electrolyzers to Series Production Readiness</title>
-      <link>https://fuelcellsworks.com/2026/12/09/electrolyzer/h2giga-fraunhofer-ise-brings-pem-electrolyzers-to-series-production-readiness</link>
-      <guid isPermaLink="false">molecola-a41066d5eb7a6523</guid>
-      <pubDate>Wed, 09 Dec 2026 18:38:20 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>H2Giga: Fraunhofer ISE Brings PEM Electrolyzers to Series Production Readiness — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>China’s Andefu Starts Construction of ¥500M Green Ammonia Storage Hub as Second ¥400M Terminal Advances</title>
-      <link>https://fuelcellsworks.com/2026/12/09/clean-energy/china-s-andefu-starts-construction-of-500m-green-ammonia-storage-hub-as-second-400m-terminal-advances</link>
-      <guid isPermaLink="false">molecola-c6f48f286da0aa34</guid>
-      <pubDate>Wed, 09 Dec 2026 18:15:38 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>China’s Andefu Starts Construction of ¥500M Green Ammonia Storage Hub as Second ¥400M Terminal Advances — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>UHL Charging Towards a Greener Future with New Electric Vehicle Infrastructure</title>
-      <link>https://fuelcellsworks.com/2026/12/08/electric/uhl-charging-towards-a-greener-future-with-new-electric-vehicle-infrastructure</link>
-      <guid isPermaLink="false">molecola-69add70b18f4345f</guid>
-      <pubDate>Wed, 09 Dec 2026 17:39:26 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>UHL Charging Towards a Greener Future with New Electric Vehicle Infrastructure — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>EVARM's 44-Tonne Hydrogen Truck to Enter Real-World Freight Trials With Disfrimur in Catalonia</title>
-      <link>https://fuelcellsworks.com/2026/12/07/h2/evarm-s-44-tonne-hydrogen-truck-to-enter-real-world-freight-trials-with-disfrimur-in-catalonia</link>
-      <guid isPermaLink="false">molecola-66531b3083273596</guid>
-      <pubDate>Wed, 09 Dec 2026 17:33:15 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>EVARM's 44-Tonne Hydrogen Truck to Enter Real-World Freight Trials With Disfrimur in Catalonia — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>
