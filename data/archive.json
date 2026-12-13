@@ -1,6 +1,28 @@
 {
- "count": 4059,
+ "count": 4060,
  "items": [
+  {
+   "authors": [
+    "Nicolae Tiberiu CIOBANU",
+    "Adriana-Gabriela Șchiopu",
+    "Daniela Diaconu",
+    "M C Ducu",
+    "Mihai Oproescu",
+    "Denis Aurelian Negrea"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-15T00:00:00+00:00",
+   "excerpt": "Romanian Journal of Physics",
+   "first_seen": "2026-10-22T21:29:35+00:00",
+   "id": "8854516efeeaef42",
+   "lang": "en",
+   "link": "https://doi.org/10.59277/romjphys.2026.71.620",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Influence of Sintered Parameters and Composition of Zrx-Er1-x (x=0.25;0.50;0.75) Alloy on Microstructural Evolution"
+  },
   {
    "authors": [
     "Adarsha Mandal",
@@ -127,6 +149,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Doosan Fuel Cell Plans New Hydrogen Power Plant in South Korea's Yangju Hydrogen City"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-11T16:53:02+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-13T05:55:15+00:00",
+   "id": "bb6555c943b8797f",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/10/electric/mps-call-for-action-on-electric-vehicles-to-overcome-driveway-divide",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "MPs Call for Action on Electric Vehicles to Overcome 'Driveway Divide'"
   },
   {
    "authors": [],
@@ -32018,28 +32055,6 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Role of Rock Mechanics and Rock Engineering in Energy Transition: A Perspective from ARMA 2025"
-  },
-  {
-   "authors": [
-    "N.T. CIOBANU",
-    "A.G. A.G. ȘCHIOPU",
-    "D. DIACONU",
-    "M.C. DUCU",
-    "M. OPROESCU",
-    "D.A. NEGREA"
-   ],
-   "category": "ricerca",
-   "date": "2026-10-22T00:00:00+00:00",
-   "excerpt": "Romanian Journal of Physics",
-   "first_seen": "2026-10-22T21:29:35+00:00",
-   "id": "8854516efeeaef42",
-   "lang": "en",
-   "link": "https://doi.org/10.59277/romjphys.2026.71.620",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Influence of Sintered Parameters and Composition of Zrx-Er1-x (x=0.25;0.50;0.75) Alloy on Microstructural Evolution"
   },
   {
    "authors": [
@@ -72006,6 +72021,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-12T14:41:11+00:00",
+ "updated": "2026-12-13T05:55:15+00:00",
  "version": 2
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T14:41:11+00:00",
+ "checked": "2026-12-13T05:55:15+00:00",
  "productive": 10,
  "total": 16,
  "sources": [
@@ -104,8 +104,8 @@
    "name": "OpenAlex",
    "ok": true,
    "error": null,
-   "count": 4,
-   "newest": "2026-12-14T00:00:00+00:00"
+   "count": 5,
+   "newest": "2026-12-15T00:00:00+00:00"
   },
   {
    "slug": "power",

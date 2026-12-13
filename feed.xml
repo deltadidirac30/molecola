@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:40:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:54:58 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Influence of Sintered Parameters and Composition of Zrx-Er1-x (x=0.25;0.50;0.75) Alloy on Microstructural Evolution</title>
+      <link>https://doi.org/10.59277/romjphys.2026.71.620</link>
+      <guid isPermaLink="false">molecola-8854516efeeaef42</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Romanian Journal of Physics — OpenAlex</description>
+    </item>
     <item>
       <title>Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks</title>
       <link>https://doi.org/10.1021/acs.joc.6c02222</link>
@@ -71,6 +79,14 @@
       <pubDate>Fri, 11 Dec 2026 16:54:44 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Doosan Fuel Cell Plans New Hydrogen Power Plant in South Korea's Yangju Hydrogen City — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>MPs Call for Action on Electric Vehicles to Overcome 'Driveway Divide'</title>
+      <link>https://fuelcellsworks.com/2026/12/10/electric/mps-call-for-action-on-electric-vehicles-to-overcome-driveway-divide</link>
+      <guid isPermaLink="false">molecola-bb6555c943b8797f</guid>
+      <pubDate>Fri, 11 Dec 2026 16:53:02 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>MPs Call for Action on Electric Vehicles to Overcome 'Driveway Divide' — Fuel Cells Works</description>
     </item>
     <item>
       <title>India's NTPC Seeks Suppliers of Hydrogen Fuel Cells and Ammonia-Fired Engines for Stationary Power</title>
@@ -401,14 +417,6 @@
       <description>Catalysts — OpenAlex</description>
     </item>
     <item>
-      <title>Amine-amide synergy in a low-concentration molecular additive for coupled polyiodide shuttle suppression and Zn interface stabilization in aqueous Zn-I2 batteries</title>
-      <link>https://doi.org/10.1016/j.jpowsour.2026.242211</link>
-      <guid isPermaLink="false">molecola-cf8609afad7cf8e8</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Journal of Power Sources — OpenAlex</description>
-    </item>
-    <item>
       <title>H2Giga: Fraunhofer ISE Brings PEM Electrolyzers to Series Production Readiness</title>
       <link>https://fuelcellsworks.com/2026/12/09/electrolyzer/h2giga-fraunhofer-ise-brings-pem-electrolyzers-to-series-production-readiness</link>
       <guid isPermaLink="false">molecola-a41066d5eb7a6523</guid>
@@ -439,14 +447,6 @@
       <pubDate>Wed, 09 Dec 2026 17:33:15 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>EVARM's 44-Tonne Hydrogen Truck to Enter Real-World Freight Trials With Disfrimur in Catalonia — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Bosch and Monta Partner to Let Electric Truck Fleets Reserve Charging and Secure Parking in One Booking</title>
-      <link>https://fuelcellsworks.com/2026/12/08/electric/bosch-and-monta-partner-to-let-electric-truck-fleets-reserve-charging-and-secure-parking-in-one-booking</link>
-      <guid isPermaLink="false">molecola-df4b8365449d4158</guid>
-      <pubDate>Wed, 09 Dec 2026 17:24:15 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Bosch and Monta Partner to Let Electric Truck Fleets Reserve Charging and Secure Parking in One Booking — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>
