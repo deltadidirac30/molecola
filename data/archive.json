@@ -1,5 +1,5 @@
 {
- "count": 4071,
+ "count": 4078,
  "items": [
   {
    "authors": [
@@ -41,6 +41,21 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Power sector decarbonization pathways for environmental sustainability in Indonesia: integrating renewable energy, green hydrogen and carbon pricing toward net-zero 2060"
+  },
+  {
+   "authors": [],
+   "category": "politica",
+   "date": "2026-12-14T12:09:40+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "1da05f0f54a6799e",
+   "lang": "en",
+   "link": "https://hydrogeneurope.eu/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Europe",
+   "source_slug": "hydrogen-europe",
+   "title": "thyssenkrupp nucera to supply 150 MW of scalum® modules for Tarragona electrolyzer co-owned by Repsol and Enagás Renovable"
   },
   {
    "authors": [
@@ -85,6 +100,88 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-13T20:03:04+00:00",
+   "excerpt": "Daimler Truck says Mercedes-Benz Trucks has completed GenH2 customer trials, with the hydrogen fuel cell trucks covering more than 750,000 kilometres across German logistics routes. The company now plans a 100-truck…",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "c6f6c15d17fac85a",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-daimler-truck-ends-genh2-customer-trials-and-sets-up-nex/8577282/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen fuel cell news: Daimler Truck ends GenH2 customer trials and sets up NextGenH2 small series"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-13T07:03:35+00:00",
+   "excerpt": "Uruguay’s Industry Minister Fernanda Cardona said the government is close to an agreement with HIF Global on the planned Paysandú green hydrogen and e-fuels project, but the sources reviewed do not confirm that a deal…",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "e5a4952af550aa2b",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/uruguay-s-hydrogen-production-talks-with-hif-global-move-closer-but-a-deal-is-st/8577277/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Uruguay’s hydrogen production talks with HIF Global move closer, but a deal is still not confirmed"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-13T07:02:48+00:00",
+   "excerpt": "GE Aerospace and Avio Aero completed a ground test at DLR’s Lampoldshausen site in which a hydrogen combustor was successfully reignited under simulated high-altitude conditions. The work was part of the EU-backed…",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "5d6026a6054e549d",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-ge-aerospace-and-avio-aero-complete-simulated-altitude-combustor-r/8577276/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: GE Aerospace and Avio Aero complete simulated-altitude combustor relight test in Germany"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-13T07:02:33+00:00",
+   "excerpt": "Ivace+i has announced €40 million for the Valencian Community’s eleven technology institutes, with hydrogen, AI, recycling and industrial decarbonization among the stated research lines.",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "f6ab3a4e91222740",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/ivace-i-commits-40-million-to-valencian-technology-institutes-with-hydrogen-and-/8577275/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Ivace+i commits €40 million to Valencian technology institutes, with hydrogen and digital industry among the priorities"
+  },
+  {
+   "authors": [
+    "Jiukang Zhu",
+    "Xinwei Li",
+    "Tao Gan",
+    "Hao Zhang",
+    "Zhengping Fu",
+    "Yalin Lu"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-13T00:00:00+00:00",
+   "excerpt": "CCS Chemistry",
+   "first_seen": "2026-11-24T02:08:16+00:00",
+   "id": "425e45beb02588fb",
+   "lang": "en",
+   "link": "https://doi.org/10.31635/ccschem.026.202608654",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Boosting Green Hydrogen Cycling with Atomic Raft Catalyst Featuring Strong Metal-Support Interaction"
   },
   {
    "authors": [],
@@ -465,6 +562,28 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Lhyfe Closes €21M Deal with German Industrial Gases Group to Invest in Four Green Hydrogen Plants"
+  },
+  {
+   "authors": [
+    "Giebel Gregor",
+    "Drax Caroline",
+    "M{ö}hrlen Corinna",
+    "Frank Helmut",
+    "Georges Kariniotakis",
+    "Browell Jethro"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-11T12:55:47+00:00",
+   "excerpt": "This paper reports the findings of a workshop on AI in the Energy System held in April 2026 in Paris and organised jointly by IEA Wind Tasks 51 and 25/63. Electric grid systems aiming to operate with high penetrations…",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "f9d517d5ea4092f1",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.18456v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63"
   },
   {
    "authors": [],
@@ -11216,28 +11335,6 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Evaluating and optimizing stainless steel anodes in alkaline water electrolysis"
-  },
-  {
-   "authors": [
-    "Jiukang Zhu",
-    "Xinwei Li",
-    "Tao Gan",
-    "Hao Zhang",
-    "Zhengping Fu",
-    "Yalin Lu"
-   ],
-   "category": "ricerca",
-   "date": "2026-11-22T00:00:00+00:00",
-   "excerpt": "CCS Chemistry",
-   "first_seen": "2026-11-24T02:08:16+00:00",
-   "id": "425e45beb02588fb",
-   "lang": "en",
-   "link": "https://doi.org/10.31635/ccschem.026.202608654",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Boosting Green Hydrogen Cycling with Atomic Raft Catalyst Featuring Strong Metal-Support Interaction"
   },
   {
    "authors": [
@@ -51878,6 +51975,24 @@
   },
   {
    "authors": [
+    "Linzhe Zhang",
+    "Changming Xu"
+   ],
+   "category": "ricerca",
+   "date": "2026-09-22T01:58:38+00:00",
+   "excerpt": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has…",
+   "first_seen": "2026-12-14T13:53:39+00:00",
+   "id": "505ee81d98aeb6f1",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.17425v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports"
+  },
+  {
+   "authors": [
     "Tongtao Wang",
     "Tao He",
     "Jiqin Liu",
@@ -72202,6 +72317,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-13T21:20:37+00:00",
+ "updated": "2026-12-14T13:53:39+00:00",
  "version": 2
 }
