@@ -1,16 +1,8 @@
 {
- "checked": "2026-12-15T02:13:09+00:00",
+ "checked": "2026-12-15T11:57:51+00:00",
  "productive": 9,
  "total": 16,
  "sources": [
-  {
-   "slug": "canale-energia",
-   "name": "Canale Energia",
-   "ok": true,
-   "error": null,
-   "count": 0,
-   "newest": null
-  },
   {
    "slug": "ec-presscorner",
    "name": "Commissione europea",
@@ -44,6 +36,14 @@
    "newest": null
   },
   {
+   "slug": "openalex",
+   "name": "OpenAlex",
+   "ok": true,
+   "error": null,
+   "count": 0,
+   "newest": null
+  },
+  {
    "slug": "qualenergia",
    "name": "QualEnergia",
    "ok": true,
@@ -65,7 +65,15 @@
    "ok": true,
    "error": null,
    "count": 40,
-   "newest": "2026-12-11"
+   "newest": "2026-12-14T18:05:21+00:00"
+  },
+  {
+   "slug": "canale-energia",
+   "name": "Canale Energia",
+   "ok": true,
+   "error": null,
+   "count": 1,
+   "newest": "2026-12-15T10:56:14+00:00"
   },
   {
    "slug": "fchea",
@@ -73,7 +81,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07"
+   "newest": "2026-12-07T16:57:39+00:00"
   },
   {
    "slug": "fuel-cells-works",
@@ -81,7 +89,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-14"
+   "newest": "2026-12-14T17:48:09+00:00"
   },
   {
    "slug": "h2it",
@@ -89,7 +97,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-11-03"
+   "newest": "2026-11-03T15:44:50+00:00"
   },
   {
    "slug": "hydrogen-europe",
@@ -97,7 +105,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-14"
+   "newest": "2026-12-14T12:09:40+00:00"
   },
   {
    "slug": "hydrogen-fuel-news",
@@ -105,15 +113,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-13"
-  },
-  {
-   "slug": "openalex",
-   "name": "OpenAlex",
-   "ok": true,
-   "error": null,
-   "count": 5,
-   "newest": "2026-12-15"
+   "newest": "2026-12-13T20:03:04+00:00"
   },
   {
    "slug": "power",
@@ -121,7 +121,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-04"
+   "newest": "2026-12-04T16:55:43+00:00"
   },
   {
    "slug": "pv-magazine",
@@ -129,7 +129,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-12"
+   "newest": "2026-12-12T10:00:00+00:00"
   }
  ]
 }
