@@ -6,8 +6,48 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:52:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:02:27 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Brazil’s ANP Tightens hydrogen production rules with new registration and authorization guidance</title>
+      <link>https://www.hydrogenfuelnews.com/brazil-s-anp-tightens-hydrogen-production-rules-with-new-registration-and-author/8577308/</link>
+      <guid isPermaLink="false">molecola-09274e76128b03a4</guid>
+      <pubDate>Wed, 16 Dec 2026 10:04:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Brazil’s ANP updated its low-emission hydrogen manual, clarifying which projects need authorization, which must register, and which existing plants have until 13 August 2028 to file. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar</title>
+      <link>https://www.pv-magazine.com/2026/12/16/modular-20-kw-electrolyzer-integrates-hydrogen-compression-up-to-200-bar/</link>
+      <guid isPermaLink="false">molecola-21a50ad6b0071766</guid>
+      <pubDate>Wed, 16 Dec 2026 07:33:07 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
+      <description>Spain’s Hydros Power and Latvia’s ProtiumTech are developing a modular hydrogen production and compression system for industrial applications. A six-month pilot will assess energy consumption, pressure and flow… — PV Magazine</description>
+    </item>
+    <item>
+      <title>Hydrogen news from Latin America: OLACDE says storage and grid readiness remain key gaps</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-latin-america-olacde-says-storage-and-grid-readiness-remain-k/8577303/</link>
+      <guid isPermaLink="false">molecola-63dca624500b508d</guid>
+      <pubDate>Tue, 15 Dec 2026 21:02:46 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>OLACDE’s 2026 Energy Barometer suggests that Latin America and the Caribbean’s hydrogen future will depend heavily on stronger grids, more storage, and clearer regulation. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Moeve’s Onuba project advances green hydrogen production in Huelva</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-moeve-s-onuba-project-advances-green-hydrogen-production-in-huelva/8577301/</link>
+      <guid isPermaLink="false">molecola-45bd2d27ef5a490f</guid>
+      <pubDate>Tue, 15 Dec 2026 21:02:36 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Moeve is building Onuba in Palos de la Frontera as the first phase of the Andalusian Green Hydrogen Valley, with 300 MW of initial electrolysis capacity, an optional 105 MW expansion, and an estimated 45,000 tonnes of… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: NUS reports durable ammonia cracking with Pt/Fe-NC catalyst</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-nus-reports-durable-ammonia-cracking-with-pt-fe-nc-catalyst/8577300/</link>
+      <guid isPermaLink="false">molecola-eb3d26de0e599b4f</guid>
+      <pubDate>Tue, 15 Dec 2026 21:02:32 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>NUS researchers led by Wei Chen reported a Pt/Fe-NC catalyst and regeneration protocol for ammonia-to-hydrogen electrochemistry, with laboratory operation lasting more than 2,000 hours at 10 mA cm−2 and 500 hours at… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>Powerdot Secures €457.5M for European EV Charging Expansion</title>
       <link>https://fuelcellsworks.com/2026/12/15/electric/powerdot-secures-457-5m-for-european-ev-charging-expansion</link>
@@ -185,6 +225,38 @@
       <description>Management of Environmental Quality An International Journal — OpenAlex</description>
     </item>
     <item>
+      <title>Hydrogen fuel cells and Houston plans: EH Energy’s reported $45 million control deal reshapes its data center push</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cells-and-houston-plans-eh-energy-s-reported-45-million-control-de/8577295/</link>
+      <guid isPermaLink="false">molecola-6a2296374e016bd1</guid>
+      <pubDate>Mon, 14 Dec 2026 20:03:20 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>EH Energy, the Swiss fuel-cell company formerly known as EH Group, has reportedly raised nearly USD 45 million in a majority-stake deal led by Smart Society Capital and a U.S.-Swiss investor consortium. The company… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: CNTY’s Liaoyuan green methanol plant starts first batch with CRI technology</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-cnty-s-liaoyuan-green-methanol-plant-starts-first-batch-with-cri-t/8577294/</link>
+      <guid isPermaLink="false">molecola-9eea9df55f7dea04</guid>
+      <pubDate>Mon, 14 Dec 2026 20:02:41 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>CNTY’s Liaoyuan e-methanol plant in Jilin Province has produced its first batch, according to Carbon Recycling International and reporting that cites local-government information. CRI says the plant uses wind-powered… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Germany’s Bundestag backs hydrogen infrastructure rules and simpler municipal heat planning</title>
+      <link>https://www.hydrogenfuelnews.com/germany-s-bundestag-backs-hydrogen-infrastructure-rules-and-simpler-municipal-he/8577293/</link>
+      <guid isPermaLink="false">molecola-1d12ef26d756edd3</guid>
+      <pubDate>Mon, 14 Dec 2026 20:02:36 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Germany’s Bundestag passed two energy-law amendments: a simplified heat-planning option for smaller municipalities and an EnWG reform that implements the EU gas and hydrogen market package. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Meticulous Research forecasts refinery hydrogen supply market at USD 66.5 billion by 2036</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-meticulous-research-forecasts-refinery-hydrogen-supply-market-at-u/8577292/</link>
+      <guid isPermaLink="false">molecola-ae498bfbc47db92f</guid>
+      <pubDate>Mon, 14 Dec 2026 20:02:26 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Meticulous Research forecasts that the global refinery hydrogen supply market will rise from an estimated USD 47.60 billion in 2026 to USD 66.50 billion by 2036, according to a report distributed by… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>The Autonomous Research Compiler for Physics-Verified Device Design</title>
       <link>https://arxiv.org/abs/2612.08604v2</link>
       <guid isPermaLink="false">molecola-33d7013f2829039a</guid>
@@ -353,6 +425,14 @@
       <description>thyssenkrupp nucera to supply 150 MW of scalum® modules for Tarragona electrolyzer co-owned by Repsol and Enagás Renovable — Hydrogen Europe</description>
     </item>
     <item>
+      <title>Hydrogen news from Freiburg: Fraunhofer ISE advances PEM electrolyzer stacks for green hydrogen production</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-freiburg-fraunhofer-ise-advances-pem-electrolyzer-stacks-for-/8577287/</link>
+      <guid isPermaLink="false">molecola-b6ddb2ea3714c2da</guid>
+      <pubDate>Mon, 14 Dec 2026 08:03:13 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Fraunhofer ISE says its H2Giga-related work is advancing PEM electrolyzer stacks toward series production with better testing, durability concepts, and a sputtered platinum coating that cut precious-metal content in… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks</title>
       <link>https://doi.org/10.1021/acs.joc.6c02222</link>
       <guid isPermaLink="false">molecola-77d4bd6e8e6bed53</guid>
@@ -367,86 +447,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>ACS Applied Materials &amp; Interfaces — OpenAlex</description>
-    </item>
-    <item>
-      <title>Hydrogen fuel cell news: Daimler Truck ends GenH2 customer trials and sets up NextGenH2 small series</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-daimler-truck-ends-genh2-customer-trials-and-sets-up-nex/8577282/</link>
-      <guid isPermaLink="false">molecola-c6f6c15d17fac85a</guid>
-      <pubDate>Sun, 13 Dec 2026 20:03:04 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Daimler Truck says Mercedes-Benz Trucks has completed GenH2 customer trials, with the hydrogen fuel cell trucks covering more than 750,000 kilometres across German logistics routes. The company now plans a 100-truck… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Uruguay’s hydrogen production talks with HIF Global move closer, but a deal is still not confirmed</title>
-      <link>https://www.hydrogenfuelnews.com/uruguay-s-hydrogen-production-talks-with-hif-global-move-closer-but-a-deal-is-st/8577277/</link>
-      <guid isPermaLink="false">molecola-e5a4952af550aa2b</guid>
-      <pubDate>Sun, 13 Dec 2026 07:03:35 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Uruguay’s Industry Minister Fernanda Cardona said the government is close to an agreement with HIF Global on the planned Paysandú green hydrogen and e-fuels project, but the sources reviewed do not confirm that a deal… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Hydrogen news: GE Aerospace and Avio Aero complete simulated-altitude combustor relight test in Germany</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-news-ge-aerospace-and-avio-aero-complete-simulated-altitude-combustor-r/8577276/</link>
-      <guid isPermaLink="false">molecola-5d6026a6054e549d</guid>
-      <pubDate>Sun, 13 Dec 2026 07:02:48 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>GE Aerospace and Avio Aero completed a ground test at DLR’s Lampoldshausen site in which a hydrogen combustor was successfully reignited under simulated high-altitude conditions. The work was part of the EU-backed… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Ivace+i commits €40 million to Valencian technology institutes, with hydrogen and digital industry among the priorities</title>
-      <link>https://www.hydrogenfuelnews.com/ivace-i-commits-40-million-to-valencian-technology-institutes-with-hydrogen-and-/8577275/</link>
-      <guid isPermaLink="false">molecola-f6ab3a4e91222740</guid>
-      <pubDate>Sun, 13 Dec 2026 07:02:33 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Ivace+i has announced €40 million for the Valencian Community’s eleven technology institutes, with hydrogen, AI, recycling and industrial decarbonization among the stated research lines. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>H2Haul hydrogen fuel cell trucks log 422,549 km, but the commercial case is still open</title>
-      <link>https://www.hydrogenfuelnews.com/h2haul-hydrogen-fuel-cell-trucks-log-422-549-km-but-the-commercial-case-is-still/8577274/</link>
-      <guid isPermaLink="false">molecola-25e72163c5cbee4f</guid>
-      <pubDate>Sat, 12 Dec 2026 18:03:27 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>H2Haul closed its EU-backed hydrogen truck demonstration with 16 trucks deployed, 14 in logistics work, and more than 422,549 km covered, but the public record still doesn’t prove commercial viability at fleet scale. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain</title>
-      <link>https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/</link>
-      <guid isPermaLink="false">molecola-5493cd734fcccefe</guid>
-      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
-      <description>According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. — PV Magazine</description>
-    </item>
-    <item>
-      <title>ABUAD Hydrogen Summit puts green hydrogen research and skills training in focus</title>
-      <link>https://www.hydrogenfuelnews.com/abuad-hydrogen-summit-puts-green-hydrogen-research-and-skills-training-in-focus/8577273/</link>
-      <guid isPermaLink="false">molecola-15743719b155f5b1</guid>
-      <pubDate>Sat, 12 Dec 2026 06:04:22 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>ABUAD’s second International Hydrogen Summit highlighted green hydrogen research, skills development, and university-industry cooperation in Nigeria, but did not announce a new commercial project or production target. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>South Africa and Japan deepen hydrogen news ties through SATREPS green ammonia research</title>
-      <link>https://www.hydrogenfuelnews.com/south-africa-and-japan-deepen-hydrogen-news-ties-through-satreps-green-ammonia-r/8577272/</link>
-      <guid isPermaLink="false">molecola-eb23ccd5dfe66c12</guid>
-      <pubDate>Sat, 12 Dec 2026 06:02:55 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>South Africa and Japan reaffirmed hydrogen and ammonia cooperation in Pretoria, but the clearest milestone is still research: the SATREPS Green Ammonia Synthesis Project at North-West University. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Hydrogen Fuel Cell News: Bloom Energy’s Q3 Surge Highlights On-Site Power Opportunity</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-q3-surge-highlights-on-site-power-opportu/8577270/</link>
-      <guid isPermaLink="false">molecola-919af38e5e26cb48</guid>
-      <pubDate>Sat, 12 Dec 2026 06:02:31 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Bloom Energy’s latest SEC filing shows strong quarterly growth, while GE Vernova’s backlog points to tight power-equipment demand. The result is more attention on Bloom’s solid-oxide fuel-cell systems, which can… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module</title>
-      <link>https://fuelcellsworks.com/2026/12/11/clean-energy/amogy-earns-korea-gas-safety-corporation-certification-for-ammonia-cracking-module</link>
-      <guid isPermaLink="false">molecola-a1f1f635edd2095a</guid>
-      <pubDate>Fri, 11 Dec 2026 17:46:27 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>
