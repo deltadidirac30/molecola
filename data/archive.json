@@ -1,5 +1,5 @@
 {
- "count": 4149,
+ "count": 4150,
  "items": [
   {
    "authors": [],
@@ -105,6 +105,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "BMW Group Tests Fuel-Cell and Combustion-Powered Hydrogen Trucks"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-16T16:23:33+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-17T05:40:18+00:00",
+   "id": "6112df07f9076381",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/15/battery/dutch-shipbuilder-groeneveldt-marine-construction-launches-three-electric-powered-workboats",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Dutch Shipbuilder Groeneveldt Marine Construction Launches Three Electric-Powered Workboats"
   },
   {
    "authors": [],
@@ -73426,6 +73441,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-16T23:57:33+00:00",
+ "updated": "2026-12-17T05:40:18+00:00",
  "version": 2
 }

@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:57:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:40:02 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada</title>
@@ -63,6 +63,14 @@
       <pubDate>Wed, 16 Dec 2026 16:37:38 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>BMW Group Tests Fuel-Cell and Combustion-Powered Hydrogen Trucks — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Dutch Shipbuilder Groeneveldt Marine Construction Launches Three Electric-Powered Workboats</title>
+      <link>https://fuelcellsworks.com/2026/12/15/battery/dutch-shipbuilder-groeneveldt-marine-construction-launches-three-electric-powered-workboats</link>
+      <guid isPermaLink="false">molecola-6112df07f9076381</guid>
+      <pubDate>Wed, 16 Dec 2026 16:23:33 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Dutch Shipbuilder Groeneveldt Marine Construction Launches Three Electric-Powered Workboats — Fuel Cells Works</description>
     </item>
     <item>
       <title>Hyundai Steel Selects Danieli for Hydrogen-Based Steelmaking Pilot Ahead of $5.8Bn US Plant</title>
@@ -391,14 +399,6 @@
       <pubDate>Mon, 14 Dec 2026 20:02:36 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>Germany’s Bundestag passed two energy-law amendments: a simplified heat-planning option for smaller municipalities and an EnWG reform that implements the EU gas and hydrogen market package. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Meticulous Research forecasts refinery hydrogen supply market at USD 66.5 billion by 2036</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-news-meticulous-research-forecasts-refinery-hydrogen-supply-market-at-u/8577292/</link>
-      <guid isPermaLink="false">molecola-ae498bfbc47db92f</guid>
-      <pubDate>Mon, 14 Dec 2026 20:02:26 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Meticulous Research forecasts that the global refinery hydrogen supply market will rise from an estimated USD 47.60 billion in 2026 to USD 66.50 billion by 2036, according to a report distributed by… — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>The Autonomous Research Compiler for Physics-Verified Device Design</title>
