@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:40:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:51:12 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Aiuti di Stato, eliminato il massimale per le energie rinnovabili</title>
+      <link>https://www.qualenergia.it/pro/articoli-pro/aiuti-stato-eliminato-massimale-energie-rinnovabili/</link>
+      <guid isPermaLink="false">molecola-7a8cced1048f3325</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:42 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">QualEnergia</source>
+      <description>Più flessibilità per elargire aiuti alle fonti rinnovabili con l’eliminazione del massimale dei 300 milioni di euro annui, ammessi anche i sostegni per l’idrogeno low-carbon a determinate condizioni e per le… — QualEnergia</description>
+    </item>
     <item>
       <title>British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada</title>
       <link>https://fuelcellsworks.com/2026/12/16/green-hydrogen/british-innovator-snowfox-discovery-secures-first-of-a-kind-licence-to-locate-naturally-occurring-hydrogen-in-canada</link>
@@ -391,14 +399,6 @@
       <pubDate>Mon, 14 Dec 2026 20:02:41 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>CNTY’s Liaoyuan e-methanol plant in Jilin Province has produced its first batch, according to Carbon Recycling International and reporting that cites local-government information. CRI says the plant uses wind-powered… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Germany’s Bundestag backs hydrogen infrastructure rules and simpler municipal heat planning</title>
-      <link>https://www.hydrogenfuelnews.com/germany-s-bundestag-backs-hydrogen-infrastructure-rules-and-simpler-municipal-he/8577293/</link>
-      <guid isPermaLink="false">molecola-1d12ef26d756edd3</guid>
-      <pubDate>Mon, 14 Dec 2026 20:02:36 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Germany’s Bundestag passed two energy-law amendments: a simplified heat-planning option for smaller municipalities and an EnWG reform that implements the EU gas and hydrogen market package. — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>The Autonomous Research Compiler for Physics-Verified Device Design</title>

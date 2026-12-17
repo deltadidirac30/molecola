@@ -1,6 +1,21 @@
 {
- "count": 4150,
+ "count": 4151,
  "items": [
+  {
+   "authors": [],
+   "category": "politica",
+   "date": "2026-12-17T08:00:42+00:00",
+   "excerpt": "Più flessibilità per elargire aiuti alle fonti rinnovabili con l’eliminazione del massimale dei 300 milioni di euro annui, ammessi anche i sostegni per l’idrogeno low-carbon a determinate condizioni e per le…",
+   "first_seen": "2026-12-17T12:51:31+00:00",
+   "id": "7a8cced1048f3325",
+   "lang": "it",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/aiuti-stato-eliminato-massimale-energie-rinnovabili/",
+   "manual": null,
+   "paywall": false,
+   "source": "QualEnergia",
+   "source_slug": "qualenergia",
+   "title": "Aiuti di Stato, eliminato il massimale per le energie rinnovabili"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -73441,6 +73456,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-17T05:40:18+00:00",
+ "updated": "2026-12-17T12:51:31+00:00",
  "version": 2
 }
