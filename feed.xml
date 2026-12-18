@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:25:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:39:23 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan</title>
+      <link>https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/</link>
+      <guid isPermaLink="false">molecola-4970f7f3b4d6c508</guid>
+      <pubDate>Fri, 18 Dec 2026 12:51:18 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
+      <description>In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy… — PV Magazine</description>
+    </item>
     <item>
       <title>Lhyfe and Messer seal hydrogen off-take and investment deal across four green hydrogen sites</title>
       <link>https://www.hydrogenfuelnews.com/lhyfe-and-messer-seal-hydrogen-off-take-and-investment-deal-across-four-green-hy/8577324/</link>
@@ -359,14 +367,6 @@
       <pubDate>Wed, 16 Dec 2026 10:04:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>Brazil’s ANP updated its low-emission hydrogen manual, clarifying which projects need authorization, which must register, and which existing plants have until 13 August 2028 to file. — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar</title>
-      <link>https://www.pv-magazine.com/2026/12/16/modular-20-kw-electrolyzer-integrates-hydrogen-compression-up-to-200-bar/</link>
-      <guid isPermaLink="false">molecola-21a50ad6b0071766</guid>
-      <pubDate>Wed, 16 Dec 2026 07:33:07 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
-      <description>Spain’s Hydros Power and Latvia’s ProtiumTech are developing a modular hydrogen production and compression system for industrial applications. A six-month pilot will assess energy consumption, pressure and flow… — PV Magazine</description>
     </item>
     <item>
       <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>

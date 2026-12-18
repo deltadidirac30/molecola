@@ -1,6 +1,21 @@
 {
- "count": 4174,
+ "count": 4175,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T12:51:18+00:00",
+   "excerpt": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy…",
+   "first_seen": "2026-12-18T17:39:41+00:00",
+   "id": "4970f7f3b4d6c508",
+   "lang": "en",
+   "link": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
+   "manual": null,
+   "paywall": false,
+   "source": "PV Magazine",
+   "source_slug": "pv-magazine",
+   "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -73801,6 +73816,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-18T09:25:40+00:00",
+ "updated": "2026-12-18T17:39:41+00:00",
  "version": 2
 }
