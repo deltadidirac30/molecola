@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:39:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:52:27 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore</title>
+      <link>https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/</link>
+      <guid isPermaLink="false">molecola-353cf0c54c5fd46c</guid>
+      <pubDate>Fri, 18 Dec 2026 21:38:12 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">POWER</source>
+      <description>Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That’s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is… — POWER</description>
+    </item>
     <item>
       <title>The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan</title>
       <link>https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/</link>
@@ -359,14 +367,6 @@
       <pubDate>Wed, 16 Dec 2026 13:26:12 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Thyssenkrupp Nucera Orders Rise 61% to €559M [About US$600m] as Hydrogen Losses Deepen — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Brazil’s ANP Tightens hydrogen production rules with new registration and authorization guidance</title>
-      <link>https://www.hydrogenfuelnews.com/brazil-s-anp-tightens-hydrogen-production-rules-with-new-registration-and-author/8577308/</link>
-      <guid isPermaLink="false">molecola-09274e76128b03a4</guid>
-      <pubDate>Wed, 16 Dec 2026 10:04:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>Brazil’s ANP updated its low-emission hydrogen manual, clarifying which projects need authorization, which must register, and which existing plants have until 13 August 2028 to file. — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>

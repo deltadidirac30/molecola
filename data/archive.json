@@ -1,6 +1,21 @@
 {
- "count": 4175,
+ "count": 4176,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T21:38:12+00:00",
+   "excerpt": "Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That’s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is…",
+   "first_seen": "2026-12-18T21:53:07+00:00",
+   "id": "353cf0c54c5fd46c",
+   "lang": "en",
+   "link": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
+   "manual": null,
+   "paywall": false,
+   "source": "POWER",
+   "source_slug": "power",
+   "title": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -73816,6 +73831,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-18T17:39:41+00:00",
+ "updated": "2026-12-18T21:53:07+00:00",
  "version": 2
 }
