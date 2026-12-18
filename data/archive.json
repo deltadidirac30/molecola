@@ -1,6 +1,66 @@
 {
- "count": 4169,
+ "count": 4174,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T01:04:18+00:00",
+   "excerpt": "Lhyfe and Messer have completed a renewable hydrogen partnership that combines a €21 million minority investment with a ten-year supply agreement across four production sites in France and Germany. Messer is taking a…",
+   "first_seen": "2026-12-18T09:25:40+00:00",
+   "id": "4a36e2c737ae743c",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/lhyfe-and-messer-seal-hydrogen-off-take-and-investment-deal-across-four-green-hy/8577324/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Lhyfe and Messer seal hydrogen off-take and investment deal across four green hydrogen sites"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T01:03:55+00:00",
+   "excerpt": "Enagás has brought two proposed hydrogen pipeline segments linked to Tarragona into formal public-information and environmental review, with published route lengths of 75.449 km and 62.095 km and combined estimated…",
+   "first_seen": "2026-12-18T09:25:40+00:00",
+   "id": "3fe43e4149f85925",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/enag-s-advances-hydrogen-infrastructure-review-for-tarragona-pipeline-links/8577323/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Enagás advances hydrogen infrastructure review for Tarragona pipeline links"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T01:03:10+00:00",
+   "excerpt": "Evonik says renewable hydrogen is now available to companies at Marl Chemical Park after SYNEQT and Oxeno connected new hydrogen infrastructure to the site’s existing supply system. The hydrogen comes from RWE’s…",
+   "first_seen": "2026-12-18T09:25:40+00:00",
+   "id": "5082c4ff37ef6e7b",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/green-hydrogen-becomes-available-at-marl-chemical-park-through-new-hydrogen-infr/8577322/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Green hydrogen becomes available at Marl Chemical Park through new hydrogen infrastructure"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T01:03:07+00:00",
+   "excerpt": "Hydrogen rail is moving beyond the concept stage, but not all projects are at the same level of maturity. Stadler’s FLIRT H₂ is in regular service with SBCTA in California, Talgo’s VITTAL-ONE is still in dynamic…",
+   "first_seen": "2026-12-18T09:25:40+00:00",
+   "id": "a78ea3e117031f3a",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-trains-gain-ground-as-stadler-talgo-and-caf-test-different-re/8577321/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen Fuel Cell Trains Gain Ground as Stadler, Talgo and CAF Test Different Regional Rail Models"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -270,6 +330,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Lhyfe Raises €15M as Virya Energy Takes 5.4% Stake"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-17T12:02:56+00:00",
+   "excerpt": "The European Commission has opened the fourth European Hydrogen Bank auction, the Innovation Fund 2026 Hydrogen Auction (IF26), according to official materials from the Commission and CINEA. The EU-wide call makes €500…",
+   "first_seen": "2026-12-18T09:25:40+00:00",
+   "id": "d5c4744b1a27fcaf",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-european-commission-opens-if26-auction-for-green-hydrogen-producti/8577315/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen News: European Commission Opens IF26 Auction for Green Hydrogen Production"
   },
   {
    "authors": [],
@@ -73726,6 +73801,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-18T00:26:39+00:00",
+ "updated": "2026-12-18T09:25:40+00:00",
  "version": 2
 }
