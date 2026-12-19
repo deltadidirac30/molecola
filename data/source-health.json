@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T16:56:04+00:00",
+ "checked": "2026-12-19T21:10:32+00:00",
  "productive": 8,
  "total": 16,
  "sources": [
@@ -46,8 +46,8 @@
   {
    "slug": "openalex",
    "name": "OpenAlex",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "error": null,
    "count": 0,
    "newest": null
   },
