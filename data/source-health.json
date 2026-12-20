@@ -1,16 +1,8 @@
 {
- "checked": "2026-12-20T04:47:50+00:00",
- "productive": 7,
+ "checked": "2026-12-20T11:59:25+00:00",
+ "productive": 8,
  "total": 16,
  "sources": [
-  {
-   "slug": "arxiv",
-   "name": "arXiv",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Unknown Error",
-   "count": 0,
-   "newest": null
-  },
   {
    "slug": "canale-energia",
    "name": "Canale Energia",
@@ -74,6 +66,14 @@
    "error": null,
    "count": 0,
    "newest": null
+  },
+  {
+   "slug": "arxiv",
+   "name": "arXiv",
+   "ok": true,
+   "error": null,
+   "count": 40,
+   "newest": "2026-12-15T09:20:29+00:00"
   },
   {
    "slug": "fchea",
