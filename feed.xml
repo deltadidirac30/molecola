@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:10:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:47:35 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore</title>
@@ -15,6 +15,22 @@
       <pubDate>Fri, 18 Dec 2026 21:38:12 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">POWER</source>
       <description>Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That’s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is… — POWER</description>
+    </item>
+    <item>
+      <title>Parkopedia by Arrive Offers Access to European Tesla Superchargers with In-Car Payment Functionality</title>
+      <link>https://fuelcellsworks.com/2026/12/17/battery/parkopedia-by-arrive-offers-access-to-european-tesla-superchargers-with-in-car-payment-functionality</link>
+      <guid isPermaLink="false">molecola-602624f1c0372911</guid>
+      <pubDate>Fri, 18 Dec 2026 21:19:27 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Parkopedia by Arrive Offers Access to European Tesla Superchargers with In-Car Payment Functionality — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>China’s CATL Wins 1.64GWh Battery Storage Order for Mexico’s Largest Planned Project</title>
+      <link>https://fuelcellsworks.com/2026/12/16/battery/china-s-catl-wins-1-64gwh-battery-storage-order-for-mexico-s-largest-planned-project</link>
+      <guid isPermaLink="false">molecola-2e92d58764163f1c</guid>
+      <pubDate>Fri, 18 Dec 2026 19:08:06 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>China’s CATL Wins 1.64GWh Battery Storage Order for Mexico’s Largest Planned Project — Fuel Cells Works</description>
     </item>
     <item>
       <title>Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks</title>
@@ -351,22 +367,6 @@
       <pubDate>Thu, 17 Dec 2026 08:00:42 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">QualEnergia</source>
       <description>Più flessibilità per elargire aiuti alle fonti rinnovabili con l’eliminazione del massimale dei 300 milioni di euro annui, ammessi anche i sostegni per l’idrogeno low-carbon a determinate condizioni e per le… — QualEnergia</description>
-    </item>
-    <item>
-      <title>British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada</title>
-      <link>https://fuelcellsworks.com/2026/12/16/green-hydrogen/british-innovator-snowfox-discovery-secures-first-of-a-kind-licence-to-locate-naturally-occurring-hydrogen-in-canada</link>
-      <guid isPermaLink="false">molecola-93839f019e4854b1</guid>
-      <pubDate>Wed, 16 Dec 2026 19:00:10 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber</title>
-      <link>https://fuelcellsworks.com/2026/12/16/clean-energy/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber</link>
-      <guid isPermaLink="false">molecola-cefec7f2d1dc2a4c</guid>
-      <pubDate>Wed, 16 Dec 2026 18:18:05 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber — Fuel Cells Works</description>
     </item>
     <item>
       <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>

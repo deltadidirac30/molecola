@@ -1,5 +1,5 @@
 {
- "count": 4193,
+ "count": 4195,
  "items": [
   {
    "authors": [],
@@ -15,6 +15,36 @@
    "source": "POWER",
    "source_slug": "power",
    "title": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T21:19:27+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-20T04:47:50+00:00",
+   "id": "602624f1c0372911",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/17/battery/parkopedia-by-arrive-offers-access-to-european-tesla-superchargers-with-in-car-payment-functionality",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Parkopedia by Arrive Offers Access to European Tesla Superchargers with In-Car Payment Functionality"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T19:08:06+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-20T04:47:50+00:00",
+   "id": "2e92d58764163f1c",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/16/battery/china-s-catl-wins-1-64gwh-battery-storage-order-for-mexico-s-largest-planned-project",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "China’s CATL Wins 1.64GWh Battery Storage Order for Mexico’s Largest Planned Project"
   },
   {
    "authors": [],
@@ -74086,6 +74116,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-19T21:10:32+00:00",
+ "updated": "2026-12-20T04:47:50+00:00",
  "version": 2
 }
