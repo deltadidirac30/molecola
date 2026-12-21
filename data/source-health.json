@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T14:56:49+00:00",
+ "checked": "2026-12-21T15:48:51+00:00",
  "productive": 8,
  "total": 16,
  "sources": [
@@ -73,7 +73,7 @@
    "ok": true,
    "error": null,
    "count": 40,
-   "newest": "2026-12-18T18:39:02+00:00"
+   "newest": "2026-12-18"
   },
   {
    "slug": "fchea",
@@ -81,7 +81,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-07T16:57:39+00:00"
+   "newest": "2026-12-07"
   },
   {
    "slug": "fuel-cells-works",
@@ -89,7 +89,7 @@
    "ok": true,
    "error": null,
    "count": 64,
-   "newest": "2026-12-18T21:19:27+00:00"
+   "newest": "2026-12-18"
   },
   {
    "slug": "h2it",
@@ -97,7 +97,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-11-03T15:44:50+00:00"
+   "newest": "2026-11-03"
   },
   {
    "slug": "hydrogen-europe",
@@ -105,7 +105,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-14T12:09:40+00:00"
+   "newest": "2026-12-14"
   },
   {
    "slug": "hydrogen-fuel-news",
@@ -113,7 +113,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-21T05:04:52+00:00"
+   "newest": "2026-12-21"
   },
   {
    "slug": "power",
@@ -121,7 +121,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-18T21:38:12+00:00"
+   "newest": "2026-12-18"
   },
   {
    "slug": "pv-magazine",
@@ -129,7 +129,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-18T12:51:18+00:00"
+   "newest": "2026-12-18"
   }
  ]
 }
