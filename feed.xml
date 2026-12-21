@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:20:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:56:37 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>BREDA explores electrolyser manufacturing for Bihar’s green hydrogen push</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-breda-explores-electrolyser-manufacturing-for-bihar-s-green-hydrog/8577344/</link>
+      <guid isPermaLink="false">molecola-cc27589aede1f47d</guid>
+      <pubDate>Mon, 21 Dec 2026 05:04:52 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Bihar Renewable Energy Development Agency has issued an exploratory EoI asking companies whether they want to set up electrolyser-manufacturing facilities in Bihar, according to the state’s energy department and the… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>Hydrogen news: Hypersonix wins follow-on DART AE contract after Mach 5+ Wallops test</title>
       <link>https://www.hydrogenfuelnews.com/hydrogen-news-hypersonix-wins-follow-on-dart-ae-contract-after-mach-5-wallops-te/8577339/</link>
@@ -375,14 +383,6 @@
       <pubDate>Thu, 17 Dec 2026 15:55:58 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>CEA and Adele Hydrogen Join Forces on Next-Generation Stacks and Electrodes for AEM Electrolysis — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>New Production Process for Basic Chemicals Generates Hydrogen</title>
-      <link>https://fuelcellsworks.com/2026/12/16/h2/new-production-process-for-basic-chemicals-generates-hydrogen</link>
-      <guid isPermaLink="false">molecola-1e8e5a36ae0a1a19</guid>
-      <pubDate>Thu, 17 Dec 2026 15:53:10 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>New Production Process for Basic Chemicals Generates Hydrogen — Fuel Cells Works</description>
     </item>
     <item>
       <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>
