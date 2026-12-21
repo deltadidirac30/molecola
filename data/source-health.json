@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T11:59:25+00:00",
+ "checked": "2026-12-21T05:20:54+00:00",
  "productive": 8,
  "total": 16,
  "sources": [
@@ -73,7 +73,7 @@
    "ok": true,
    "error": null,
    "count": 40,
-   "newest": "2026-12-15T09:20:29+00:00"
+   "newest": "2026-12-18T18:39:02+00:00"
   },
   {
    "slug": "fchea",
@@ -113,7 +113,7 @@
    "ok": true,
    "error": null,
    "count": 10,
-   "newest": "2026-12-18T01:04:18+00:00"
+   "newest": "2026-12-20T16:03:40+00:00"
   },
   {
    "slug": "power",

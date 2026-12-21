@@ -6,8 +6,48 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:28:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:20:40 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Hydrogen news: Hypersonix wins follow-on DART AE contract after Mach 5+ Wallops test</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-hypersonix-wins-follow-on-dart-ae-contract-after-mach-5-wallops-te/8577339/</link>
+      <guid isPermaLink="false">molecola-055249e34e308c49</guid>
+      <pubDate>Sun, 20 Dec 2026 16:03:40 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Hypersonix has announced a follow-on DIU contract for a second DART AE hypersonic test aircraft after the Cassowary Vex mission at NASA Wallops Flight Facility demonstrated sustained, maneuverable air-breathing flight… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen fuel cells and Airbus ZEROe: where the programme stands in 2026</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cells-and-airbus-zeroe-where-the-programme-stands-in-2026/8577337/</link>
+      <guid isPermaLink="false">molecola-deb54a646a7bd872</guid>
+      <pubDate>Sat, 19 Dec 2026 14:03:04 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Airbus says its ZEROe programme is now focused on hydrogen fuel cells, not the earlier combustion concepts. The company’s updated direction, a proposed Airbus-MTU joint venture, and a reported 2040s regional-aircraft… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Airbus and Toshiba expand hydrogen on superconducting propulsion work</title>
+      <link>https://www.hydrogenfuelnews.com/airbus-and-toshiba-expand-hydrogen-fuel-news-on-superconducting-propulsion-work/8577336/</link>
+      <guid isPermaLink="false">molecola-6b84a6594cddbfbb</guid>
+      <pubDate>Sat, 19 Dec 2026 14:02:31 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Airbus and Toshiba have expanded their collaboration on superconducting propulsion for possible future hydrogen-powered aircraft, with a new memorandum of understanding in Paris building on earlier feasibility work… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: Rembus depot is planned as Sarawak’s supply hub for ART and feeder buses</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-rembus-depot-is-planned-as-sarawak-s-supply-hub-for-art-and-feeder/8577334/</link>
+      <guid isPermaLink="false">molecola-779be21734e68daa</guid>
+      <pubDate>Sat, 19 Dec 2026 02:04:59 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Sarawak’s Rembus depot is being developed as a staged hydrogen supply hub for the Kuching Urban Transportation System, with planned support for ART vehicles and hydrogen feeder buses. Officials describe the plant’s… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Shenhai Hydrogen Energy No. 1 completes mooring off Hainan</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-shenhai-hydrogen-energy-no-1-completes-mooring-off-hainan/8577332/</link>
+      <guid isPermaLink="false">molecola-d3c052122133a7f1</guid>
+      <pubDate>Sat, 19 Dec 2026 02:02:56 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Shenhai Hydrogen Energy No. 1 has completed seabed anchor-chain installation and mooring offshore near Danzhou, Hainan, according to Xinhua reporting. The semi-submersible platform, built by CIMC Raffles and linked to… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore</title>
       <link>https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/</link>
@@ -31,6 +71,22 @@
       <pubDate>Fri, 18 Dec 2026 19:08:06 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>China’s CATL Wins 1.64GWh Battery Storage Order for Mexico’s Largest Planned Project — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Predicting and extending the bubble-free operating limit of capillary-fed water electrolysis</title>
+      <link>https://arxiv.org/abs/2610.03782v2</link>
+      <guid isPermaLink="false">molecola-7049d10ecd09b96c</guid>
+      <pubDate>Fri, 18 Dec 2026 18:39:02 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>Gas bubbles impose large penalties in water electrolysis at industrially relevant rates. Capillary-fed electrolyzers greatly mitigate them by wicking electrolyte to electrodes and venting gas from the backside, but… — arXiv</description>
+    </item>
+    <item>
+      <title>CATL Confirms 30.4% Stake in Electric Aircraft Maker AutoFlight</title>
+      <link>https://fuelcellsworks.com/2026/12/17/electric/catl-confirms-30-4-percent-stake-in-electric-aircraft-maker-autoflight</link>
+      <guid isPermaLink="false">molecola-f1094361fe589054</guid>
+      <pubDate>Fri, 18 Dec 2026 17:56:18 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>CATL Confirms 30.4% Stake in Electric Aircraft Maker AutoFlight — Fuel Cells Works</description>
     </item>
     <item>
       <title>Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks</title>
@@ -169,12 +225,28 @@
       <description>UK Researchers Produce Hydrogen From Waste Plastic Bottles — Fuel Cells Works</description>
     </item>
     <item>
+      <title>Hydrogen production at Repsol’s Tarragona site advances with thyssenkrupp nucera 150 MW electrolysis contract</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-production-at-repsol-s-tarragona-site-advances-with-thyssenkrupp-nucera/8577326/</link>
+      <guid isPermaLink="false">molecola-a3335b566fc81ec9</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:15 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>thyssenkrupp nucera has signed a contract to supply 150 MW of alkaline electrolysis equipment for Repsol’s Tarragona renewable-hydrogen project, which is intended to serve refinery and methanol uses and remains in the… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan</title>
       <link>https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/</link>
       <guid isPermaLink="false">molecola-4970f7f3b4d6c508</guid>
       <pubDate>Fri, 18 Dec 2026 12:51:18 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">PV Magazine</source>
       <description>In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy… — PV Magazine</description>
+    </item>
+    <item>
+      <title>Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors</title>
+      <link>https://arxiv.org/abs/2612.30491v1</link>
+      <guid isPermaLink="false">molecola-99aebdba9576b5df</guid>
+      <pubDate>Fri, 18 Dec 2026 10:49:16 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>Hydrogen corridors for fuel-cell electric heavy goods vehicles will be deployed in stages, yet freight services cannot wait for a dense, high-capacity refueling network. This study formulates early corridor operation… — arXiv</description>
     </item>
     <item>
       <title>Lhyfe and Messer seal hydrogen off-take and investment deal across four green hydrogen sites</title>
@@ -313,62 +385,6 @@
       <description>New Production Process for Basic Chemicals Generates Hydrogen — Fuel Cells Works</description>
     </item>
     <item>
-      <title>India’s hyFuels Signs 25-Year Green Hydrogen Deal With Gold Plus Glass</title>
-      <link>https://fuelcellsworks.com/2026/12/16/h2/india-s-hyfuels-signs-25-year-green-hydrogen-deal-with-gold-plus-glass</link>
-      <guid isPermaLink="false">molecola-fc19c68820be18dd</guid>
-      <pubDate>Thu, 17 Dec 2026 15:46:50 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>India’s hyFuels Signs 25-Year Green Hydrogen Deal With Gold Plus Glass — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Cell Impact Signs Two Agreements with a Potential Value of SEK 10 Million</title>
-      <link>https://fuelcellsworks.com/2026/12/17/electrolyzer/cell-impact-signs-two-agreements-with-a-potential-value-of-sek-10-million</link>
-      <guid isPermaLink="false">molecola-ad471ec1418d9ac3</guid>
-      <pubDate>Thu, 17 Dec 2026 15:20:03 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Cell Impact Signs Two Agreements with a Potential Value of SEK 10 Million — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>US Offers up to US$30m for Solid-Carbon Fuel Cell Research</title>
-      <link>https://fuelcellsworks.com/2026/12/17/fuel-cells/us-offers-up-to-us-30m-for-solid-carbon-fuel-cell-research</link>
-      <guid isPermaLink="false">molecola-ebcd7f69cf186ec3</guid>
-      <pubDate>Thu, 17 Dec 2026 14:42:29 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>US Offers up to US$30m for Solid-Carbon Fuel Cell Research — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>DEWA’s Dubai Green Hydrogen Pilot Reaches 122 Tonnes of Cumulative Output</title>
-      <link>https://fuelcellsworks.com/2026/12/16/clean-energy/dewa-s-dubai-green-hydrogen-pilot-reaches-122-tonnes-of-cumulative-output</link>
-      <guid isPermaLink="false">molecola-a20e065b33e606b1</guid>
-      <pubDate>Thu, 17 Dec 2026 13:52:42 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>DEWA’s Dubai Green Hydrogen Pilot Reaches 122 Tonnes of Cumulative Output — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Lhyfe Raises €15M as Virya Energy Takes 5.4% Stake</title>
-      <link>https://fuelcellsworks.com/2026/12/17/clean-energy/lhyfe-raises-15m-as-virya-energy-takes-5-4-percent-stake</link>
-      <guid isPermaLink="false">molecola-87470c788e9fb0cd</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:09 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Lhyfe Raises €15M as Virya Energy Takes 5.4% Stake — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Hydrogen News: European Commission Opens IF26 Auction for Green Hydrogen Production</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-news-european-commission-opens-if26-auction-for-green-hydrogen-producti/8577315/</link>
-      <guid isPermaLink="false">molecola-d5c4744b1a27fcaf</guid>
-      <pubDate>Thu, 17 Dec 2026 12:02:56 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>The European Commission has opened the fourth European Hydrogen Bank auction, the Innovation Fund 2026 Hydrogen Auction (IF26), according to official materials from the Commission and CINEA. The EU-wide call makes €500… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Aiuti di Stato, eliminato il massimale per le energie rinnovabili</title>
-      <link>https://www.qualenergia.it/pro/articoli-pro/aiuti-stato-eliminato-massimale-energie-rinnovabili/</link>
-      <guid isPermaLink="false">molecola-7a8cced1048f3325</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:42 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">QualEnergia</source>
-      <description>Più flessibilità per elargire aiuti alle fonti rinnovabili con l’eliminazione del massimale dei 300 milioni di euro annui, ammessi anche i sostegni per l’idrogeno low-carbon a determinate condizioni e per le… — QualEnergia</description>
-    </item>
-    <item>
       <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>
       <link>https://arxiv.org/abs/2612.21186v2</link>
       <guid isPermaLink="false">molecola-e94b72a88101a2c0</guid>
@@ -431,22 +447,6 @@
       <pubDate>Mon, 14 Dec 2026 13:01:20 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
       <description>We present a hybrid quantum-classical variational algorithm that solves a one-dimensional ion diffusion problem with a diffusion constant that depends nonlinearly on the water concentration. This process is relevant… — arXiv</description>
-    </item>
-    <item>
-      <title>Manganese-Catalyzed Dehydrogenative Remodeling of Allylic Alcohols: A Selective Strategy for the Construction of Dinitrile Frameworks</title>
-      <link>https://doi.org/10.1021/acs.joc.6c02222</link>
-      <guid isPermaLink="false">molecola-77d4bd6e8e6bed53</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>The Journal of Organic Chemistry — OpenAlex</description>
-    </item>
-    <item>
-      <title>Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy</title>
-      <link>https://doi.org/10.1021/acsami.6c20831</link>
-      <guid isPermaLink="false">molecola-a7039849ffbd00b2</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>ACS Applied Materials &amp; Interfaces — OpenAlex</description>
     </item>
   </channel>
 </rss>

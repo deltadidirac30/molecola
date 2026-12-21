@@ -1,6 +1,81 @@
 {
- "count": 4195,
+ "count": 4204,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-20T16:03:40+00:00",
+   "excerpt": "Hypersonix has announced a follow-on DIU contract for a second DART AE hypersonic test aircraft after the Cassowary Vex mission at NASA Wallops Flight Facility demonstrated sustained, maneuverable air-breathing flight…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "055249e34e308c49",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-hypersonix-wins-follow-on-dart-ae-contract-after-mach-5-wallops-te/8577339/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: Hypersonix wins follow-on DART AE contract after Mach 5+ Wallops test"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-19T14:03:04+00:00",
+   "excerpt": "Airbus says its ZEROe programme is now focused on hydrogen fuel cells, not the earlier combustion concepts. The company’s updated direction, a proposed Airbus-MTU joint venture, and a reported 2040s regional-aircraft…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "deb54a646a7bd872",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cells-and-airbus-zeroe-where-the-programme-stands-in-2026/8577337/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen fuel cells and Airbus ZEROe: where the programme stands in 2026"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-19T14:02:31+00:00",
+   "excerpt": "Airbus and Toshiba have expanded their collaboration on superconducting propulsion for possible future hydrogen-powered aircraft, with a new memorandum of understanding in Paris building on earlier feasibility work…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "6b84a6594cddbfbb",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/airbus-and-toshiba-expand-hydrogen-fuel-news-on-superconducting-propulsion-work/8577336/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Airbus and Toshiba expand hydrogen on superconducting propulsion work"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-19T02:04:59+00:00",
+   "excerpt": "Sarawak’s Rembus depot is being developed as a staged hydrogen supply hub for the Kuching Urban Transportation System, with planned support for ART vehicles and hydrogen feeder buses. Officials describe the plant’s…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "779be21734e68daa",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-rembus-depot-is-planned-as-sarawak-s-supply-hub-for-art-and-feeder/8577334/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: Rembus depot is planned as Sarawak’s supply hub for ART and feeder buses"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-19T02:02:56+00:00",
+   "excerpt": "Shenhai Hydrogen Energy No. 1 has completed seabed anchor-chain installation and mooring offshore near Danzhou, Hainan, according to Xinhua reporting. The semi-submersible platform, built by CIMC Raffles and linked to…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "d3c052122133a7f1",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-shenhai-hydrogen-energy-no-1-completes-mooring-off-hainan/8577332/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Shenhai Hydrogen Energy No. 1 completes mooring off Hainan"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -45,6 +120,39 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "China’s CATL Wins 1.64GWh Battery Storage Order for Mexico’s Largest Planned Project"
+  },
+  {
+   "authors": [
+    "Farkhondeh Khodabandeh",
+    "Zhengmao Lu"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-18T18:39:02+00:00",
+   "excerpt": "Gas bubbles impose large penalties in water electrolysis at industrially relevant rates. Capillary-fed electrolyzers greatly mitigate them by wicking electrolyte to electrodes and venting gas from the backside, but…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "7049d10ecd09b96c",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2610.03782v2",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Predicting and extending the bubble-free operating limit of capillary-fed water electrolysis"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-18T17:56:18+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "f1094361fe589054",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/17/electric/catl-confirms-30-4-percent-stake-in-electric-aircraft-maker-autoflight",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "CATL Confirms 30.4% Stake in Electric Aircraft Maker AutoFlight"
   },
   {
    "authors": [],
@@ -304,6 +412,21 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-18T13:04:15+00:00",
+   "excerpt": "thyssenkrupp nucera has signed a contract to supply 150 MW of alkaline electrolysis equipment for Repsol’s Tarragona renewable-hydrogen project, which is intended to serve refinery and methanol uses and remains in the…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "a3335b566fc81ec9",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-production-at-repsol-s-tarragona-site-advances-with-thyssenkrupp-nucera/8577326/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen production at Repsol’s Tarragona site advances with thyssenkrupp nucera 150 MW electrolysis contract"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-18T12:51:18+00:00",
    "excerpt": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy…",
    "first_seen": "2026-12-18T17:39:41+00:00",
@@ -315,6 +438,28 @@
    "source": "PV Magazine",
    "source_slug": "pv-magazine",
    "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan"
+  },
+  {
+   "authors": [
+    "Yiming Xu",
+    "Fulong Yao",
+    "Ruiyang He",
+    "Wentao Huang",
+    "Kecheng He",
+    "Maurizio Albano"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-18T10:49:16+00:00",
+   "excerpt": "Hydrogen corridors for fuel-cell electric heavy goods vehicles will be deployed in stages, yet freight services cannot wait for a dense, high-capacity refueling network. This study formulates early corridor operation…",
+   "first_seen": "2026-12-21T05:20:54+00:00",
+   "id": "99aebdba9576b5df",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.30491v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors"
   },
   {
    "authors": [],
@@ -74116,6 +74261,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-20T21:28:43+00:00",
+ "updated": "2026-12-21T05:20:54+00:00",
  "version": 2
 }
