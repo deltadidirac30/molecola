@@ -1,6 +1,21 @@
 {
- "count": 4205,
+ "count": 4207,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-21T18:04:08+00:00",
+   "excerpt": "Linde has verified an $11 billion total project backlog, but not an $11 billion hydrogen backlog. Its latest disclosure splits the figure into $8.1 billion of sale-of-gas projects and $3.0 billion of sale-of-plant…",
+   "first_seen": "2026-12-21T22:31:25+00:00",
+   "id": "91c9a40a8c4d29ed",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/linde-s-11-billion-project-backlog-is-real-but-it-is-not-a-verified-hydrogen-bac/8577345/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Linde’s $11 Billion Project Backlog Is Real — But It Is Not a Verified Hydrogen Backlog"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -15,6 +30,21 @@
    "source": "Hydrogen Fuel News",
    "source_slug": "hydrogen-fuel-news",
    "title": "BREDA explores electrolyser manufacturing for Bihar’s green hydrogen push"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-21T05:03:46+00:00",
+   "excerpt": "PSI is advancing hydrogen, battery, and synthetic fuel research, with the clearest milestone being the Aerobrew demonstration plant in Villigen. Built with Metafuels, the facility is designed to produce 50 litres of…",
+   "first_seen": "2026-12-21T22:31:25+00:00",
+   "id": "462c67d7ffefd680",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-from-psi-green-hydrogen-production-storage-and-synthetic-aviation-/8577342/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news from PSI: green hydrogen production, storage and synthetic aviation fuel move into testing"
   },
   {
    "authors": [],
@@ -74276,6 +74306,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-21T14:56:49+00:00",
+ "updated": "2026-12-21T22:31:25+00:00",
  "version": 2
 }

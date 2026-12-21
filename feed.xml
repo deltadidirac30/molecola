@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:56:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:31:11 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Linde’s $11 Billion Project Backlog Is Real — But It Is Not a Verified Hydrogen Backlog</title>
+      <link>https://www.hydrogenfuelnews.com/linde-s-11-billion-project-backlog-is-real-but-it-is-not-a-verified-hydrogen-bac/8577345/</link>
+      <guid isPermaLink="false">molecola-91c9a40a8c4d29ed</guid>
+      <pubDate>Mon, 21 Dec 2026 18:04:08 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Linde has verified an $11 billion total project backlog, but not an $11 billion hydrogen backlog. Its latest disclosure splits the figure into $8.1 billion of sale-of-gas projects and $3.0 billion of sale-of-plant… — Hydrogen Fuel News</description>
+    </item>
     <item>
       <title>BREDA explores electrolyser manufacturing for Bihar’s green hydrogen push</title>
       <link>https://www.hydrogenfuelnews.com/hydrogen-news-breda-explores-electrolyser-manufacturing-for-bihar-s-green-hydrog/8577344/</link>
@@ -15,6 +23,14 @@
       <pubDate>Mon, 21 Dec 2026 05:04:52 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>Bihar Renewable Energy Development Agency has issued an exploratory EoI asking companies whether they want to set up electrolyser-manufacturing facilities in Bihar, according to the state’s energy department and the… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news from PSI: green hydrogen production, storage and synthetic aviation fuel move into testing</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-from-psi-green-hydrogen-production-storage-and-synthetic-aviation-/8577342/</link>
+      <guid isPermaLink="false">molecola-462c67d7ffefd680</guid>
+      <pubDate>Mon, 21 Dec 2026 05:03:46 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>PSI is advancing hydrogen, battery, and synthetic fuel research, with the clearest milestone being the Aerobrew demonstration plant in Villigen. Built with Metafuels, the facility is designed to produce 50 litres of… — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>Hydrogen news: Hypersonix wins follow-on DART AE contract after Mach 5+ Wallops test</title>
@@ -367,22 +383,6 @@
       <pubDate>Thu, 17 Dec 2026 16:48:06 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>VINSSEN Secures Asia’s First RINA Type Approval for a 250 kW PEM Fuel Cell Power Installation — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Alstom Delivers First Hydrogen-Powered Train to Italy’s Puglia Region Ahead of Passenger Service</title>
-      <link>https://fuelcellsworks.com/2026/12/17/clean-technology/alstom-delivers-first-hydrogen-powered-train-to-italy-s-puglia-region-ahead-of-passenger-service</link>
-      <guid isPermaLink="false">molecola-d3de9c4715b521ed</guid>
-      <pubDate>Thu, 17 Dec 2026 16:24:18 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Alstom Delivers First Hydrogen-Powered Train to Italy’s Puglia Region Ahead of Passenger Service — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>CEA and Adele Hydrogen Join Forces on Next-Generation Stacks and Electrodes for AEM Electrolysis</title>
-      <link>https://fuelcellsworks.com/2026/12/17/fuel-cells/cea-and-adele-hydrogen-join-forces-on-next-generation-stacks-and-electrodes-for-aem-electrolysi</link>
-      <guid isPermaLink="false">molecola-37784abb1f631bfd</guid>
-      <pubDate>Thu, 17 Dec 2026 15:55:58 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>CEA and Adele Hydrogen Join Forces on Next-Generation Stacks and Electrodes for AEM Electrolysis — Fuel Cells Works</description>
     </item>
     <item>
       <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>
