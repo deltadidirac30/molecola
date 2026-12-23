@@ -1,6 +1,21 @@
 {
- "count": 4239,
+ "count": 4241,
  "items": [
+  {
+   "authors": [],
+   "category": "politica",
+   "date": "2026-12-23T08:45:50+00:00",
+   "excerpt": "Sarà possibile partecipare fino al 1° febbraio 2027 a due consultazioni pubbliche indette dalla Commissione europea in tema di idrogeno. Al centro dell’iniziativa ci sono altrettante bozze di regolamenti delegati…",
+   "first_seen": "2026-12-23T13:35:29+00:00",
+   "id": "0097843c24c6d286",
+   "lang": "it",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/idrogeno-consultazioni-regolamenti-europei/",
+   "manual": null,
+   "paywall": false,
+   "source": "QualEnergia",
+   "source_slug": "qualenergia",
+   "title": "Idrogeno, due consultazioni sui regolamenti europei"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -255,6 +270,26 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "US Scientist Awarded €3M to Develop PFAS-Free Hydrogen Technologies in Germany"
+  },
+  {
+   "authors": [
+    "Hikaru Hoshino",
+    "Katsuki Iwai",
+    "Katsuya Shigematsu",
+    "Eiko Furutani"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-22T09:08:38+00:00",
+   "excerpt": "Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery. At both time…",
+   "first_seen": "2026-12-23T13:35:29+00:00",
+   "id": "1835911d8c8c9ddc",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.36601v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles"
   },
   {
    "authors": [],
@@ -74786,6 +74821,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-23T05:51:17+00:00",
+ "updated": "2026-12-23T13:35:29+00:00",
  "version": 2
 }

@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:50:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:35:18 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Idrogeno, due consultazioni sui regolamenti europei</title>
+      <link>https://www.qualenergia.it/pro/articoli-pro/idrogeno-consultazioni-regolamenti-europei/</link>
+      <guid isPermaLink="false">molecola-0097843c24c6d286</guid>
+      <pubDate>Wed, 23 Dec 2026 08:45:50 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">QualEnergia</source>
+      <description>Sarà possibile partecipare fino al 1° febbraio 2027 a due consultazioni pubbliche indette dalla Commissione europea in tema di idrogeno. Al centro dell’iniziativa ci sono altrettante bozze di regolamenti delegati… — QualEnergia</description>
+    </item>
     <item>
       <title>UK Puts £6 Million [$7.7 Million] Behind Motorway Charging</title>
       <link>https://fuelcellsworks.com/2026/12/22/battery/uk-puts-6-million-7-7-million-behind-motorway-charging</link>
@@ -143,6 +151,14 @@
       <pubDate>Tue, 22 Dec 2026 14:33:58 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>US Scientist Awarded €3M to Develop PFAS-Free Hydrogen Technologies in Germany — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</title>
+      <link>https://arxiv.org/abs/2612.36601v1</link>
+      <guid isPermaLink="false">molecola-1835911d8c8c9ddc</guid>
+      <pubDate>Tue, 22 Dec 2026 09:08:38 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery. At both time… — arXiv</description>
     </item>
     <item>
       <title>Linde’s $11 Billion Project Backlog Is Real — But It Is Not a Verified Hydrogen Backlog</title>
@@ -369,14 +385,6 @@
       <description>CATL Confirms 30.4% Stake in Electric Aircraft Maker AutoFlight — Fuel Cells Works</description>
     </item>
     <item>
-      <title>Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks</title>
-      <link>https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks</link>
-      <guid isPermaLink="false">molecola-6690434bf5ae2292</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:56 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks — Fuel Cells Works</description>
-    </item>
-    <item>
       <title>Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors</title>
       <link>https://arxiv.org/abs/2612.30491v1</link>
       <guid isPermaLink="false">molecola-99aebdba9576b5df</guid>
@@ -439,14 +447,6 @@
       <pubDate>Mon, 14 Dec 2026 14:32:36 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
       <description>Cracks and delamination in solid oxide fuel cells can arise from the stresses that heating and cooling build between the cell materials and at their interfaces, and predicting them requires the stiffness of porous… — arXiv</description>
-    </item>
-    <item>
-      <title>Variational quantum algorithms for charge diffusion through multi-layered electrolyzer membranes</title>
-      <link>https://arxiv.org/abs/2612.22181v1</link>
-      <guid isPermaLink="false">molecola-9ffbdc3fd5edc6ac</guid>
-      <pubDate>Mon, 14 Dec 2026 13:01:20 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>We present a hybrid quantum-classical variational algorithm that solves a one-dimensional ion diffusion problem with a diffusion constant that depends nonlinearly on the water concentration. This process is relevant… — arXiv</description>
     </item>
   </channel>
 </rss>
