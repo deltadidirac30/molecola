@@ -1,6 +1,21 @@
 {
- "count": 4237,
+ "count": 4239,
  "items": [
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T18:06:41+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-23T05:51:17+00:00",
+   "id": "57810e9db85e9700",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/22/battery/uk-puts-6-million-7-7-million-behind-motorway-charging",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "UK Puts £6 Million [$7.7 Million] Behind Motorway Charging"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -135,6 +150,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "AKTOR Buys 50% of Greek LNG Project with Hydrogen-Ready Pipeline"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T16:17:51+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-23T05:51:17+00:00",
+   "id": "d249ea60033d6e05",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/22/battery/solaris-to-deliver-20-electric-buses-to-gdynia",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Solaris to Deliver 20 Electric Buses to Gdynia"
   },
   {
    "authors": [],
@@ -74756,6 +74786,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-22T22:57:31+00:00",
+ "updated": "2026-12-23T05:51:17+00:00",
  "version": 2
 }

@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:57:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:50:46 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>UK Puts £6 Million [$7.7 Million] Behind Motorway Charging</title>
+      <link>https://fuelcellsworks.com/2026/12/22/battery/uk-puts-6-million-7-7-million-behind-motorway-charging</link>
+      <guid isPermaLink="false">molecola-57810e9db85e9700</guid>
+      <pubDate>Tue, 22 Dec 2026 18:06:41 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>UK Puts £6 Million [$7.7 Million] Behind Motorway Charging — Fuel Cells Works</description>
+    </item>
     <item>
       <title>CRRC Sifang’s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers</title>
       <link>https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers</link>
@@ -79,6 +87,14 @@
       <pubDate>Tue, 22 Dec 2026 16:20:56 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>AKTOR Buys 50% of Greek LNG Project with Hydrogen-Ready Pipeline — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Solaris to Deliver 20 Electric Buses to Gdynia</title>
+      <link>https://fuelcellsworks.com/2026/12/22/battery/solaris-to-deliver-20-electric-buses-to-gdynia</link>
+      <guid isPermaLink="false">molecola-d249ea60033d6e05</guid>
+      <pubDate>Tue, 22 Dec 2026 16:17:51 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Solaris to Deliver 20 Electric Buses to Gdynia — Fuel Cells Works</description>
     </item>
     <item>
       <title>SunHydrogen Brings All 16 Hydrogen Panels Into Operation at Austin Pilot Plant</title>
@@ -359,22 +375,6 @@
       <pubDate>Fri, 18 Dec 2026 17:01:56 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating</title>
-      <link>https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating</link>
-      <guid isPermaLink="false">molecola-6dac0f29f4f56b25</guid>
-      <pubDate>Fri, 18 Dec 2026 16:45:21 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Acciona Energía to Upgrade Eight Spanish EV Charging Stations with Power Outputs of up to 420kW</title>
-      <link>https://fuelcellsworks.com/2026/12/17/battery/acciona-energia-to-upgrade-eight-spanish-ev-charging-stations-with-power-outputs-of-up-to-420kw</link>
-      <guid isPermaLink="false">molecola-151940aeff0b7136</guid>
-      <pubDate>Fri, 18 Dec 2026 16:44:28 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Acciona Energía to Upgrade Eight Spanish EV Charging Stations with Power Outputs of up to 420kW — Fuel Cells Works</description>
     </item>
     <item>
       <title>Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors</title>
