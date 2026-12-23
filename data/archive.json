@@ -1,10 +1,25 @@
 {
- "count": 4241,
+ "count": 4249,
  "items": [
   {
    "authors": [],
+   "category": "industria",
+   "date": "2026-12-23T09:02:40+00:00",
+   "excerpt": "The European Commission has proposed changes to the EU’s renewable and low-carbon hydrogen rules, extending the phase-in for additionality and hourly temporal correlation, while opening a six-week feedback period…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "abb5c04d9eebfe4c",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-european-commission-proposes-delays-to-key-renewable-hydrogen-rule/8577356/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: European Commission proposes delays to key renewable hydrogen rules"
+  },
+  {
+   "authors": [],
    "category": "politica",
-   "date": "2026-12-23T08:45:50+00:00",
+   "date": "2026-12-23T08:15:50+00:00",
    "excerpt": "Sarà possibile partecipare fino al 1° febbraio 2027 a due consultazioni pubbliche indette dalla Commissione europea in tema di idrogeno. Al centro dell’iniziativa ci sono altrettante bozze di regolamenti delegati…",
    "first_seen": "2026-12-23T13:35:29+00:00",
    "id": "0097843c24c6d286",
@@ -15,6 +30,51 @@
    "source": "QualEnergia",
    "source_slug": "qualenergia",
    "title": "Idrogeno, due consultazioni sui regolamenti europei"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T20:03:35+00:00",
+   "excerpt": "Plug Power has appointed Kimberly Henderson as an independent director effective December 8, 2026, expanding its board from nine to ten members. The former McKinsey partner brings hydrogen, energy transition, strategy…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "245268b4b1587445",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-plug-power-adds-former-mckinsey-partner-kimberly-henderson-to-its-/8577355/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Plug Power adds former McKinsey partner Kimberly Henderson to its board"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T20:03:23+00:00",
+   "excerpt": "DESNZ has opened market engagement on a potential third Hydrogen Allocation Round, proposing a more targeted hydrogen support framework that could be limited to electrolytic projects. The move follows the UK's earlier…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "bebad08b8b8a976e",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-uk-government-opens-consultation-on-potential-har3-and-narrows-sup/8577354/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: UK government opens consultation on potential HAR3 and narrows support toward electrolytic projects"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T20:03:20+00:00",
+   "excerpt": "Brazil’s Finance Ministry says it is working with the World Bank on the first auction design under the PHBC low-carbon hydrogen program, backed by a R$18.3 billion statutory tax-credit ceiling for 2030–2034. A public…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "b3516264deb6646b",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/brazil-advances-low-carbon-hydrogen-tax-credit-auction-design-with-world-bank-su/8577353/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Brazil advances low-carbon hydrogen tax-credit auction design with World Bank support"
   },
   {
    "authors": [],
@@ -290,6 +350,66 @@
    "source": "arXiv",
    "source_slug": "arxiv",
    "title": "Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T07:03:59+00:00",
+   "excerpt": "H2Global’s published tender rules, together with EU renewable-fuel requirements, are setting a tougher sustainability bar for prospective Moroccan green hydrogen suppliers. The framework covers water, desalination…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "33041aedb7e3a55e",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/green-hydrogen-news-h2global-adds-sustainability-hurdles-for-moroccan-supply/8577352/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "H2Global adds sustainability hurdles for Moroccan supply"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T07:03:28+00:00",
+   "excerpt": "Germany’s regional rail market is increasingly favoring battery trains on routes that can charge under wires or at termini, while hydrogen remains relevant for harder-to-serve lines. The clearest signal is a 113-train…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "7cbc5739d858f1a6",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-in-lower-saxony-batteries-gain-ground-as-rail-authoritie/8577351/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen fuel cell news in Lower Saxony: batteries gain ground as rail authorities rework regional plans"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T07:02:39+00:00",
+   "excerpt": "Djibouti and Mauritania held talks on green hydrogen policy alignment and technical cooperation, but the reporting reviewed does not show a signed bilateral program. Mauritania’s AMAN project has a development…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "e082dcdc65ecccee",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/green-hydrogen-news-djibouti-and-mauritania-compare-notes-as-cwp-linked-projects/8577349/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Green hydrogen news: Djibouti and Mauritania compare notes as CWP-linked projects advance on separate tracks"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-22T07:02:28+00:00",
+   "excerpt": "Dumfries and Galloway Council has approved the proposed Creca Hydrogen Facility near Annan, but only subject to conditions and a legal agreement. The project would use a 50 MWe electrolyser beside the former…",
+   "first_seen": "2026-12-23T20:36:14+00:00",
+   "id": "450ac881feee1dab",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/green-hydrogen-approval-moves-creca-project-at-chapelcross-closer-to-delivery/8577348/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Green hydrogen approval moves Creca project at Chapelcross closer to delivery"
   },
   {
    "authors": [],
@@ -988,7 +1108,7 @@
    "authors": [],
    "category": "industria",
    "date": "2026-12-18T12:51:18+00:00",
-   "excerpt": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy…",
+   "excerpt": "wide range of operating conditions. Thyssenkrupp Nucera reported a 61% increase in order intake to €559 million ($596 million) for fiscal 2025/26, while group sales fell to €444 million from...",
    "first_seen": "2026-12-18T17:39:41+00:00",
    "id": "4970f7f3b4d6c508",
    "lang": "en",
@@ -74821,6 +74941,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-23T13:35:29+00:00",
+ "updated": "2026-12-23T20:36:14+00:00",
  "version": 2
 }
