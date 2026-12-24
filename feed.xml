@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:21:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:07:27 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>VOYAH Launches New-Generation DREAM MPV in Hong Kong as Right-Hand-Drive Expansion Begins</title>
@@ -135,6 +135,14 @@
       <pubDate>Wed, 23 Dec 2026 13:22:07 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Power2X and Advario Secure Nature Permit for eFuels Rotterdam — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure</title>
+      <link>https://arxiv.org/abs/2612.38744v1</link>
+      <guid isPermaLink="false">molecola-81e5ead2b37c0bb0</guid>
+      <pubDate>Wed, 23 Dec 2026 09:59:46 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without… — arXiv</description>
     </item>
     <item>
       <title>Hydrogen news: European Commission proposes delays to key renewable hydrogen rules</title>
@@ -439,14 +447,6 @@
       <pubDate>Mon, 14 Dec 2026 14:56:16 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
       <description>Compressible flows occur in several phenomena important to industrial applications like cavitation bubbles in rotary pumps, bubble curtains in alkaline water electrolyzers, and combustion sprays in jet engines… — arXiv</description>
-    </item>
-    <item>
-      <title>Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</title>
-      <link>https://arxiv.org/abs/2612.22351v1</link>
-      <guid isPermaLink="false">molecola-0cd11cc7869646be</guid>
-      <pubDate>Mon, 14 Dec 2026 14:32:36 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>Cracks and delamination in solid oxide fuel cells can arise from the stresses that heating and cooling build between the cell materials and at their interfaces, and predicting them requires the stiffness of porous… — arXiv</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "count": 4265,
+ "count": 4266,
  "items": [
   {
    "authors": [],
@@ -240,6 +240,25 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Power2X and Advario Secure Nature Permit for eFuels Rotterdam"
+  },
+  {
+   "authors": [
+    "Riccardo Travaglini",
+    "Dimitrios Xevgenos",
+    "Kenneth Bruninx"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-23T09:59:46+00:00",
+   "excerpt": "While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without…",
+   "first_seen": "2026-12-24T10:07:42+00:00",
+   "id": "81e5ead2b37c0bb0",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.38744v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure"
   },
   {
    "authors": [],
@@ -75181,6 +75200,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-24T01:22:21+00:00",
+ "updated": "2026-12-24T10:07:42+00:00",
  "version": 2
 }
