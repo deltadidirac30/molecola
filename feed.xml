@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:39:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:04:21 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold</title>
@@ -39,6 +39,14 @@
       <pubDate>Thu, 24 Dec 2026 16:28:12 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Hydrogen Train Christened "Burghausen" — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>UK’s Humber Bridge Takes Delivery of Four All-Electric KGM Musso Pick-Ups</title>
+      <link>https://fuelcellsworks.com/2026/12/23/battery/uk-s-humber-bridge-operator-adds-four-kgm-electric-pick-ups-to-its-maintenance-fleet</link>
+      <guid isPermaLink="false">molecola-f6fd54169d914232</guid>
+      <pubDate>Thu, 24 Dec 2026 16:24:15 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>UK’s Humber Bridge Takes Delivery of Four All-Electric KGM Musso Pick-Ups — Fuel Cells Works</description>
     </item>
     <item>
       <title>Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery</title>
@@ -367,14 +375,6 @@
       <pubDate>Tue, 22 Dec 2026 16:36:52 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Hydrogen Pioneers Choose Washington for New R&amp;D Facility — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Leitwolf E-Motion: Electric Performance Hits the Slopes</title>
-      <link>https://fuelcellsworks.com/2026/12/21/battery/leitwolf-e-motion-electric-performance-hits-the-slopes</link>
-      <guid isPermaLink="false">molecola-683b711cdb31c031</guid>
-      <pubDate>Tue, 22 Dec 2026 16:31:23 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Leitwolf E-Motion: Electric Performance Hits the Slopes — Fuel Cells Works</description>
     </item>
     <item>
       <title>Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</title>

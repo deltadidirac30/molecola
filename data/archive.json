@@ -1,5 +1,5 @@
 {
- "count": 4283,
+ "count": 4284,
  "items": [
   {
    "authors": [],
@@ -60,6 +60,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Hydrogen Train Christened \"Burghausen\""
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-24T16:24:15+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-26T01:04:33+00:00",
+   "id": "f6fd54169d914232",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/23/battery/uk-s-humber-bridge-operator-adds-four-kgm-electric-pick-ups-to-its-maintenance-fleet",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "UK’s Humber Bridge Takes Delivery of Four All-Electric KGM Musso Pick-Ups"
   },
   {
    "authors": [],
@@ -75455,6 +75470,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-25T18:40:20+00:00",
+ "updated": "2026-12-26T01:04:33+00:00",
  "version": 2
 }
