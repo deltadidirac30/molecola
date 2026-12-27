@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:41:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:30:59 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Bloom Energy’s Fremont plant expansion could lift capacity toward 5 GW</title>
@@ -95,6 +95,14 @@
       <pubDate>Thu, 24 Dec 2026 17:16:01 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Japan-China EV Venture EMT Targets Spring 2027 Launch of First Electric Minicar</title>
+      <link>https://fuelcellsworks.com/2026/12/23/battery/japan-china-ev-venture-emt-targets-spring-2027-launch-of-first-electric-minicar</link>
+      <guid isPermaLink="false">molecola-2c477f0008d61de5</guid>
+      <pubDate>Thu, 24 Dec 2026 16:32:09 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Japan-China EV Venture EMT Targets Spring 2027 Launch of First Electric Minicar — Fuel Cells Works</description>
     </item>
     <item>
       <title>Hydrogen Train Christened "Burghausen"</title>
@@ -367,14 +375,6 @@
       <pubDate>Wed, 23 Dec 2026 09:59:46 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
       <description>While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without… — arXiv</description>
-    </item>
-    <item>
-      <title>Hydrogen news: European Commission proposes delays to key renewable hydrogen rules</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-news-european-commission-proposes-delays-to-key-renewable-hydrogen-rule/8577356/</link>
-      <guid isPermaLink="false">molecola-abb5c04d9eebfe4c</guid>
-      <pubDate>Wed, 23 Dec 2026 09:02:40 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>The European Commission has proposed changes to the EU’s renewable and low-carbon hydrogen rules, extending the phase-in for additionality and hourly temporal correlation, while opening a six-week feedback period… — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</title>

@@ -1,5 +1,5 @@
 {
- "count": 4294,
+ "count": 4295,
  "items": [
   {
    "authors": [],
@@ -165,6 +165,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-24T16:32:09+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-27T05:31:15+00:00",
+   "id": "2c477f0008d61de5",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/23/battery/japan-china-ev-venture-emt-targets-spring-2027-launch-of-first-electric-minicar",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Japan-China EV Venture EMT Targets Spring 2027 Launch of First Electric Minicar"
   },
   {
    "authors": [],
@@ -75620,6 +75635,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-26T21:41:55+00:00",
+ "updated": "2026-12-27T05:31:15+00:00",
  "version": 2
 }
