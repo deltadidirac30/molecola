@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T06:57:11+00:00",
- "productive": 9,
+ "checked": "2026-12-29T17:08:47+00:00",
+ "productive": 8,
  "total": 16,
  "sources": [
   {
@@ -52,6 +52,14 @@
    "newest": null
   },
   {
+   "slug": "qualenergia",
+   "name": "QualEnergia",
+   "ok": true,
+   "error": null,
+   "count": 0,
+   "newest": null
+  },
+  {
    "slug": "us-doe",
    "name": "US DOE — Energy",
    "ok": true,
@@ -65,7 +73,7 @@
    "ok": true,
    "error": null,
    "count": 40,
-   "newest": "2026-12-23T09:59:46+00:00"
+   "newest": "2026-12-28T12:07:40+00:00"
   },
   {
    "slug": "fchea",
@@ -122,14 +130,6 @@
    "error": null,
    "count": 10,
    "newest": "2026-12-18T12:51:18+00:00"
-  },
-  {
-   "slug": "qualenergia",
-   "name": "QualEnergia",
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "newest": "2026-12-23T08:15:50+00:00"
   }
  ]
 }

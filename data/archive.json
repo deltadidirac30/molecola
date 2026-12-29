@@ -1,5 +1,5 @@
 {
- "count": 4307,
+ "count": 4310,
  "items": [
   {
    "authors": [],
@@ -94,6 +94,21 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-28T15:43:20+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-29T17:08:47+00:00",
+   "id": "121c262f48a5fac4",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/28/battery/malaysia-s-jag-plans-8-9m-land-purchase-to-expand-into-ev-battery-and-solar-panel-recycling",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Malaysia’s JAG Plans $8.9M Land Purchase to Expand Into EV Battery and Solar Panel Recycling"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-28T15:39:00+00:00",
    "excerpt": "",
    "first_seen": "2026-12-29T06:57:11+00:00",
@@ -105,6 +120,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-28T15:22:56+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-29T17:08:47+00:00",
+   "id": "489c6dce6d2e5789",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/26/electric/ev-range-anxiety-falls-by-61-percent-after-drivers-switch-to-electric-cars-us-survey-finds",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "EV Range Anxiety Falls by 61% After Drivers Switch to Electric Cars, US Survey Finds"
   },
   {
    "authors": [],
@@ -180,6 +210,25 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes"
+  },
+  {
+   "authors": [
+    "Lene Marie Grübler",
+    "Martin Klein",
+    "Felix Müsgens"
+   ],
+   "category": "ricerca",
+   "date": "2026-12-28T12:07:40+00:00",
+   "excerpt": "The transition to a renewable energy system requires technologies that provide flexibility across time and space. This study quantifies how battery storage systems and electrolyzers affect transmission expansion…",
+   "first_seen": "2026-12-29T17:08:47+00:00",
+   "id": "9b48c3f5c19b647d",
+   "lang": "en",
+   "link": "https://arxiv.org/abs/2612.44725v1",
+   "manual": null,
+   "paywall": false,
+   "source": "arXiv",
+   "source_slug": "arxiv",
+   "title": "Co-Optimizing Storage, Electrolyzer, and Grid Expansion at Nodal Resolution: Implications for German Transmission Planning"
   },
   {
    "authors": [],
@@ -75815,6 +75864,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-29T06:57:11+00:00",
+ "updated": "2026-12-29T17:08:47+00:00",
  "version": 2
 }

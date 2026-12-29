@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:56:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:08:34 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>China Hydrogen and Fuel Cell News | Weekly Roundup, 20–26 December 2026</title>
@@ -57,12 +57,28 @@
       <description>China Energy Establishes $52M Hydrogen Subsidiary in Inner Mongolia — Fuel Cells Works</description>
     </item>
     <item>
+      <title>Malaysia’s JAG Plans $8.9M Land Purchase to Expand Into EV Battery and Solar Panel Recycling</title>
+      <link>https://fuelcellsworks.com/2026/12/28/battery/malaysia-s-jag-plans-8-9m-land-purchase-to-expand-into-ev-battery-and-solar-panel-recycling</link>
+      <guid isPermaLink="false">molecola-121c262f48a5fac4</guid>
+      <pubDate>Mon, 28 Dec 2026 15:43:20 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Malaysia’s JAG Plans $8.9M Land Purchase to Expand Into EV Battery and Solar Panel Recycling — Fuel Cells Works</description>
+    </item>
+    <item>
       <title>Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination</title>
       <link>https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination</link>
       <guid isPermaLink="false">molecola-b90d5348ecedb080</guid>
       <pubDate>Mon, 28 Dec 2026 15:39:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>EV Range Anxiety Falls by 61% After Drivers Switch to Electric Cars, US Survey Finds</title>
+      <link>https://fuelcellsworks.com/2026/12/26/electric/ev-range-anxiety-falls-by-61-percent-after-drivers-switch-to-electric-cars-us-survey-finds</link>
+      <guid isPermaLink="false">molecola-489c6dce6d2e5789</guid>
+      <pubDate>Mon, 28 Dec 2026 15:22:56 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>EV Range Anxiety Falls by 61% After Drivers Switch to Electric Cars, US Survey Finds — Fuel Cells Works</description>
     </item>
     <item>
       <title>Clean Hydrogen Partnership Awards Celebrate Innovation, Outreach and Leadership</title>
@@ -103,6 +119,14 @@
       <pubDate>Mon, 28 Dec 2026 13:42:37 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Co-Optimizing Storage, Electrolyzer, and Grid Expansion at Nodal Resolution: Implications for German Transmission Planning</title>
+      <link>https://arxiv.org/abs/2612.44725v1</link>
+      <guid isPermaLink="false">molecola-9b48c3f5c19b647d</guid>
+      <pubDate>Mon, 28 Dec 2026 12:07:40 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
+      <description>The transition to a renewable energy system requires technologies that provide flexibility across time and space. This study quantifies how battery storage systems and electrolyzers affect transmission expansion… — arXiv</description>
     </item>
     <item>
       <title>Bloom Energy’s Fremont plant expansion could lift capacity toward 5 GW</title>
@@ -353,22 +377,6 @@
       <description>Hyundai Motor's Fuel Cell Vehicle "Nexo" To Be Introduced by Nihon Kotsu, Taxi Service — Fuel Cells Works</description>
     </item>
     <item>
-      <title>InstaVolt Brings 25 Ultra-Rapid Chargers Online at 16 Premier Inn Hotels</title>
-      <link>https://fuelcellsworks.com/2026/12/22/electric/instavolt-powers-ahead-with-nationwide-premier-inn-ultra-rapid-charging-upgrades</link>
-      <guid isPermaLink="false">molecola-30c219e4f76a3840</guid>
-      <pubDate>Wed, 23 Dec 2026 16:42:57 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>InstaVolt Brings 25 Ultra-Rapid Chargers Online at 16 Premier Inn Hotels — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Hydrogen Afloat Consortium Secures £703,000 [US$900,000] UK Grant for Hydrogen Canal Boat</title>
-      <link>https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat</link>
-      <guid isPermaLink="false">molecola-767302d9d057c85c</guid>
-      <pubDate>Wed, 23 Dec 2026 16:21:30 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Hydrogen Afloat Consortium Secures £703,000 [US$900,000] UK Grant for Hydrogen Canal Boat — Fuel Cells Works</description>
-    </item>
-    <item>
       <title>Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure</title>
       <link>https://arxiv.org/abs/2612.38744v1</link>
       <guid isPermaLink="false">molecola-81e5ead2b37c0bb0</guid>
@@ -439,14 +447,6 @@
       <pubDate>Mon, 14 Dec 2026 18:05:21 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
       <description>The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text scientific papers into 5,550,692 typed device graphs and runs a physics-verified closed research loop over them. Functional devices such as… — arXiv</description>
-    </item>
-    <item>
-      <title>A Space-Time Error Estimator for Compressible Flow Simulation with the Finite Element Method</title>
-      <link>https://arxiv.org/abs/2612.22406v1</link>
-      <guid isPermaLink="false">molecola-386c09c16a1cb0ec</guid>
-      <pubDate>Mon, 14 Dec 2026 14:56:16 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>Compressible flows occur in several phenomena important to industrial applications like cavitation bubbles in rotary pumps, bubble curtains in alkaline water electrolyzers, and combustion sprays in jet engines… — arXiv</description>
     </item>
   </channel>
 </rss>
