@@ -1,5 +1,5 @@
 {
- "count": 4357,
+ "count": 4367,
  "items": [
   {
    "authors": [
@@ -799,6 +799,36 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-30T07:02:34+00:00",
+   "excerpt": "BDEW has urged Germany to make its 2027 CCfD round more flexible for hydrogen and CO₂ infrastructure, calling for longer-term hydrogen support, multi-supplier procurement and adaptable contracts. The ministry’s final…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "d9753f07695ace25",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-bdew-urges-longer-term-support-and-flexible-rules-in-germany-s-202/8577403/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "BDEW urges longer-term support and flexible rules in Germany’s 2027 CCfD round"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-30T07:02:21+00:00",
+   "excerpt": "Omterra says it wants to sell its Transformation of Industry division as one unit, keeping industrial steam turbines, compressors and hydrogen electrolyzers together in a proposed sale that is not yet completed.",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "723ace07a925e6a0",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-omterra-plans-whole-unit-sale-of-its-transformation-of-industry-di/8577402/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: Omterra plans whole-unit sale of its Transformation of Industry division"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-29T17:01:35+00:00",
    "excerpt": "",
    "first_seen": "2026-12-29T23:27:45+00:00",
@@ -990,6 +1020,36 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Marine Fuel Cells Already Viable for Auxiliary Power: DNV"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-29T06:03:59+00:00",
+   "excerpt": "KAIST, AIST and LLNL report a TiNx-coated hydrogen-storage alloy that absorbed hydrogen nearly two orders of magnitude faster in a test gas containing 10 mol% carbon dioxide, while retaining 97% of its storage…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "87a71345e8c1cb75",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-kaist-aist-and-llnl-report-impurity-tolerant-hydrogen-storage-coat/8577395/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "KAIST, AIST and LLNL report impurity-tolerant hydrogen storage coating"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-28T17:03:34+00:00",
+   "excerpt": "Hong Kong’s hydrogen working group has given agreement-in-principle to 43 trial applications, while the government says some projects are already operating and regulatory work is moving toward a 2027 framework.",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "022802d85ee423c1",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hong-kong-hydrogen-news-43-trial-applications-move-into-a-wider-hydrogen-infrast/8577391/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hong Kong hydrogen news: 43 trial applications move into a wider hydrogen infrastructure push"
   },
   {
    "authors": [],
@@ -1219,6 +1279,96 @@
    "source": "arXiv",
    "source_slug": "arxiv",
    "title": "Co-Optimizing Storage, Electrolyzer, and Grid Expansion at Nodal Resolution: Implications for German Transmission Planning"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-28T05:03:23+00:00",
+   "excerpt": "MinTech disclosed a KRW 3.4 billion contract to supply an electrochemical evaluation system for SOFC stack-module testing to Pureun Technology Energy. The deal runs through 13 December 2027 and is a testing-equipment…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "d7148559c918c173",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/mintech-pushes-into-hydrogen-fuel-cell-news-with-krw-3-4-billion-sofc-evaluation/8577389/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "MinTech pushes into hydrogen fuel cell news with KRW 3.4 billion SOFC evaluation order"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-28T05:01:34+00:00",
+   "excerpt": "AleaSoft Energy Forecasting says higher natural-gas prices can improve the relative economics of green hydrogen, but electricity costs and electrolyser operating hours still decide whether projects are viable. The…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "a5b715718e626968",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-aleasoft-says-high-gas-prices-support-green-hydrogen-but-power-cos/8577388/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: AleaSoft says high gas prices support green hydrogen, but power costs still decide viability"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-27T16:01:35+00:00",
+   "excerpt": "Union Minister Pralhad Joshi said at the Green Hydrogen Summit 2026 in Amaravati that the Centre was willing to partner with Andhra Pradesh on a commercial project involving 20–25 hydrogen-powered buses within the next…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "8a6554007ff212c9",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-andhra-pradesh-summit-sees-centre-offer-on-20-25-hydroge/8577386/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen fuel cell news: Andhra Pradesh summit sees Centre offer on 20–25 hydrogen buses"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-27T03:06:03+00:00",
+   "excerpt": "Ryze Power has helped lead H2-to-Site, a UK government-backed project that tested modular hydrogen refuelling for construction machinery at live sites. DESNZ’s final report says the trial used 7,600 kg of hydrogen…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "741e38c0e9c14757",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-ryze-led-h2-to-site-tests-modular-refuelling-for-construction-mach/8577385/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Ryze-led H2-to-Site tests modular refuelling for construction machinery"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-27T03:03:07+00:00",
+   "excerpt": "Moravian-Silesian Region officials visited Extremadura to study a public land databank and hydrogen projects, with the goal of adapting the geospatial method for future hydrogen site screening at home.",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "30fb6f7cbe6527b2",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/hydrogen-news-moravian-silesian-region-studies-extremadura-s-land-databank-for-g/8577383/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Hydrogen news: Moravian-Silesian Region studies Extremadura’s land databank for green hydrogen planning"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-27T03:02:35+00:00",
+   "excerpt": "Oman’s Ministry of Energy and Minerals has opened a 2027 bid round for three geological hydrogen exploration blocks totaling 4,304 square kilometres. The areas are in the Al Hajar Mountains, foothills and the Sharqiyah…",
+   "first_seen": "2026-12-30T14:06:17+00:00",
+   "id": "ca4b2dc2d3dc8a1d",
+   "lang": "en",
+   "link": "https://www.hydrogenfuelnews.com/oman-opens-hydrogen-news-bid-round-for-geological-hydrogen-exploration/8577381/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Fuel News",
+   "source_slug": "hydrogen-fuel-news",
+   "title": "Oman opens hydrogen news bid round for geological hydrogen exploration"
   },
   {
    "authors": [],
@@ -4718,7 +4868,7 @@
    "authors": [],
    "category": "industria",
    "date": "2026-12-12T10:00:00+00:00",
-   "excerpt": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security.",
+   "excerpt": "Reolum has selected US-based Electric Hydrogen (EH2) to supply a 200 MW electrolyzer system for La Robla Green, its renewable fuels complex in León, Spain. Electric Hydrogen will supply two...",
    "first_seen": "2026-12-12T14:41:11+00:00",
    "id": "5493cd734fcccefe",
    "lang": "en",
@@ -76769,6 +76919,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-30T06:03:16+00:00",
+ "updated": "2026-12-30T14:06:17+00:00",
  "version": 2
 }

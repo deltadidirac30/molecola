@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:02:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:05:46 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode</title>
@@ -87,6 +87,22 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>Engineering Modelling, Analysis and Simulation — OpenAlex</description>
+    </item>
+    <item>
+      <title>BDEW urges longer-term support and flexible rules in Germany’s 2027 CCfD round</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-bdew-urges-longer-term-support-and-flexible-rules-in-germany-s-202/8577403/</link>
+      <guid isPermaLink="false">molecola-d9753f07695ace25</guid>
+      <pubDate>Wed, 30 Dec 2026 07:02:34 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>BDEW has urged Germany to make its 2027 CCfD round more flexible for hydrogen and CO₂ infrastructure, calling for longer-term hydrogen support, multi-supplier procurement and adaptable contracts. The ministry’s final… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: Omterra plans whole-unit sale of its Transformation of Industry division</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-omterra-plans-whole-unit-sale-of-its-transformation-of-industry-di/8577402/</link>
+      <guid isPermaLink="false">molecola-723ace07a925e6a0</guid>
+      <pubDate>Wed, 30 Dec 2026 07:02:21 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Omterra says it wants to sell its Transformation of Industry division as one unit, keeping industrial steam turbines, compressors and hydrogen electrolyzers together in a proposed sale that is not yet completed. — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>Holthausen Doubles to 3.5 MW — Small Numbers, Real Hydrogen, Actual Customers</title>
@@ -191,6 +207,22 @@
       <pubDate>Tue, 29 Dec 2026 13:39:21 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Marine Fuel Cells Already Viable for Auxiliary Power: DNV — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>KAIST, AIST and LLNL report impurity-tolerant hydrogen storage coating</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-kaist-aist-and-llnl-report-impurity-tolerant-hydrogen-storage-coat/8577395/</link>
+      <guid isPermaLink="false">molecola-87a71345e8c1cb75</guid>
+      <pubDate>Tue, 29 Dec 2026 06:03:59 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>KAIST, AIST and LLNL report a TiNx-coated hydrogen-storage alloy that absorbed hydrogen nearly two orders of magnitude faster in a test gas containing 10 mol% carbon dioxide, while retaining 97% of its storage… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hong Kong hydrogen news: 43 trial applications move into a wider hydrogen infrastructure push</title>
+      <link>https://www.hydrogenfuelnews.com/hong-kong-hydrogen-news-43-trial-applications-move-into-a-wider-hydrogen-infrast/8577391/</link>
+      <guid isPermaLink="false">molecola-022802d85ee423c1</guid>
+      <pubDate>Mon, 28 Dec 2026 17:03:34 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Hong Kong’s hydrogen working group has given agreement-in-principle to 43 trial applications, while the government says some projects are already operating and regulatory work is moving toward a 2027 framework. — Hydrogen Fuel News</description>
     </item>
     <item>
       <title>China Hydrogen and Fuel Cell News | Weekly Roundup, 20–26 December 2026</title>
@@ -305,6 +337,54 @@
       <description>India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes — Fuel Cells Works</description>
     </item>
     <item>
+      <title>MinTech pushes into hydrogen fuel cell news with KRW 3.4 billion SOFC evaluation order</title>
+      <link>https://www.hydrogenfuelnews.com/mintech-pushes-into-hydrogen-fuel-cell-news-with-krw-3-4-billion-sofc-evaluation/8577389/</link>
+      <guid isPermaLink="false">molecola-d7148559c918c173</guid>
+      <pubDate>Mon, 28 Dec 2026 05:03:23 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>MinTech disclosed a KRW 3.4 billion contract to supply an electrochemical evaluation system for SOFC stack-module testing to Pureun Technology Energy. The deal runs through 13 December 2027 and is a testing-equipment… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: AleaSoft says high gas prices support green hydrogen, but power costs still decide viability</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-aleasoft-says-high-gas-prices-support-green-hydrogen-but-power-cos/8577388/</link>
+      <guid isPermaLink="false">molecola-a5b715718e626968</guid>
+      <pubDate>Mon, 28 Dec 2026 05:01:34 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>AleaSoft Energy Forecasting says higher natural-gas prices can improve the relative economics of green hydrogen, but electricity costs and electrolyser operating hours still decide whether projects are viable. The… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen fuel cell news: Andhra Pradesh summit sees Centre offer on 20–25 hydrogen buses</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-andhra-pradesh-summit-sees-centre-offer-on-20-25-hydroge/8577386/</link>
+      <guid isPermaLink="false">molecola-8a6554007ff212c9</guid>
+      <pubDate>Sun, 27 Dec 2026 16:01:35 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Union Minister Pralhad Joshi said at the Green Hydrogen Summit 2026 in Amaravati that the Centre was willing to partner with Andhra Pradesh on a commercial project involving 20–25 hydrogen-powered buses within the next… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Ryze-led H2-to-Site tests modular refuelling for construction machinery</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-ryze-led-h2-to-site-tests-modular-refuelling-for-construction-mach/8577385/</link>
+      <guid isPermaLink="false">molecola-741e38c0e9c14757</guid>
+      <pubDate>Sun, 27 Dec 2026 03:06:03 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Ryze Power has helped lead H2-to-Site, a UK government-backed project that tested modular hydrogen refuelling for construction machinery at live sites. DESNZ’s final report says the trial used 7,600 kg of hydrogen… — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Hydrogen news: Moravian-Silesian Region studies Extremadura’s land databank for green hydrogen planning</title>
+      <link>https://www.hydrogenfuelnews.com/hydrogen-news-moravian-silesian-region-studies-extremadura-s-land-databank-for-g/8577383/</link>
+      <guid isPermaLink="false">molecola-30fb6f7cbe6527b2</guid>
+      <pubDate>Sun, 27 Dec 2026 03:03:07 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Moravian-Silesian Region officials visited Extremadura to study a public land databank and hydrogen projects, with the goal of adapting the geospatial method for future hydrogen site screening at home. — Hydrogen Fuel News</description>
+    </item>
+    <item>
+      <title>Oman opens hydrogen news bid round for geological hydrogen exploration</title>
+      <link>https://www.hydrogenfuelnews.com/oman-opens-hydrogen-news-bid-round-for-geological-hydrogen-exploration/8577381/</link>
+      <guid isPermaLink="false">molecola-ca4b2dc2d3dc8a1d</guid>
+      <pubDate>Sun, 27 Dec 2026 03:02:35 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
+      <description>Oman’s Ministry of Energy and Minerals has opened a 2027 bid round for three geological hydrogen exploration blocks totaling 4,304 square kilometres. The areas are in the Al Hajar Mountains, foothills and the Sharqiyah… — Hydrogen Fuel News</description>
+    </item>
+    <item>
       <title>Bloom Energy’s Fremont plant expansion could lift capacity toward 5 GW</title>
       <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-fremont-plant-expansion-could-lift-capaci/8577375/</link>
       <guid isPermaLink="false">molecola-ce6f0bf38e0ff7d4</guid>
@@ -367,86 +447,6 @@
       <pubDate>Fri, 25 Dec 2026 00:04:10 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
       <description>TE H2, TotalEnergies, CIP and A.P. Møller Capital are still developing the proposed Chbika green hydrogen and ammonia project in Morocco, with the government saying the preliminary phase of Chbika 1 is complete and… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold</title>
-      <link>https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold</link>
-      <guid isPermaLink="false">molecola-25a057d30396d2b1</guid>
-      <pubDate>Thu, 24 Dec 2026 17:37:37 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein</title>
-      <link>https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein</link>
-      <guid isPermaLink="false">molecola-8db39549e7658da1</guid>
-      <pubDate>Thu, 24 Dec 2026 17:31:07 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility</title>
-      <link>https://fuelcellsworks.com/2026/12/09/electrolyzer/pulsenics-completes-stack-quality-rollout-at-europe-s-largest-soec-manufacturing-facility</link>
-      <guid isPermaLink="false">molecola-c476b5c5fa47877a</guid>
-      <pubDate>Thu, 24 Dec 2026 17:16:01 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Japan-China EV Venture EMT Targets Spring 2027 Launch of First Electric Minicar</title>
-      <link>https://fuelcellsworks.com/2026/12/23/battery/japan-china-ev-venture-emt-targets-spring-2027-launch-of-first-electric-minicar</link>
-      <guid isPermaLink="false">molecola-2c477f0008d61de5</guid>
-      <pubDate>Thu, 24 Dec 2026 16:32:09 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Japan-China EV Venture EMT Targets Spring 2027 Launch of First Electric Minicar — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Hydrogen Train Christened "Burghausen"</title>
-      <link>https://fuelcellsworks.com/2026/12/23/fuel-cells/hydrogen-train-christened-burghausen</link>
-      <guid isPermaLink="false">molecola-ebf1092f669343c8</guid>
-      <pubDate>Thu, 24 Dec 2026 16:28:12 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Hydrogen Train Christened "Burghausen" — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>UK’s Humber Bridge Takes Delivery of Four All-Electric KGM Musso Pick-Ups</title>
-      <link>https://fuelcellsworks.com/2026/12/23/battery/uk-s-humber-bridge-operator-adds-four-kgm-electric-pick-ups-to-its-maintenance-fleet</link>
-      <guid isPermaLink="false">molecola-f6fd54169d914232</guid>
-      <pubDate>Thu, 24 Dec 2026 16:24:15 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>UK’s Humber Bridge Takes Delivery of Four All-Electric KGM Musso Pick-Ups — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery</title>
-      <link>https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery</link>
-      <guid isPermaLink="false">molecola-f0f4028308fae8ed</guid>
-      <pubDate>Thu, 24 Dec 2026 16:10:41 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Kia EV3 Outsells EV6 in November as US Sales Reach 2,392</title>
-      <link>https://fuelcellsworks.com/2026/12/23/electric/kia-ev3-outsells-ev6-in-november-as-us-sales-reach-2-392</link>
-      <guid isPermaLink="false">molecola-441bb0ca3a114999</guid>
-      <pubDate>Thu, 24 Dec 2026 16:09:01 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Kia EV3 Outsells EV6 in November as US Sales Reach 2,392 — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Toyota’s US Electric Vehicle Sales Surge 183% Despite Wider Market Downturn</title>
-      <link>https://fuelcellsworks.com/2026/12/23/electric/toyota-s-us-electric-vehicle-sales-surge-183-percent-despite-wider-market-downturn</link>
-      <guid isPermaLink="false">molecola-17dfd82b1007a233</guid>
-      <pubDate>Thu, 24 Dec 2026 16:03:58 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Toyota’s US Electric Vehicle Sales Surge 183% Despite Wider Market Downturn — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment</title>
-      <link>https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment</link>
-      <guid isPermaLink="false">molecola-ade081eda54047a9</guid>
-      <pubDate>Thu, 24 Dec 2026 16:02:03 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment — Fuel Cells Works</description>
     </item>
   </channel>
 </rss>
