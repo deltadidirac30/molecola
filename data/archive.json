@@ -1,6 +1,801 @@
 {
- "count": 4321,
+ "count": 4357,
  "items": [
+  {
+   "authors": [
+    "Junyue Luo",
+    "Yu Ge",
+    "Wei Qin",
+    "Xingru Chen",
+    "Jia Zhang",
+    "Guangzheng Xu"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Chemical Communications",
+   "first_seen": "2026-12-11T05:46:19+00:00",
+   "id": "19e7aa8583e67595",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6cc07417k",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode"
+  },
+  {
+   "authors": [
+    "Shun Li",
+    "Yali Wang",
+    "Weibo Shao",
+    "Xiaoxue Song",
+    "Xinyan Di",
+    "Qijun Li"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Nanoscale",
+   "first_seen": "2026-12-08T18:07:23+00:00",
+   "id": "9a1072ae347fb798",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6nr03794a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Oxygen vacancy engineering in Bi 2 O 2 Se nanosheets boosts piezocatalytic hydrogen peroxide production"
+  },
+  {
+   "authors": [
+    "Yanxiao Fan",
+    "Jiawei Li",
+    "Dan Zeng",
+    "Zhengxian Yin",
+    "Yong Xiong",
+    "Yang QingSong"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Food & Function",
+   "first_seen": "2026-12-05T20:20:35+00:00",
+   "id": "ec3337102ff8f3e4",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fo03502g",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Complexation with bovine serum albumin stabilizes vine tea flavonoids and enhances their lipid-modulating efficacy in mice fed a high-fat diet"
+  },
+  {
+   "authors": [
+    "Петкова Ани Петровна",
+    "V. A. Zlotin",
+    "V. S. Borisova"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "International Journal of Engineering",
+   "first_seen": "2026-10-05T14:26:33+00:00",
+   "id": "0f9cb91598544390",
+   "lang": "en",
+   "link": "https://doi.org/10.5829/ije.2027.40.04a.22",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Reducing Hydrogen Diffusion Losses by Modification of Fluoroplastic Barrier Coatings for Increasing Efficiency and Safety of Hydrogen Transportation"
+  },
+  {
+   "authors": [
+    "Joydeep Ray",
+    "Pallav Mondal",
+    "Saood Khan",
+    "Johndeep Kalita",
+    "Sourav Laha",
+    "Soumya Jyoti Ray"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "0c3498a72b9d2975",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta08533d",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dual functional atomically precise silver cluster assemblies with interfacial resistance modulation for memory computing and ureaassisted electrocatalytic green hydrogen production"
+  },
+  {
+   "authors": [
+    "Shuo Tian",
+    "Zetao Ma",
+    "Jie Shu",
+    "Kang Bie",
+    "Changhong Wu",
+    "Caijun Jiang"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Energy Engineering",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "d406ca4d7782881f",
+   "lang": "en",
+   "link": "https://doi.org/10.32604/ee.2026.078142",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A Coordinated Control Strategy for an Off-Grid DC Microgrid Coupling PV and AWE Hydrogen Production"
+  },
+  {
+   "authors": [
+    "Axel Rigoulet",
+    "Thibault Rafaïdeen",
+    "Teko Wilhelmin Napporn",
+    "Christophe Coutanceau"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "e56f0cba469cd463",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00078a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Glucose electrooxidation reaction on Ni-based nanocatalysts for replacing OER in alkaline electrolyser"
+  },
+  {
+   "authors": [
+    "Ryo Kanemoto",
+    "Aleksandr Bashkatov",
+    "Sunghak Park",
+    "Jeffery A. Wood",
+    "Marc T. M. Koper",
+    "Detlef Lohse"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "77a5cbc890f4185b",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00106h",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Electrocatalytic performance enhancement through coalescence-induced bubble dynamics: the case of the anode"
+  },
+  {
+   "authors": [
+    "Chandraleka Viswanaath Shanthamani",
+    "Olga N. Shebanova",
+    "Thomas Karagiannis",
+    "Aran Rafferty",
+    "Raman Bekarevich",
+    "Maria Veronica Sofianos"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "cf35e9aa12c7e981",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00081a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "From amorphous to crystalline: the impact of crystallisation on iron–nickel boride electrocatalysts"
+  },
+  {
+   "authors": [
+    "Diego Giuseppe Romano",
+    "Mattia Barbarino",
+    "Giovanni Fasulo",
+    "Etienne Guillame Behar",
+    "Ondrej Kotaba"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Engineering Modelling, Analysis and Simulation",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "77182ea3d2ef132b",
+   "lang": "en",
+   "link": "https://doi.org/10.59972/z9nr2eq2",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Conceptual Evaluation for a Novel Green Aircraft Powered by Liquid Hydrogen and Fuel Cells"
+  },
+  {
+   "authors": [
+    "John Andresen",
+    "Manuel Ojeda",
+    "Gift Udoh"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "0e4ea5007a6f6a0b",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00083e",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Induction heated catalysts systems for intermittent power to hydrocarbons and hydrogen"
+  },
+  {
+   "authors": [
+    "Mark Potter",
+    "Luís Pinho",
+    "Kathryn Ellen Toghill"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "0fa0dcda751ebc9a",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00117c",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Electrolysis without electrodes: thermodynamic and kinetic insights into decoupled alkaline water electrolysis"
+  },
+  {
+   "authors": [
+    "Matthew Keenan",
+    "Alec Davies",
+    "Subhasish Mukerjee",
+    "Caroline Hargrove"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "028459acf6b790d5",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00072j",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Metal supported solid oxide technology for green hydrogen and sustainable electrofuels and electrochemicals"
+  },
+  {
+   "authors": [
+    "Kensei Tsuburaya",
+    "Akash Raman",
+    "Stefan Schlautmann",
+    "Keisuke Obata",
+    "Kazuhiro Takanabe",
+    "David Fernández Rivas"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "940092ad82027cf4",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00127k",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Preferential nucleation sites regulate hydrogen bubble evolution on mesh electrodes"
+  },
+  {
+   "authors": [
+    "Kou Kikuchi",
+    "Mahito Atobe",
+    "Naoki Shida"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "ce269050aba09166",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00074f",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers"
+  },
+  {
+   "authors": [
+    "Yutong Lei",
+    "Zhongchao Yang",
+    "Xingyu Liu",
+    "Mingtao Tang",
+    "Mingchen Yao"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Energy Engineering",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "351e4dea7661e73f",
+   "lang": "en",
+   "link": "https://doi.org/10.32604/ee.2026.082598",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Techno-Economic and Life Cycle Assessment for a Hydrogen Production System Using Renewable Energy"
+  },
+  {
+   "authors": [
+    "Eleni Menou Aikateriniadou",
+    "Connor Deacon-Price",
+    "Nina Chen",
+    "Myrthe Zwart",
+    "Didjay F. Bruggeman",
+    "Amanda Cristina Garcia"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "c21dcfe5948d476b",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00073h",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Competing pathways in electrocarboxylation on copper electrodes: defining reactivity regimes through substrate activation and CO 2 reduction"
+  },
+  {
+   "authors": [
+    "Muhammad Nazim Lakhan",
+    "S. Amanda Ekanayake",
+    "Xiaoli Zhang",
+    "Hamidreza Arandiyan",
+    "Rachel A. Caruso"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "b9f8edb13561f750",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00095a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Nitrogen-doped iron-cobalt alloy and tungsten oxide heterostructures: active electrocatalysts for alkaline hydrogen evolution"
+  },
+  {
+   "authors": [
+    "Ziling Liu",
+    "Yadong Bi",
+    "Jipeng Wang",
+    "Yan-Ping Shi",
+    "Yongjing Zhang",
+    "Xinli Tong"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Reaction Chemistry & Engineering",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "1d3aa6de2fc53505",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6re00334f",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Valorization of bio-derived aldehydes: selectivity-adjustable and external hydrogen-free reduction of citronellal with a high entropy catalyst"
+  },
+  {
+   "authors": [
+    "Saeid Faraji",
+    "Radomir I. Slavchov",
+    "David C. Madden",
+    "Thomas de Cazenove",
+    "Johannes Sonke",
+    "Stuart Matthew Clarke"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Physical Chemistry Chemical Physics",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "15ae10b12ece7109",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6cp03502g",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Dimerization of decanoic acid in mixtures of cyclohexane and dioxane: FTIR and density studies"
+  },
+  {
+   "authors": [
+    "Alexander Babich",
+    "Xuegeng Yang",
+    "Gerd Mutschke",
+    "Aleksandr Bashkatov",
+    "Hannes Rox",
+    "Sascha Heitkam"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "c1b6bbf367ce02a9",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00112b",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Shear-flow-driven bubble growth and detachment under microgravity"
+  },
+  {
+   "authors": [
+    "Dan Zhang",
+    "Xiaoxin Yang",
+    "Jingcui Huang",
+    "Jingjing Liu",
+    "Li Peng",
+    "刘敏敏"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Catalysis Science & Technology",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "16afafde14d4a63a",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6cy01003b",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hierarchical coral spherical NiFe-LDH@Co-CH nanostructures as robust bifunctional electrocatalysts for water electrolysis to generate hydrogen"
+  },
+  {
+   "authors": [
+    "Camilla Tossi",
+    "Sousan Salehi",
+    "Dikshita Bhattacharyya",
+    "Katharina Brinkert"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Faraday Discussions",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "ad425b6ccf7d2745",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6fd00125d",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Effects of microgravity on the photoelectrodeposition of Rh electrocatalyst nanoparticles and on the diffusion coefficient of the Rh 3+ ions in the precursor electrolyte"
+  },
+  {
+   "authors": [
+    "Md. Anas Bin Hossen",
+    "Md Kaab Bin Hossen"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Materials Advances",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "d8e65abd19c821b9",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ma00875e",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "First-principles investigation of structural, electronic, optical and hydrogen storage properties of Na 2 Li(Al 1− x Ga x)H 6 (x = 0, 0.25, 1) double hydride perovskites"
+  },
+  {
+   "authors": [
+    "Candice Divine-Ayela",
+    "Matteo Salvalaglio",
+    "Alberto Striolo"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Physical Chemistry Chemical Physics",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "d83feb4371dd489a",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6cp01332e",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Linking length to strength: a molecular dynamics perspective on the mechanical and barrier properties of polydisperse polyethylene systems for hydrogen storage"
+  },
+  {
+   "authors": [
+    "Syed Asim Ali",
+    "Zakir Ullah",
+    "Iqra Sadiq",
+    "Mohammad Usman",
+    "Tokeer Ahmad",
+    "Zain Hassan Yamani"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "161ed8aad5bd0ae2",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta07630k",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Bimetallic Ni–Co-substituted SrFeO 3 as multifunctional catalysts for ammonia decomposition, oxidation and hydrogen evolution"
+  },
+  {
+   "authors": [
+    "Rui Yang",
+    "Xin Zhao",
+    "Hai Lin",
+    "Haoxuan Sun",
+    "Xinquan Shen",
+    "Sidi Fan"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "0fa91a254afff24e",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta07984a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Hydrogen-bonding engineering to boost high-temperature energy storage in all-organic composite dielectrics"
+  },
+  {
+   "authors": [
+    "Stephen O. Otieno",
+    "L. Scott Blankenship",
+    "Ana Fernández‐Lera",
+    "Francisco Javier Ayllon",
+    "Ana Arenillas",
+    "Marta Sevilla"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Materials Advances",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "300a2662fe2c5c94",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ma01305h",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Tailoring the porosity of activated carbons for enhanced hydrogen storage via rational control of precursor O/C and N/C ratios"
+  },
+  {
+   "authors": [
+    "Zoraiz Arshad",
+    "Muhammad Tahir"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "c3051b9b510c622a",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta06236a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "MXenes vs. graphene for electrocatalytic H 2 S splitting: a comparative review of current progress, future prospects, and the road to next-generation electrocatalysts"
+  },
+  {
+   "authors": [
+    "Lijin Chen",
+    "Mark Shannon",
+    "Yuxuan Zhang",
+    "Praveen Linga",
+    "Mi Tian",
+    "Fei Wang"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Industrial Chemistry and Materials",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "9a6cebe04d6478c8",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6im00341a",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Unlocking hydrogen hydrate storage through hierarchical structure-scale synergy in architected PEGDA hydrogels"
+  },
+  {
+   "authors": [
+    "Yaxing Li",
+    "Ze Yuan Fan",
+    "Liu Shiling S l Liu",
+    "Ye Hao H Ye",
+    "Yu Xie",
+    "Kai Yang K Yang"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Chemical Science",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "7fcf98e4f6a1255e",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6sc07606h",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Coupling ion intercalation and surface grafting in poly(triazine imide)/MXene architectures to drive a “push–pull” effect for high-yield H 2 O 2 synthesis"
+  },
+  {
+   "authors": [
+    "YongJun Cho",
+    "HyeonJi Kim",
+    "Aqil Jamal",
+    "Eun Seon Cho"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "59c895bcd51cc073",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta07062k",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Miscibility-driven interfacial engineering enables durable and rapid hydrogen storage in nanoporous Mg"
+  },
+  {
+   "authors": [
+    "Felix Kurz",
+    "Michael Alders",
+    "Michael Geißelbrecht",
+    "Peter Wasserscheid",
+    "Franziska Auer"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Catalysis Science & Technology",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "2dac592b9aeb036d",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6cy00851h",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Support effects on the Pt-catalyzed, reversible hydrogenation/dehydrogenation of benzyltoluene/perhydro benzyltoluene for hydrogen storage"
+  },
+  {
+   "authors": [
+    "Zhengyi Huang",
+    "Kang Xiao"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "67f22c5601405341",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta09297g",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Anode materials for aqueous ammonium-ion batteries: hydrogen-bond-driven ammonium storage mechanisms, material systems, and potential regulation"
+  },
+  {
+   "authors": [
+    "胡华洲",
+    "Linbo Lu",
+    "Xiaoxuan Zhang",
+    "Lei Liu",
+    "Qingjun Chen"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "706ac9c33cd126d3",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta08612h",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Tuning hydrogen storage in V-based alloys via Cu substitution"
+  },
+  {
+   "authors": [
+    "Emerson C. Kohlrausch",
+    "Oscar Cabezuelo",
+    "Sadegh Ghaderzadegh",
+    "Thomas J. A. Slater",
+    "Valmor Roberto Mastelaro",
+    "Gabriel Abarca"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Nanoscale",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "16146d0307166059",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6nr03002e",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Assembly of single-layer nickel hydroxide on graphitic carbon nitride for photocatalytic hydrogen evolution"
+  },
+  {
+   "authors": [
+    "Shao‐Lan Zheng",
+    "Huimin Xu",
+    "Xiaoqi Gong",
+    "Yu Pan",
+    "Hongrui Zhu",
+    "Chen-Yu Song"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Materials Chemistry A",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "75a30ca790108e91",
+   "lang": "en",
+   "link": "https://doi.org/10.1039/d6ta05422f",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Tungsten-doped and sulfate-anchored metal–organic frameworks: tailoring surface reconstruction for robust and efficient oxygen evolution electrocatalysis"
+  },
+  {
+   "authors": [
+    "H. P. Sumathi",
+    "N. P. Hemalatha",
+    "K. J. Shilpashree",
+    "K. M. Neha",
+    "Nagaraju Rajendraprasad"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "RASAYAN Journal of Chemistry",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "e0c89672de78e369",
+   "lang": "en",
+   "link": "https://doi.org/10.31788/rjc.2027.2019972",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "ADSORPTION OF MALACHITE GREENANDINDIGOCARMINE DYES FROM AQUEOUS SOLUTIONS ANDWATERUSING MODIFIED COWPEA HUSK"
+  },
   {
    "authors": [],
    "category": "industria",
@@ -45,6 +840,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "China Ships First Green Hydrogen-Based Methanol to Europe From World’s Largest Plant"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-29T15:36:41+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "1d3079200b1e5274",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/28/battery/argentina-proposes-10-year-ban-on-china-built-evs-as-government-approves-50-000-tariff-free-vehicle-imports-for-2027",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Argentina Proposes 10-Year Ban on China-Built EVs as Government Approves 50,000 Tariff-Free Vehicle Imports for 2027"
   },
   {
    "authors": [],
@@ -105,6 +915,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "South Korea Considers Shifting Hydrogen Policy From Passenger Cars to Buses and Trucks"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-29T14:37:13+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-30T06:03:16+00:00",
+   "id": "6c445ba05947ff68",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/29/battery/canada-opens-c-1-billion-funding-round-for-zero-emission-buses-and-public-transit-infrastructure",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Canada Opens C$1 Billion Funding Round for Zero-Emission Buses and Public Transit Infrastructure"
   },
   {
    "authors": [],
@@ -5497,28 +6322,6 @@
   },
   {
    "authors": [
-    "Junyue Luo",
-    "Yu Ge",
-    "Wei Qin",
-    "Xingru Chen",
-    "Jia Zhang",
-    "Guangzheng Xu"
-   ],
-   "category": "ricerca",
-   "date": "2026-12-09T00:00:00+00:00",
-   "excerpt": "Chemical Communications",
-   "first_seen": "2026-12-11T05:46:19+00:00",
-   "id": "19e7aa8583e67595",
-   "lang": "en",
-   "link": "https://doi.org/10.1039/d6cc07417k",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode"
-  },
-  {
-   "authors": [
     "Austin Fehr",
     "Enina A. Egiebor",
     "Chongwen Li",
@@ -6463,28 +7266,6 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Data-Driven Bio-Inspired Charge Regulation of Catalyst/Ionomer Interfaces for Efficient Acidic Water Electrolysis"
-  },
-  {
-   "authors": [
-    "Shun Li",
-    "Yali Wang",
-    "Weibo Shao",
-    "Xiaoxue Song",
-    "Xinyan Di",
-    "Qijun Li"
-   ],
-   "category": "ricerca",
-   "date": "2026-12-07T00:00:00+00:00",
-   "excerpt": "Nanoscale",
-   "first_seen": "2026-12-08T18:07:23+00:00",
-   "id": "9a1072ae347fb798",
-   "lang": "en",
-   "link": "https://doi.org/10.1039/d6nr03794a",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Oxygen vacancy engineering in Bi 2 O 2 Se nanosheets boosts piezocatalytic hydrogen peroxide production"
   },
   {
    "authors": [
@@ -8208,28 +8989,6 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "Mass and Charge Transport Modeling, Multiphysics Scaling, and Architectural Design in Electrochemical Batteries: A Comprehensive Review"
-  },
-  {
-   "authors": [
-    "Yanxiao Fan",
-    "Jiawei Li",
-    "Dan Zeng",
-    "Zhengxian Yin",
-    "Yong Xiong",
-    "Yang QingSong"
-   ],
-   "category": "ricerca",
-   "date": "2026-12-04T00:00:00+00:00",
-   "excerpt": "Food & Function",
-   "first_seen": "2026-12-05T20:20:35+00:00",
-   "id": "ec3337102ff8f3e4",
-   "lang": "en",
-   "link": "https://doi.org/10.1039/d6fo03502g",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Complexation with bovine serum albumin stabilizes vine tea flavonoids and enhances their lipid-modulating efficacy in mice fed a high-fat diet"
   },
   {
    "authors": [
@@ -47541,25 +48300,6 @@
   },
   {
    "authors": [
-    "Петкова Ани Петровна",
-    "V. A. Zlotin",
-    "V. S. Borisova"
-   ],
-   "category": "ricerca",
-   "date": "2026-10-04T00:00:00+00:00",
-   "excerpt": "International Journal of Engineering",
-   "first_seen": "2026-10-05T14:26:33+00:00",
-   "id": "0f9cb91598544390",
-   "lang": "en",
-   "link": "https://doi.org/10.5829/ije.2027.40.04a.22",
-   "manual": null,
-   "paywall": false,
-   "source": "OpenAlex",
-   "source_slug": "openalex",
-   "title": "Reducing Hydrogen Diffusion Losses by Modification of Fluoroplastic Barrier Coatings for Increasing Efficiency and Safety of Hydrogen Transportation"
-  },
-  {
-   "authors": [
     "Kazem Emdadi",
     "Majid Gandomkar",
     "Javad Nikoukar"
@@ -76029,6 +76769,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-29T23:27:45+00:00",
+ "updated": "2026-12-30T06:03:16+00:00",
  "version": 2
 }

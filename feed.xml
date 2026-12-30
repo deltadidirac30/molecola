@@ -6,8 +6,88 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:27:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:02:36 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode</title>
+      <link>https://doi.org/10.1039/d6cc07417k</link>
+      <guid isPermaLink="false">molecola-19e7aa8583e67595</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Chemical Communications — OpenAlex</description>
+    </item>
+    <item>
+      <title>Oxygen vacancy engineering in Bi 2 O 2 Se nanosheets boosts piezocatalytic hydrogen peroxide production</title>
+      <link>https://doi.org/10.1039/d6nr03794a</link>
+      <guid isPermaLink="false">molecola-9a1072ae347fb798</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Nanoscale — OpenAlex</description>
+    </item>
+    <item>
+      <title>Complexation with bovine serum albumin stabilizes vine tea flavonoids and enhances their lipid-modulating efficacy in mice fed a high-fat diet</title>
+      <link>https://doi.org/10.1039/d6fo03502g</link>
+      <guid isPermaLink="false">molecola-ec3337102ff8f3e4</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Food &amp; Function — OpenAlex</description>
+    </item>
+    <item>
+      <title>Reducing Hydrogen Diffusion Losses by Modification of Fluoroplastic Barrier Coatings for Increasing Efficiency and Safety of Hydrogen Transportation</title>
+      <link>https://doi.org/10.5829/ije.2027.40.04a.22</link>
+      <guid isPermaLink="false">molecola-0f9cb91598544390</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>International Journal of Engineering — OpenAlex</description>
+    </item>
+    <item>
+      <title>Dual functional atomically precise silver cluster assemblies with interfacial resistance modulation for memory computing and ureaassisted electrocatalytic green hydrogen production</title>
+      <link>https://doi.org/10.1039/d6ta08533d</link>
+      <guid isPermaLink="false">molecola-0c3498a72b9d2975</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Journal of Materials Chemistry A — OpenAlex</description>
+    </item>
+    <item>
+      <title>A Coordinated Control Strategy for an Off-Grid DC Microgrid Coupling PV and AWE Hydrogen Production</title>
+      <link>https://doi.org/10.32604/ee.2026.078142</link>
+      <guid isPermaLink="false">molecola-d406ca4d7782881f</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Energy Engineering — OpenAlex</description>
+    </item>
+    <item>
+      <title>Glucose electrooxidation reaction on Ni-based nanocatalysts for replacing OER in alkaline electrolyser</title>
+      <link>https://doi.org/10.1039/d6fd00078a</link>
+      <guid isPermaLink="false">molecola-e56f0cba469cd463</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Faraday Discussions — OpenAlex</description>
+    </item>
+    <item>
+      <title>Electrocatalytic performance enhancement through coalescence-induced bubble dynamics: the case of the anode</title>
+      <link>https://doi.org/10.1039/d6fd00106h</link>
+      <guid isPermaLink="false">molecola-77a5cbc890f4185b</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Faraday Discussions — OpenAlex</description>
+    </item>
+    <item>
+      <title>From amorphous to crystalline: the impact of crystallisation on iron–nickel boride electrocatalysts</title>
+      <link>https://doi.org/10.1039/d6fd00081a</link>
+      <guid isPermaLink="false">molecola-cf35e9aa12c7e981</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Faraday Discussions — OpenAlex</description>
+    </item>
+    <item>
+      <title>Conceptual Evaluation for a Novel Green Aircraft Powered by Liquid Hydrogen and Fuel Cells</title>
+      <link>https://doi.org/10.59972/z9nr2eq2</link>
+      <guid isPermaLink="false">molecola-77182ea3d2ef132b</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Engineering Modelling, Analysis and Simulation — OpenAlex</description>
+    </item>
     <item>
       <title>Holthausen Doubles to 3.5 MW — Small Numbers, Real Hydrogen, Actual Customers</title>
       <link>https://fuelcellsworks.com/2026/12/29/electrolyzer/holthausen-doubles-to-3-5-mw-small-numbers-real-hydrogen-actual-customers</link>
@@ -31,6 +111,14 @@
       <pubDate>Tue, 29 Dec 2026 15:50:12 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>China Ships First Green Hydrogen-Based Methanol to Europe From World’s Largest Plant — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Argentina Proposes 10-Year Ban on China-Built EVs as Government Approves 50,000 Tariff-Free Vehicle Imports for 2027</title>
+      <link>https://fuelcellsworks.com/2026/12/28/battery/argentina-proposes-10-year-ban-on-china-built-evs-as-government-approves-50-000-tariff-free-vehicle-imports-for-2027</link>
+      <guid isPermaLink="false">molecola-1d3079200b1e5274</guid>
+      <pubDate>Tue, 29 Dec 2026 15:36:41 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Argentina Proposes 10-Year Ban on China-Built EVs as Government Approves 50,000 Tariff-Free Vehicle Imports for 2027 — Fuel Cells Works</description>
     </item>
     <item>
       <title>Salzgitter Receives Final Electrolyser Stack for 100 MW Green Hydrogen Plant</title>
@@ -63,6 +151,14 @@
       <pubDate>Tue, 29 Dec 2026 14:41:42 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>South Korea Considers Shifting Hydrogen Policy From Passenger Cars to Buses and Trucks — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Canada Opens C$1 Billion Funding Round for Zero-Emission Buses and Public Transit Infrastructure</title>
+      <link>https://fuelcellsworks.com/2026/12/29/battery/canada-opens-c-1-billion-funding-round-for-zero-emission-buses-and-public-transit-infrastructure</link>
+      <guid isPermaLink="false">molecola-6c445ba05947ff68</guid>
+      <pubDate>Tue, 29 Dec 2026 14:37:13 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Canada Opens C$1 Billion Funding Round for Zero-Emission Buses and Public Transit Infrastructure — Fuel Cells Works</description>
     </item>
     <item>
       <title>CAeS and SAFRAN Complete Project BETA</title>
@@ -209,14 +305,6 @@
       <description>India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes — Fuel Cells Works</description>
     </item>
     <item>
-      <title>Co-Optimizing Storage, Electrolyzer, and Grid Expansion at Nodal Resolution: Implications for German Transmission Planning</title>
-      <link>https://arxiv.org/abs/2612.44725v1</link>
-      <guid isPermaLink="false">molecola-9b48c3f5c19b647d</guid>
-      <pubDate>Mon, 28 Dec 2026 12:07:40 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>The transition to a renewable energy system requires technologies that provide flexibility across time and space. This study quantifies how battery storage systems and electrolyzers affect transmission expansion… — arXiv</description>
-    </item>
-    <item>
       <title>Bloom Energy’s Fremont plant expansion could lift capacity toward 5 GW</title>
       <link>https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-fremont-plant-expansion-could-lift-capaci/8577375/</link>
       <guid isPermaLink="false">molecola-ce6f0bf38e0ff7d4</guid>
@@ -359,94 +447,6 @@
       <pubDate>Thu, 24 Dec 2026 16:02:03 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies</title>
-      <link>https://fuelcellsworks.com/2026/12/16/h2/turning-waste-materials-into-hydrogen-fraunhofer-ist-and-fraunhofer-umsicht-continues-to-develop-membrane-technologies</link>
-      <guid isPermaLink="false">molecola-578aae70454de439</guid>
-      <pubDate>Thu, 24 Dec 2026 15:56:34 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project</title>
-      <link>https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project</link>
-      <guid isPermaLink="false">molecola-8e9e6b74af800d27</guid>
-      <pubDate>Thu, 24 Dec 2026 15:41:17 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure</title>
-      <link>https://arxiv.org/abs/2612.38744v1</link>
-      <guid isPermaLink="false">molecola-81e5ead2b37c0bb0</guid>
-      <pubDate>Wed, 23 Dec 2026 09:59:46 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without… — arXiv</description>
-    </item>
-    <item>
-      <title>Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</title>
-      <link>https://arxiv.org/abs/2612.36601v1</link>
-      <guid isPermaLink="false">molecola-1835911d8c8c9ddc</guid>
-      <pubDate>Tue, 22 Dec 2026 09:08:38 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery. At both time… — arXiv</description>
-    </item>
-    <item>
-      <title>Predicting and extending the bubble-free operating limit of capillary-fed water electrolysis</title>
-      <link>https://arxiv.org/abs/2610.03782v2</link>
-      <guid isPermaLink="false">molecola-7049d10ecd09b96c</guid>
-      <pubDate>Fri, 18 Dec 2026 18:39:02 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>Gas bubbles impose large penalties in water electrolysis at industrially relevant rates. Capillary-fed electrolyzers greatly mitigate them by wicking electrolyte to electrodes and venting gas from the backside, but… — arXiv</description>
-    </item>
-    <item>
-      <title>Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors</title>
-      <link>https://arxiv.org/abs/2612.30491v1</link>
-      <guid isPermaLink="false">molecola-99aebdba9576b5df</guid>
-      <pubDate>Fri, 18 Dec 2026 10:49:16 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>Hydrogen corridors for fuel-cell electric heavy goods vehicles will be deployed in stages, yet freight services cannot wait for a dense, high-capacity refueling network. This study formulates early corridor operation… — arXiv</description>
-    </item>
-    <item>
-      <title>Anomalous electrokinetic bubble mobility in narrow tubes</title>
-      <link>https://arxiv.org/abs/2612.21186v2</link>
-      <guid isPermaLink="false">molecola-e94b72a88101a2c0</guid>
-      <pubDate>Tue, 15 Dec 2026 09:20:29 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>The motion of elongated bubbles in narrow channels is classically driven by pressure gradients. Here we uncover an electrically driven mechanism with direct relevance to fuel cells, where gas bubbles accumulating in… — arXiv</description>
-    </item>
-    <item>
-      <title>Plasma-driven hydrogen permeation through pulsed-laser-deposited B-N-O films on nickel</title>
-      <link>https://arxiv.org/abs/2612.23638v1</link>
-      <guid isPermaLink="false">molecola-1abcaea637f498d5</guid>
-      <pubDate>Tue, 15 Dec 2026 03:12:41 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>Boronization and boron or boron nitride powder injection leave boron-containing layers on plasma-facing surfaces, and hydrogen transport through them bears on recycling, retention and tritium permeation. We measured… — arXiv</description>
-    </item>
-    <item>
-      <title>Influence of Sintered Parameters and Composition of Zrx-Er1-x (x=0.25;0.50;0.75) Alloy on Microstructural Evolution</title>
-      <link>https://doi.org/10.59277/romjphys.2026.71.620</link>
-      <guid isPermaLink="false">molecola-8854516efeeaef42</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Romanian Journal of Physics — OpenAlex</description>
-    </item>
-    <item>
-      <title>Power sector decarbonization pathways for environmental sustainability in Indonesia: integrating renewable energy, green hydrogen and carbon pricing toward net-zero 2060</title>
-      <link>https://doi.org/10.1108/meq-03-2026-0171</link>
-      <guid isPermaLink="false">molecola-25ce897c8f36c82b</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Management of Environmental Quality An International Journal — OpenAlex</description>
-    </item>
-    <item>
-      <title>The Autonomous Research Compiler for Physics-Verified Device Design</title>
-      <link>https://arxiv.org/abs/2612.08604v2</link>
-      <guid isPermaLink="false">molecola-33d7013f2829039a</guid>
-      <pubDate>Mon, 14 Dec 2026 18:05:21 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">arXiv</source>
-      <description>The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text scientific papers into 5,550,692 typed device graphs and runs a physics-verified closed research loop over them. Functional devices such as… — arXiv</description>
     </item>
   </channel>
 </rss>
