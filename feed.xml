@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:02:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:20:19 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode</title>
@@ -153,6 +153,14 @@
       <description>Spanish Consortium Develops Hydrogen-Powered Drone for Electricity Infrastructure Inspections — Fuel Cells Works</description>
     </item>
     <item>
+      <title>China Huaneng Triples Fleet of Driverless Electric Mining Trucks to 300 in Inner Mongolia</title>
+      <link>https://fuelcellsworks.com/2026/12/29/battery/china-huaneng-triples-fleet-of-driverless-electric-mining-trucks-to-300-in-inner-mongolia</link>
+      <guid isPermaLink="false">molecola-dc127a4f76119591</guid>
+      <pubDate>Wed, 30 Dec 2026 15:29:22 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>China Huaneng Triples Fleet of Driverless Electric Mining Trucks to 300 in Inner Mongolia — Fuel Cells Works</description>
+    </item>
+    <item>
       <title>India’s Northern Railway Plans to Extend Hydrogen Train Service to Delhi</title>
       <link>https://fuelcellsworks.com/2026/12/30/electrolyzer/india-s-northern-railway-plans-to-extend-hydrogen-train-service-to-delhi</link>
       <guid isPermaLink="false">molecola-ba922920f25d8a6d</guid>
@@ -183,6 +191,14 @@
       <pubDate>Wed, 30 Dec 2026 14:45:22 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Taiwan’s First Homegrown Hydrogen Bus Passes European Tests — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Lhyfe secures second €18.6m payment for 100MW green hydrogen plant</title>
+      <link>https://hydrogeneurope.eu/lhyfe-secures-second-e18-6m-payment-for-100mw-green-hydrogen-plant/</link>
+      <guid isPermaLink="false">molecola-f84af2802eaca40d</guid>
+      <pubDate>Wed, 30 Dec 2026 12:14:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Europe</source>
+      <description>Lhyfe secures second €18.6m payment for 100MW green hydrogen plant — Hydrogen Europe</description>
     </item>
     <item>
       <title>BDEW urges longer-term support and flexible rules in Germany’s 2027 CCfD round</title>
@@ -431,22 +447,6 @@
       <pubDate>Mon, 28 Dec 2026 13:42:37 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>MinTech pushes into hydrogen fuel cell news with KRW 3.4 billion SOFC evaluation order</title>
-      <link>https://www.hydrogenfuelnews.com/mintech-pushes-into-hydrogen-fuel-cell-news-with-krw-3-4-billion-sofc-evaluation/8577389/</link>
-      <guid isPermaLink="false">molecola-d7148559c918c173</guid>
-      <pubDate>Mon, 28 Dec 2026 05:03:23 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>MinTech disclosed a KRW 3.4 billion contract to supply an electrochemical evaluation system for SOFC stack-module testing to Pureun Technology Energy. The deal runs through 13 December 2027 and is a testing-equipment… — Hydrogen Fuel News</description>
-    </item>
-    <item>
-      <title>Hydrogen news: AleaSoft says high gas prices support green hydrogen, but power costs still decide viability</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-news-aleasoft-says-high-gas-prices-support-green-hydrogen-but-power-cos/8577388/</link>
-      <guid isPermaLink="false">molecola-a5b715718e626968</guid>
-      <pubDate>Mon, 28 Dec 2026 05:01:34 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>AleaSoft Energy Forecasting says higher natural-gas prices can improve the relative economics of green hydrogen, but electricity costs and electrolyser operating hours still decide whether projects are viable. The… — Hydrogen Fuel News</description>
     </item>
   </channel>
 </rss>

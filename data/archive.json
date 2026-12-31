@@ -1,5 +1,5 @@
 {
- "count": 4380,
+ "count": 4382,
  "items": [
   {
    "authors": [
@@ -919,6 +919,21 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-30T15:29:22+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-31T14:20:34+00:00",
+   "id": "dc127a4f76119591",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/29/battery/china-huaneng-triples-fleet-of-driverless-electric-mining-trucks-to-300-in-inner-mongolia",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "China Huaneng Triples Fleet of Driverless Electric Mining Trucks to 300 in Inner Mongolia"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-30T15:22:23+00:00",
    "excerpt": "",
    "first_seen": "2026-12-31T06:03:28+00:00",
@@ -975,6 +990,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "Taiwan’s First Homegrown Hydrogen Bus Passes European Tests"
+  },
+  {
+   "authors": [],
+   "category": "politica",
+   "date": "2026-12-30T12:14:00+00:00",
+   "excerpt": "",
+   "first_seen": "2026-12-31T14:20:34+00:00",
+   "id": "f84af2802eaca40d",
+   "lang": "en",
+   "link": "https://hydrogeneurope.eu/lhyfe-secures-second-e18-6m-payment-for-100mw-green-hydrogen-plant/",
+   "manual": null,
+   "paywall": false,
+   "source": "Hydrogen Europe",
+   "source_slug": "hydrogen-europe",
+   "title": "Lhyfe secures second €18.6m payment for 100MW green hydrogen plant"
   },
   {
    "authors": [],
@@ -77118,6 +77148,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2026-12-31T06:03:28+00:00",
+ "updated": "2026-12-31T14:20:34+00:00",
  "version": 2
 }
