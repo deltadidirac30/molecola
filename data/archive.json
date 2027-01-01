@@ -1,5 +1,5 @@
 {
- "count": 4398,
+ "count": 4403,
  "items": [
   {
    "authors": [
@@ -797,6 +797,67 @@
    "title": "ADSORPTION OF MALACHITE GREENANDINDIGOCARMINE DYES FROM AQUEOUS SOLUTIONS ANDWATERUSING MODIFIED COWPEA HUSK"
   },
   {
+   "authors": [
+    "Changkuan Zhang",
+    "Junlong Tang",
+    "Qin Yan",
+    "Zijian Ye",
+    "Yeke Zhang",
+    "Xinying Deng"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Energy Engineering",
+   "first_seen": "2027-01-01T17:16:48+00:00",
+   "id": "58ce73445d94c320",
+   "lang": "en",
+   "link": "https://doi.org/10.32604/ee.2026.078252",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Distributionally Robust Coordinated Scheduling of Generalized Energy Storage-Integrated Energy Systems Driven by Dynamic Electricity-Hydrogen Pricing Mechanisms"
+  },
+  {
+   "authors": [
+    "Geng Zhang",
+    "Fangzheng He",
+    "Jiayi Hu",
+    "Jiangjiang Wang"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Energy Engineering",
+   "first_seen": "2027-01-01T17:16:48+00:00",
+   "id": "e38108a22c95cddf",
+   "lang": "en",
+   "link": "https://doi.org/10.32604/ee.2026.081393",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Robust Model Predictive Control Optimization of Hybrid System with Power-Heat-Hydrogen Storage"
+  },
+  {
+   "authors": [
+    "Shouwu He",
+    "Yanxiang Hu",
+    "Jianbo Huang"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Energy Engineering",
+   "first_seen": "2027-01-01T17:16:48+00:00",
+   "id": "4d30aaf23b546a85",
+   "lang": "en",
+   "link": "https://doi.org/10.32604/ee.2026.090392",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "A Priced Hydrogen Reserve Target with a Closed-Form Activation Threshold for Multi-Carrier Virtual Power Plant Dispatch"
+  },
+  {
    "authors": [],
    "category": "industria",
    "date": "2026-12-31T16:56:24+00:00",
@@ -904,6 +965,21 @@
   {
    "authors": [],
    "category": "industria",
+   "date": "2026-12-31T16:01:28+00:00",
+   "excerpt": "",
+   "first_seen": "2027-01-01T17:16:48+00:00",
+   "id": "a2f4ac2c3c53da2f",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/31/battery/vessev-secures-first-order-for-42-passenger-electric-hydrofoil-ferry-targets-2029-deliveries",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Vessev Secures First Order for 42-Passenger Electric Hydrofoil Ferry, Targets 2029 Deliveries"
+  },
+  {
+   "authors": [],
+   "category": "industria",
    "date": "2026-12-31T15:48:47+00:00",
    "excerpt": "",
    "first_seen": "2027-01-01T06:37:14+00:00",
@@ -915,6 +991,21 @@
    "source": "Fuel Cells Works",
    "source_slug": "fuel-cells-works",
    "title": "German and Austrian Teachers Compare BMW’s Hydrogen Fuel Cell SUV with MAN’s Hydrogen Combustion Truck"
+  },
+  {
+   "authors": [],
+   "category": "industria",
+   "date": "2026-12-31T15:41:29+00:00",
+   "excerpt": "",
+   "first_seen": "2027-01-01T17:16:48+00:00",
+   "id": "63ec8bcc8502990a",
+   "lang": "en",
+   "link": "https://fuelcellsworks.com/2026/12/31/battery/co-op-takes-delivery-of-bespoke-new-zero-emission-truck-from-daf-to-trial-electric-multi-drop-convenience-distribution",
+   "manual": null,
+   "paywall": false,
+   "source": "Fuel Cells Works",
+   "source_slug": "fuel-cells-works",
+   "title": "Co-Op Takes Delivery of Bespoke New Zero Emission Truck From DAF to Trial Electric Multi-Drop Convenience Distribution"
   },
   {
    "authors": [],
@@ -77394,6 +77485,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2027-01-01T06:37:14+00:00",
+ "updated": "2027-01-01T17:16:48+00:00",
  "version": 2
 }

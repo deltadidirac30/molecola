@@ -6,7 +6,7 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:16:33 +0000</lastBuildDate>
     <ttl>180</ttl>
     <item>
       <title>Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode</title>
@@ -145,12 +145,28 @@
       <description>Vallée Sud Puts First of 27 Hydrogen Refuse Trucks Into Service South of Paris — Fuel Cells Works</description>
     </item>
     <item>
+      <title>Vessev Secures First Order for 42-Passenger Electric Hydrofoil Ferry, Targets 2029 Deliveries</title>
+      <link>https://fuelcellsworks.com/2026/12/31/battery/vessev-secures-first-order-for-42-passenger-electric-hydrofoil-ferry-targets-2029-deliveries</link>
+      <guid isPermaLink="false">molecola-a2f4ac2c3c53da2f</guid>
+      <pubDate>Thu, 31 Dec 2026 16:01:28 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Vessev Secures First Order for 42-Passenger Electric Hydrofoil Ferry, Targets 2029 Deliveries — Fuel Cells Works</description>
+    </item>
+    <item>
       <title>German and Austrian Teachers Compare BMW’s Hydrogen Fuel Cell SUV with MAN’s Hydrogen Combustion Truck</title>
       <link>https://fuelcellsworks.com/2026/12/30/h2/german-and-austrian-teachers-compare-bmw-s-hydrogen-fuel-cell-suv-with-man-s-hydrogen-combustion-truck</link>
       <guid isPermaLink="false">molecola-8eead3ee370c37ec</guid>
       <pubDate>Thu, 31 Dec 2026 15:48:47 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>German and Austrian Teachers Compare BMW’s Hydrogen Fuel Cell SUV with MAN’s Hydrogen Combustion Truck — Fuel Cells Works</description>
+    </item>
+    <item>
+      <title>Co-Op Takes Delivery of Bespoke New Zero Emission Truck From DAF to Trial Electric Multi-Drop Convenience Distribution</title>
+      <link>https://fuelcellsworks.com/2026/12/31/battery/co-op-takes-delivery-of-bespoke-new-zero-emission-truck-from-daf-to-trial-electric-multi-drop-convenience-distribution</link>
+      <guid isPermaLink="false">molecola-63ec8bcc8502990a</guid>
+      <pubDate>Thu, 31 Dec 2026 15:41:29 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
+      <description>Co-Op Takes Delivery of Bespoke New Zero Emission Truck From DAF to Trial Electric Multi-Drop Convenience Distribution — Fuel Cells Works</description>
     </item>
     <item>
       <title>The Core Network Continues to Grow: Construction Begins on Three Hydrogen Pipelines in Lower Saxony</title>
@@ -431,22 +447,6 @@
       <pubDate>Tue, 29 Dec 2026 13:55:12 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
       <description>Chile’s Antofagasta Launches a Free Tool That Maps Exactly Where — and at What Cost — to Make Green Hydrogen — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>Marine Fuel Cells Already Viable for Auxiliary Power: DNV</title>
-      <link>https://fuelcellsworks.com/2026/12/29/electrolyzer/marine-fuel-cells-already-viable-for-auxiliary-power-dnv</link>
-      <guid isPermaLink="false">molecola-cab0218bf65ac6bd</guid>
-      <pubDate>Tue, 29 Dec 2026 13:39:21 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Fuel Cells Works</source>
-      <description>Marine Fuel Cells Already Viable for Auxiliary Power: DNV — Fuel Cells Works</description>
-    </item>
-    <item>
-      <title>KAIST, AIST and LLNL report impurity-tolerant hydrogen storage coating</title>
-      <link>https://www.hydrogenfuelnews.com/hydrogen-news-kaist-aist-and-llnl-report-impurity-tolerant-hydrogen-storage-coat/8577395/</link>
-      <guid isPermaLink="false">molecola-87a71345e8c1cb75</guid>
-      <pubDate>Tue, 29 Dec 2026 06:03:59 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">Hydrogen Fuel News</source>
-      <description>KAIST, AIST and LLNL report a TiNx-coated hydrogen-storage alloy that absorbed hydrogen nearly two orders of magnitude faster in a test gas containing 10 mol% carbon dioxide, while retaining 97% of its storage… — Hydrogen Fuel News</description>
     </item>
   </channel>
 </rss>
