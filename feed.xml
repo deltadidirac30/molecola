@@ -6,8 +6,16 @@
     <atom:link href="https://deltadidirac30.github.io/molecola/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Rassegna quotidiana sull'idrogeno: stampa di settore, fonti istituzionali europee e italiane, preprint di ricerca. Aggregazione automatica, nessun testo generato, link diretto alla fonte.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:54:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:29:26 +0000</lastBuildDate>
     <ttl>180</ttl>
+    <item>
+      <title>Surface-Growing AgCl Layer on Cobalt Phosphide Nanoarray Enables Durable Alkaline Seawater Electrolysis</title>
+      <link>https://doi.org/10.1021/acs.inorgchem.6c04654</link>
+      <guid isPermaLink="false">molecola-5b81a54cdd2f96e1</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
+      <description>Inorganic Chemistry — OpenAlex</description>
+    </item>
     <item>
       <title>Decoupling water electrolysis with a Prussian-blue redox mediator enabled by a super-stable pseudocapacitive electrode</title>
       <link>https://doi.org/10.1039/d6cc07417k</link>
@@ -79,14 +87,6 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
       <description>Faraday Discussions — OpenAlex</description>
-    </item>
-    <item>
-      <title>Conceptual Evaluation for a Novel Green Aircraft Powered by Liquid Hydrogen and Fuel Cells</title>
-      <link>https://doi.org/10.59972/z9nr2eq2</link>
-      <guid isPermaLink="false">molecola-77182ea3d2ef132b</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <source url="https://deltadidirac30.github.io/molecola/">OpenAlex</source>
-      <description>Engineering Modelling, Analysis and Simulation — OpenAlex</description>
     </item>
     <item>
       <title>Stories that Defined Hydrogen in 2026</title>

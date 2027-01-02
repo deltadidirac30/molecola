@@ -1,6 +1,28 @@
 {
- "count": 4403,
+ "count": 4406,
  "items": [
+  {
+   "authors": [
+    "Jun Guo",
+    "Wencong Xu",
+    "Yujian Dang",
+    "Senlin Chu",
+    "Shengjun Sun",
+    "Yongchao Yao"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-04T00:00:00+00:00",
+   "excerpt": "Inorganic Chemistry",
+   "first_seen": "2027-01-02T13:29:40+00:00",
+   "id": "5b81a54cdd2f96e1",
+   "lang": "en",
+   "link": "https://doi.org/10.1021/acs.inorgchem.6c04654",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Surface-Growing AgCl Layer on Cobalt Phosphide Nanoarray Enables Durable Alkaline Seawater Electrolysis"
+  },
   {
    "authors": [
     "Junyue Luo",
@@ -856,6 +878,49 @@
    "source": "OpenAlex",
    "source_slug": "openalex",
    "title": "A Priced Hydrogen Reserve Target with a Closed-Form Activation Threshold for Multi-Carrier Virtual Power Plant Dispatch"
+  },
+  {
+   "authors": [
+    "Ye Tang",
+    "Qiaozhu Zhai",
+    "Yuzhou Zhou",
+    "Maode Yan",
+    "Xiaohong Guan"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "IEEE Transactions on Industrial Informatics",
+   "first_seen": "2027-01-02T13:29:40+00:00",
+   "id": "24bd873259ed0ba9",
+   "lang": "en",
+   "link": "https://doi.org/10.1109/tii.2026.3751069",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Power, Hydrogen and Reserve Market Participants: A Multistage Robust Wind-Photovoltaic-Hydropower-Hydrogen Collaborative Optimization Approach"
+  },
+  {
+   "authors": [
+    "Sitian Cheng",
+    "Yingnan Du",
+    "Qi Zhang",
+    "Anan Wu",
+    "Zhitao Xiong",
+    "Kai Tan"
+   ],
+   "category": "ricerca",
+   "date": "2027-01-01T00:00:00+00:00",
+   "excerpt": "Journal of Energy Storage",
+   "first_seen": "2027-01-02T13:29:40+00:00",
+   "id": "78e63e1bb26d2ed6",
+   "lang": "en",
+   "link": "https://doi.org/10.1016/j.est.2026.126672",
+   "manual": null,
+   "paywall": false,
+   "source": "OpenAlex",
+   "source_slug": "openalex",
+   "title": "Stabilization-assisted hydrogen activation in Au-modified MgH2 for enhanced hydrogen storage kinetics"
   },
   {
    "authors": [],
@@ -5434,7 +5499,7 @@
    "authors": [],
    "category": "industria",
    "date": "2026-12-12T10:00:00+00:00",
-   "excerpt": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security.",
+   "excerpt": "Reolum has selected US-based Electric Hydrogen (EH2) to supply a 200 MW electrolyzer system for La Robla Green, its renewable fuels complex in León, Spain. Electric Hydrogen will supply two...",
    "first_seen": "2026-12-12T14:41:11+00:00",
    "id": "5493cd734fcccefe",
    "lang": "en",
@@ -7396,7 +7461,7 @@
    "authors": [],
    "category": "industria",
    "date": "2026-12-08T11:29:36+00:00",
-   "excerpt": "Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers.",
+   "excerpt": "The work has been conducted through collaborative projects under the institute’s H2Giga hydrogen research initiative, covering different stages of the PEM electrolyzer value chain, including cell stack manufacturing…",
    "first_seen": "2026-12-08T18:07:23+00:00",
    "id": "1ea62966219bdf35",
    "lang": "en",
@@ -77485,6 +77550,6 @@
    "title": "Energy Vault receives approval for green hydrogen-BESS microgrid to participate in California market"
   }
  ],
- "updated": "2027-01-02T05:54:51+00:00",
+ "updated": "2027-01-02T13:29:40+00:00",
  "version": 2
 }
